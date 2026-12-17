@@ -1,0 +1,48 @@
+{
+  "screenUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+  "screenTitle": "Low on 10 year average earnings",
+  "totalPages": 1,
+  "stockCount": 8,
+  "stocks": [
+    {
+      "name": "Coal India",
+      "code": "COALINDIA",
+      "url": "https://www.screener.in/company/COALINDIA/consolidated/"
+    },
+    {
+      "name": "Chambal Fert.",
+      "code": "CHAMBLFERT",
+      "url": "https://www.screener.in/company/CHAMBLFERT/consolidated/"
+    },
+    {
+      "name": "Route Mobile",
+      "code": "ROUTE",
+      "url": "https://www.screener.in/company/ROUTE/consolidated/"
+    },
+    {
+      "name": "KSE",
+      "code": "KSE",
+      "url": "https://www.screener.in/company/KSE/"
+    },
+    {
+      "name": "Manali Petrochem",
+      "code": "MANALIPETC",
+      "url": "https://www.screener.in/company/MANALIPETC/consolidated/"
+    },
+    {
+      "name": "Taparia Tools",
+      "code": "505685",
+      "url": "https://www.screener.in/company/505685/"
+    },
+    {
+      "name": "VST Industries",
+      "code": "VSTIND",
+      "url": "https://www.screener.in/company/VSTIND/"
+    },
+    {
+      "name": "Accelya Solution",
+      "code": "ACCELYA",
+      "url": "https://www.screener.in/company/ACCELYA/consolidated/"
+    }
+  ]
+}

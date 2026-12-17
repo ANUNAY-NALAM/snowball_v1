@@ -1,0 +1,673 @@
+{
+  "screenUrl": "https://www.screener.in/screens/59/magic-formula/",
+  "screenTitle": "Magic Formula",
+  "totalPages": 3,
+  "stockCount": 133,
+  "stocks": [
+    {
+      "name": "SHRI NIWAS L& F.",
+      "code": "538897",
+      "url": "https://www.screener.in/company/538897/"
+    },
+    {
+      "name": "SPARC",
+      "code": "SPARC",
+      "url": "https://www.screener.in/company/SPARC/"
+    },
+    {
+      "name": "Gravity (India)",
+      "code": "532015",
+      "url": "https://www.screener.in/company/532015/"
+    },
+    {
+      "name": "Indosolar",
+      "code": "WAAREEINDO",
+      "url": "https://www.screener.in/company/WAAREEINDO/"
+    },
+    {
+      "name": "Adon Agro",
+      "code": "544809",
+      "url": "https://www.screener.in/company/544809/"
+    },
+    {
+      "name": "SMR Jewels",
+      "code": "544774",
+      "url": "https://www.screener.in/company/544774/"
+    },
+    {
+      "name": "Vinit Mobile",
+      "code": "VMOBILE",
+      "url": "https://www.screener.in/company/VMOBILE/"
+    },
+    {
+      "name": "Jindal Poly Inve",
+      "code": "JPOLYINVST",
+      "url": "https://www.screener.in/company/JPOLYINVST/consolidated/"
+    },
+    {
+      "name": "Websol Energy",
+      "code": "WEBELSOLAR",
+      "url": "https://www.screener.in/company/WEBELSOLAR/"
+    },
+    {
+      "name": "GenXAI Analytics",
+      "code": "GENXAI",
+      "url": "https://www.screener.in/company/GENXAI/consolidated/"
+    },
+    {
+      "name": "Australian Prem",
+      "code": "APS",
+      "url": "https://www.screener.in/company/APS/"
+    },
+    {
+      "name": "Raksan Transformers",
+      "code": "544924",
+      "url": "https://www.screener.in/company/544924/"
+    },
+    {
+      "name": "Unifinz Capital",
+      "code": "541358",
+      "url": "https://www.screener.in/company/541358/"
+    },
+    {
+      "name": "Harikanta Overseas",
+      "code": "544769",
+      "url": "https://www.screener.in/company/544769/"
+    },
+    {
+      "name": "Taparia Tools",
+      "code": "505685",
+      "url": "https://www.screener.in/company/505685/"
+    },
+    {
+      "name": "Fly-Hi Maritime",
+      "code": "544904",
+      "url": "https://www.screener.in/company/544904/"
+    },
+    {
+      "name": "Mopshop Distribution",
+      "code": "544883",
+      "url": "https://www.screener.in/company/544883/"
+    },
+    {
+      "name": "Liotech Ind.",
+      "code": "544796",
+      "url": "https://www.screener.in/company/544796/"
+    },
+    {
+      "name": "Kernex Microsys.",
+      "code": "KERNEX",
+      "url": "https://www.screener.in/company/KERNEX/consolidated/"
+    },
+    {
+      "name": "Rajesh Power",
+      "code": "544291",
+      "url": "https://www.screener.in/company/544291/"
+    },
+    {
+      "name": "Royal India Corp",
+      "code": "512047",
+      "url": "https://www.screener.in/company/512047/consolidated/"
+    },
+    {
+      "name": "Sham Foam",
+      "code": "544869",
+      "url": "https://www.screener.in/company/544869/"
+    },
+    {
+      "name": "Parmeshwar Metal",
+      "code": "544330",
+      "url": "https://www.screener.in/company/544330/"
+    },
+    {
+      "name": "Jivial Industrie",
+      "code": "544805",
+      "url": "https://www.screener.in/company/544805/"
+    },
+    {
+      "name": "Savy Infra",
+      "code": "SAVY",
+      "url": "https://www.screener.in/company/SAVY/"
+    },
+    {
+      "name": "Om Power Transmission",
+      "code": "OMPOWER",
+      "url": "https://www.screener.in/company/OMPOWER/"
+    },
+    {
+      "name": "Garuda Cons",
+      "code": "GARUDA",
+      "url": "https://www.screener.in/company/GARUDA/"
+    },
+    {
+      "name": "Apana Logistics",
+      "code": "544910",
+      "url": "https://www.screener.in/company/544910/"
+    },
+    {
+      "name": "Rajnandini Fashion",
+      "code": "544771",
+      "url": "https://www.screener.in/company/544771/"
+    },
+    {
+      "name": "Garnet Construct",
+      "code": "526727",
+      "url": "https://www.screener.in/company/526727/"
+    },
+    {
+      "name": "GK Energy",
+      "code": "GKENERGY",
+      "url": "https://www.screener.in/company/GKENERGY/"
+    },
+    {
+      "name": "G V Electricals",
+      "code": "544859",
+      "url": "https://www.screener.in/company/544859/"
+    },
+    {
+      "name": "BLB",
+      "code": "BLBLIMITED",
+      "url": "https://www.screener.in/company/BLBLIMITED/"
+    },
+    {
+      "name": "Oriana Power Ltd",
+      "code": "ORIANA",
+      "url": "https://www.screener.in/company/ORIANA/consolidated/"
+    },
+    {
+      "name": "Natl. Aluminium",
+      "code": "NATIONALUM",
+      "url": "https://www.screener.in/company/NATIONALUM/consolidated/"
+    },
+    {
+      "name": "Paluck Technol.",
+      "code": "544897",
+      "url": "https://www.screener.in/company/544897/"
+    },
+    {
+      "name": "Vama Wovenfab",
+      "code": "544931",
+      "url": "https://www.screener.in/company/544931/"
+    },
+    {
+      "name": "Phychem Technologies",
+      "code": "544902",
+      "url": "https://www.screener.in/company/544902/"
+    },
+    {
+      "name": "Q&T Foods",
+      "code": "544872",
+      "url": "https://www.screener.in/company/544872/"
+    },
+    {
+      "name": "Century Business",
+      "code": "544928",
+      "url": "https://www.screener.in/company/544928/"
+    },
+    {
+      "name": "GP Eco Solutions",
+      "code": "GPECO",
+      "url": "https://www.screener.in/company/GPECO/consolidated/"
+    },
+    {
+      "name": "Dhanwel Hybrid",
+      "code": "544884",
+      "url": "https://www.screener.in/company/544884/"
+    },
+    {
+      "name": "Kaarya Facilit.",
+      "code": "540756",
+      "url": "https://www.screener.in/company/540756/"
+    },
+    {
+      "name": "Nisus Finance",
+      "code": "544296",
+      "url": "https://www.screener.in/company/544296/consolidated/"
+    },
+    {
+      "name": "Methodhub Software",
+      "code": "544637",
+      "url": "https://www.screener.in/company/544637/consolidated/"
+    },
+    {
+      "name": "Cash UR Drive",
+      "code": "CUDML",
+      "url": "https://www.screener.in/company/CUDML/"
+    },
+    {
+      "name": "Adcounty Media.",
+      "code": "544435",
+      "url": "https://www.screener.in/company/544435/consolidated/"
+    },
+    {
+      "name": "Ganesh Green",
+      "code": "GGBL",
+      "url": "https://www.screener.in/company/GGBL/"
+    },
+    {
+      "name": "SRM Contractors",
+      "code": "SRM",
+      "url": "https://www.screener.in/company/SRM/consolidated/"
+    },
+    {
+      "name": "Vahh Chemicals",
+      "code": "544778",
+      "url": "https://www.screener.in/company/544778/consolidated/"
+    },
+    {
+      "name": "Sathlokhar Sys.",
+      "code": "SSEGL",
+      "url": "https://www.screener.in/company/SSEGL/"
+    },
+    {
+      "name": "GSM Foils",
+      "code": "GSMFOILS",
+      "url": "https://www.screener.in/company/GSMFOILS/"
+    },
+    {
+      "name": "C P C L",
+      "code": "CHENNPETRO",
+      "url": "https://www.screener.in/company/CHENNPETRO/consolidated/"
+    },
+    {
+      "name": "Marushika Tech.",
+      "code": "MARUSHIKA",
+      "url": "https://www.screener.in/company/MARUSHIKA/"
+    },
+    {
+      "name": "Party Cruisers",
+      "code": "PARTYCRUS",
+      "url": "https://www.screener.in/company/PARTYCRUS/"
+    },
+    {
+      "name": "Prime Property",
+      "code": "530695",
+      "url": "https://www.screener.in/company/530695/consolidated/"
+    },
+    {
+      "name": "Qualiance International",
+      "code": "QUALIANCE",
+      "url": "https://www.screener.in/company/QUALIANCE/"
+    },
+    {
+      "name": "Transrail Light",
+      "code": "TRANSRAILL",
+      "url": "https://www.screener.in/company/TRANSRAILL/consolidated/"
+    },
+    {
+      "name": "The Bombay Burmah",
+      "code": "BBTC",
+      "url": "https://www.screener.in/company/BBTC/consolidated/"
+    },
+    {
+      "name": "Pecos Hotels",
+      "code": "539273",
+      "url": "https://www.screener.in/company/539273/"
+    },
+    {
+      "name": "Panth Infinity",
+      "code": "539143",
+      "url": "https://www.screener.in/company/539143/consolidated/"
+    },
+    {
+      "name": "Mahalaxmi Rubtec",
+      "code": "MHLXMIRU",
+      "url": "https://www.screener.in/company/MHLXMIRU/"
+    },
+    {
+      "name": "S J Logistics (I",
+      "code": "SJLOGISTIC",
+      "url": "https://www.screener.in/company/SJLOGISTIC/consolidated/"
+    },
+    {
+      "name": "Systango Tech",
+      "code": "SYSTANGO",
+      "url": "https://www.screener.in/company/SYSTANGO/consolidated/"
+    },
+    {
+      "name": "SSPDL Ltd",
+      "code": "530821",
+      "url": "https://www.screener.in/company/530821/consolidated/"
+    },
+    {
+      "name": "Sri Ramakr. Mill",
+      "code": "521178",
+      "url": "https://www.screener.in/company/521178/"
+    },
+    {
+      "name": "Shine Fashions",
+      "code": "543244",
+      "url": "https://www.screener.in/company/543244/consolidated/"
+    },
+    {
+      "name": "Esaar (India)",
+      "code": "531502",
+      "url": "https://www.screener.in/company/531502/"
+    },
+    {
+      "name": "Goldline Pharmaceutical",
+      "code": "544759",
+      "url": "https://www.screener.in/company/544759/"
+    },
+    {
+      "name": "Sanghvi Brands",
+      "code": "540782",
+      "url": "https://www.screener.in/company/540782/consolidated/"
+    },
+    {
+      "name": "Manas Polymers",
+      "code": "MPEL",
+      "url": "https://www.screener.in/company/MPEL/"
+    },
+    {
+      "name": "Desco Infra.",
+      "code": "544387",
+      "url": "https://www.screener.in/company/544387/"
+    },
+    {
+      "name": "Panchatv Bharat",
+      "code": "544926",
+      "url": "https://www.screener.in/company/544926/"
+    },
+    {
+      "name": "MSTC",
+      "code": "MSTCLTD",
+      "url": "https://www.screener.in/company/MSTCLTD/consolidated/"
+    },
+    {
+      "name": "Safety Controls",
+      "code": "544746",
+      "url": "https://www.screener.in/company/544746/"
+    },
+    {
+      "name": "Ovobel Foods",
+      "code": "530741",
+      "url": "https://www.screener.in/company/530741/"
+    },
+    {
+      "name": "Techknowgreen",
+      "code": "543991",
+      "url": "https://www.screener.in/company/543991/"
+    },
+    {
+      "name": "Narmada Gelatine",
+      "code": "526739",
+      "url": "https://www.screener.in/company/526739/"
+    },
+    {
+      "name": "Mayasheel Vent.",
+      "code": "MAYASHEEL",
+      "url": "https://www.screener.in/company/MAYASHEEL/"
+    },
+    {
+      "name": "NMDC",
+      "code": "NMDC",
+      "url": "https://www.screener.in/company/NMDC/consolidated/"
+    },
+    {
+      "name": "S. K. Offset",
+      "code": "544947",
+      "url": "https://www.screener.in/company/544947/"
+    },
+    {
+      "name": "Harish Textile",
+      "code": "542682",
+      "url": "https://www.screener.in/company/542682/"
+    },
+    {
+      "name": "Austere Sys.",
+      "code": "544505",
+      "url": "https://www.screener.in/company/544505/"
+    },
+    {
+      "name": "Ashoka Buildcon",
+      "code": "ASHOKA",
+      "url": "https://www.screener.in/company/ASHOKA/consolidated/"
+    },
+    {
+      "name": "DRC Systems",
+      "code": "DRCSYSTEMS",
+      "url": "https://www.screener.in/company/DRCSYSTEMS/consolidated/"
+    },
+    {
+      "name": "Eighty Jewellers",
+      "code": "543518",
+      "url": "https://www.screener.in/company/543518/"
+    },
+    {
+      "name": "Digikore Studios",
+      "code": "DIGIKORE",
+      "url": "https://www.screener.in/company/DIGIKORE/consolidated/"
+    },
+    {
+      "name": "Anubhav Plast",
+      "code": "544800",
+      "url": "https://www.screener.in/company/544800/"
+    },
+    {
+      "name": "Patdiam Jeweller",
+      "code": "539401",
+      "url": "https://www.screener.in/company/539401/"
+    },
+    {
+      "name": "DSM Fresh",
+      "code": "544568",
+      "url": "https://www.screener.in/company/544568/consolidated/"
+    },
+    {
+      "name": "Vivid Mercantile",
+      "code": "542046",
+      "url": "https://www.screener.in/company/542046/"
+    },
+    {
+      "name": "AVP Infracon",
+      "code": "AVPINFRA",
+      "url": "https://www.screener.in/company/AVPINFRA/"
+    },
+    {
+      "name": "Nila Infrastruct",
+      "code": "NILAINFRA",
+      "url": "https://www.screener.in/company/NILAINFRA/consolidated/"
+    },
+    {
+      "name": "Intl. Conveyors",
+      "code": "INTLCONV",
+      "url": "https://www.screener.in/company/INTLCONV/consolidated/"
+    },
+    {
+      "name": "Cyber Media Res.",
+      "code": "CMRSL",
+      "url": "https://www.screener.in/company/CMRSL/consolidated/"
+    },
+    {
+      "name": "Sahaj Solar",
+      "code": "SAHAJSOLAR",
+      "url": "https://www.screener.in/company/SAHAJSOLAR/consolidated/"
+    },
+    {
+      "name": "Rose Merc.",
+      "code": "512115",
+      "url": "https://www.screener.in/company/512115/consolidated/"
+    },
+    {
+      "name": "HEC Infra Proj.",
+      "code": "HECPROJECT",
+      "url": "https://www.screener.in/company/HECPROJECT/"
+    },
+    {
+      "name": "Senco Gold",
+      "code": "SENCO",
+      "url": "https://www.screener.in/company/SENCO/consolidated/"
+    },
+    {
+      "name": "Swasti Vin. Art",
+      "code": "512257",
+      "url": "https://www.screener.in/company/512257/"
+    },
+    {
+      "name": "HCP Plastene",
+      "code": "526717",
+      "url": "https://www.screener.in/company/526717/consolidated/"
+    },
+    {
+      "name": "Shera Energy",
+      "code": "SHERA",
+      "url": "https://www.screener.in/company/SHERA/consolidated/"
+    },
+    {
+      "name": "I O C L",
+      "code": "IOC",
+      "url": "https://www.screener.in/company/IOC/consolidated/"
+    },
+    {
+      "name": "Brahmaputra Inf.",
+      "code": "BRAHMINFRA",
+      "url": "https://www.screener.in/company/BRAHMINFRA/consolidated/"
+    },
+    {
+      "name": "Dolat Algotech",
+      "code": "DOLATALGO",
+      "url": "https://www.screener.in/company/DOLATALGO/consolidated/"
+    },
+    {
+      "name": "Dynamic Services",
+      "code": "DYNAMIC",
+      "url": "https://www.screener.in/company/DYNAMIC/consolidated/"
+    },
+    {
+      "name": "S P I C",
+      "code": "SPIC",
+      "url": "https://www.screener.in/company/SPIC/consolidated/"
+    },
+    {
+      "name": "Zeal Global Serv",
+      "code": "ZEAL",
+      "url": "https://www.screener.in/company/ZEAL/consolidated/"
+    },
+    {
+      "name": "Tatia Global",
+      "code": "521228",
+      "url": "https://www.screener.in/company/521228/consolidated/"
+    },
+    {
+      "name": "Vedanta",
+      "code": "VEDL",
+      "url": "https://www.screener.in/company/VEDL/consolidated/"
+    },
+    {
+      "name": "B2B Soft.Tech.",
+      "code": "531268",
+      "url": "https://www.screener.in/company/531268/consolidated/"
+    },
+    {
+      "name": "Northern Spirits",
+      "code": "542628",
+      "url": "https://www.screener.in/company/542628/"
+    },
+    {
+      "name": "Prima Plastics",
+      "code": "530589",
+      "url": "https://www.screener.in/company/530589/consolidated/"
+    },
+    {
+      "name": "IST",
+      "code": "ISTLTD",
+      "url": "https://www.screener.in/company/ISTLTD/consolidated/"
+    },
+    {
+      "name": "Vardhman Acrylic",
+      "code": "VARDHACRLC",
+      "url": "https://www.screener.in/company/VARDHACRLC/"
+    },
+    {
+      "name": "Sh. Hari Chem.",
+      "code": "524336",
+      "url": "https://www.screener.in/company/524336/consolidated/"
+    },
+    {
+      "name": "Nahar Poly",
+      "code": "NAHARPOLY",
+      "url": "https://www.screener.in/company/NAHARPOLY/consolidated/"
+    },
+    {
+      "name": "Nexome Cap. Mkt.",
+      "code": "508905",
+      "url": "https://www.screener.in/company/508905/consolidated/"
+    },
+    {
+      "name": "Neelamalai Agro",
+      "code": "NEAGI",
+      "url": "https://www.screener.in/company/NEAGI/consolidated/"
+    },
+    {
+      "name": "Hariyana Ship",
+      "code": "HRYNSHP",
+      "url": "https://www.screener.in/company/HRYNSHP/"
+    },
+    {
+      "name": "Coral India Fin.",
+      "code": "CORALFINAC",
+      "url": "https://www.screener.in/company/CORALFINAC/"
+    },
+    {
+      "name": "AMJ Land Holdin.",
+      "code": "AMJLAND",
+      "url": "https://www.screener.in/company/AMJLAND/consolidated/"
+    },
+    {
+      "name": "Dhunseri Vent.",
+      "code": "DVL",
+      "url": "https://www.screener.in/company/DVL/consolidated/"
+    },
+    {
+      "name": "Vardhman Hold.",
+      "code": "VHL",
+      "url": "https://www.screener.in/company/VHL/consolidated/"
+    },
+    {
+      "name": "Nahar Capital",
+      "code": "NAHARCAP",
+      "url": "https://www.screener.in/company/NAHARCAP/consolidated/"
+    },
+    {
+      "name": "BF Investment",
+      "code": "BFINVEST",
+      "url": "https://www.screener.in/company/BFINVEST/consolidated/"
+    },
+    {
+      "name": "Digidrive Dist.",
+      "code": "DIGIDRIVE",
+      "url": "https://www.screener.in/company/DIGIDRIVE/consolidated/"
+    },
+    {
+      "name": "Palash Securi.",
+      "code": "PALASHSECU",
+      "url": "https://www.screener.in/company/PALASHSECU/consolidated/"
+    },
+    {
+      "name": "Quest Capital",
+      "code": "500069",
+      "url": "https://www.screener.in/company/500069/"
+    },
+    {
+      "name": "SIL Investments",
+      "code": "SILINV",
+      "url": "https://www.screener.in/company/SILINV/consolidated/"
+    },
+    {
+      "name": "Gulf Lloyds (India)",
+      "code": "544834",
+      "url": "https://www.screener.in/company/544834/consolidated/"
+    },
+    {
+      "name": "Liqvd Digital",
+      "code": "544946",
+      "url": "https://www.screener.in/company/544946/consolidated/"
+    },
+    {
+      "name": "Sonalis Consumer",
+      "code": "543924",
+      "url": "https://www.screener.in/company/543924/consolidated/"
+    }
+  ]
+}

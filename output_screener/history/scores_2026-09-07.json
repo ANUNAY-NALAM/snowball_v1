@@ -1,0 +1,5120 @@
+{
+  "date": "2026-09-07",
+  "stocks": {
+    "BORORENEW": {
+      "name": "BORORENEW",
+      "sector": "Unmatched",
+      "score": 26.42
+    },
+    "KMCSHIL": {
+      "name": "KMCSHIL",
+      "sector": "Unmatched",
+      "score": 26.42
+    },
+    "532015": {
+      "name": "GRAVITY",
+      "sector": "Unmatched",
+      "score": 24.06
+    },
+    "530741": {
+      "name": "OVOBELE",
+      "sector": "Unmatched",
+      "score": 21.7
+    },
+    "542579": {
+      "name": "AGOL",
+      "sector": "Unmatched",
+      "score": 19.81
+    },
+    "MHLXMIRU": {
+      "name": "MHLXMIRU",
+      "sector": "Unmatched",
+      "score": 19.34
+    },
+    "NATIONALUM": {
+      "name": "NATIONALUM",
+      "sector": "Unmatched",
+      "score": 19.34
+    },
+    "NILE": {
+      "name": "NILE",
+      "sector": "Minerals & Mining",
+      "score": 19.34
+    },
+    "AFSL": {
+      "name": "AFSL",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "ALGOQUANT": {
+      "name": "ALGOQUANT",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "BLS": {
+      "name": "BLS",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "GUJENERGY": {
+      "name": "GUJENERGY",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "MANORAMA": {
+      "name": "MANORAMA",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "SYSTANGO": {
+      "name": "SYSTANGO",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "TEAMLEASE": {
+      "name": "TEAMLEASE",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "THANGAMAYL": {
+      "name": "THANGAMAYL",
+      "sector": "Unmatched",
+      "score": 18.87
+    },
+    "GULPOLY": {
+      "name": "GULPOLY",
+      "sector": "Unmatched",
+      "score": 16.98
+    },
+    "HINDCOPPER": {
+      "name": "HINDCOPPER",
+      "sector": "Unmatched",
+      "score": 16.98
+    },
+    "OMAXAUTO": {
+      "name": "OMAXAUTO",
+      "sector": "Unmatched",
+      "score": 16.98
+    },
+    "SAHYADRI": {
+      "name": "SAHYADRI",
+      "sector": "Unmatched",
+      "score": 16.98
+    },
+    "ASHAPURMIN": {
+      "name": "ASHAPURMIN",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "ASIANPAINT": {
+      "name": "ASIANPAINT",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "BFINVEST": {
+      "name": "BFINVEST",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "BRAHMINFRA": {
+      "name": "BRAHMINFRA",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "CRIZAC": {
+      "name": "CRIZAC",
+      "sector": "Retailing",
+      "score": 16.51
+    },
+    "LUPIN": {
+      "name": "LUPIN",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 16.51
+    },
+    "539219": {
+      "name": "MUL",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "SILVERTUC": {
+      "name": "SILVERTUC",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "SPARC": {
+      "name": "SPARC",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 16.51
+    },
+    "505685": {
+      "name": "TAPARIA",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "TRANSRAILL": {
+      "name": "TRANSRAILL",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "WEL": {
+      "name": "WEL",
+      "sector": "Unmatched",
+      "score": 16.51
+    },
+    "CHENNPETRO": {
+      "name": "CHENNPETRO",
+      "sector": "Unmatched",
+      "score": 14.62
+    },
+    "526739": {
+      "name": "SHAWGELTIN",
+      "sector": "Unmatched",
+      "score": 14.62
+    },
+    "ALLDIGI": {
+      "name": "ALLDIGI",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "COFORGE": {
+      "name": "COFORGE",
+      "sector": "IT - Software",
+      "score": 14.15
+    },
+    "EMMVEE": {
+      "name": "EMMVEE",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "FORCEMOT": {
+      "name": "FORCEMOT",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "JAYBEE": {
+      "name": "JAYBEE",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "KAJARIACER": {
+      "name": "KAJARIACER",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "KPL": {
+      "name": "KPL",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "505693": {
+      "name": "LATIMMETAL",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "544695": {
+      "name": "MSAFE",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "ORIANA": {
+      "name": "ORIANA",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "PRAMARA": {
+      "name": "PRAMARA",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "PREMIERPOL": {
+      "name": "PREMIERPOL",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "PUNJABCHEM": {
+      "name": "PUNJABCHEM",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "524218": {
+      "name": "RESONANCE",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "SAPPL": {
+      "name": "SAPPL",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "SEAMECLTD": {
+      "name": "SEAMECLTD",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "SHADOWFAX": {
+      "name": "SHADOWFAX",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "SHANTIGOLD": {
+      "name": "SHANTIGOLD",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "TIMEX": {
+      "name": "TIMEX",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "526775": {
+      "name": "VALIANT",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "538565": {
+      "name": "VISTARAMAR",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "WEBELSOLAR": {
+      "name": "WEBELSOLAR",
+      "sector": "Unmatched",
+      "score": 14.15
+    },
+    "517514": {
+      "name": "DHINDIA",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "ECLERX": {
+      "name": "ECLERX",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "EMAMIPAP": {
+      "name": "EMAMIPAP",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "GOKULAGRO": {
+      "name": "GOKULAGRO",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "GPPL": {
+      "name": "GPPL",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "JAYNECOIND": {
+      "name": "JAYNECOIND",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "MANAKSTEEL": {
+      "name": "MANAKSTEEL",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "531287": {
+      "name": "NATPLASTI",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "ONDOOR": {
+      "name": "ONDOOR",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "539121": {
+      "name": "PALCO",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "SWARNSAR": {
+      "name": "SWARNSAR",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "VISAKAIND": {
+      "name": "VISAKAIND",
+      "sector": "Unmatched",
+      "score": 12.26
+    },
+    "ALOKINDS": {
+      "name": "ALOKINDS",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "ARSSBL": {
+      "name": "ARSSBL",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "DABUR": {
+      "name": "DABUR",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "DVL": {
+      "name": "DVL",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "GSMFOILS": {
+      "name": "GSMFOILS",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "HARDWYN": {
+      "name": "HARDWYN",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "HAVELLS": {
+      "name": "HAVELLS",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "HEG": {
+      "name": "HEG",
+      "sector": "Industrial Products",
+      "score": 11.79
+    },
+    "INDOTHAI": {
+      "name": "INDOTHAI",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "512233": {
+      "name": "JAYTEX",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "MARUTI": {
+      "name": "MARUTI",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "NILAINFRA": {
+      "name": "NILAINFRA",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "PALASHSECU": {
+      "name": "PALASHSECU",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "POKARNA": {
+      "name": "POKARNA",
+      "sector": "Consumer Durables",
+      "score": 11.79
+    },
+    "ROSSARI": {
+      "name": "ROSSARI",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "SOLEX": {
+      "name": "SOLEX",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "SPICEJET": {
+      "name": "SPICEJET",
+      "sector": "Transport Services",
+      "score": 11.79
+    },
+    "541358": {
+      "name": "UCIL",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "VSTIND": {
+      "name": "VSTIND",
+      "sector": "Unmatched",
+      "score": 11.79
+    },
+    "538546": {
+      "name": "BRPL",
+      "sector": "Unmatched",
+      "score": 10.38
+    },
+    "SAMBHV": {
+      "name": "SAMBHV",
+      "sector": "Unmatched",
+      "score": 10.38
+    },
+    "IOC": {
+      "name": "IOC",
+      "sector": "Unmatched",
+      "score": 9.91
+    },
+    "543914": {
+      "name": "SWATIPRO",
+      "sector": "Unmatched",
+      "score": 9.91
+    },
+    "ACUTAAS": {
+      "name": "ACUTAAS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ADVENZYMES": {
+      "name": "ADVENZYMES",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "AEROFLEX": {
+      "name": "AEROFLEX",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "AIRAN": {
+      "name": "AIRAN",
+      "sector": "IT - Services",
+      "score": 9.43
+    },
+    "AJMERA": {
+      "name": "AJMERA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "AMAL": {
+      "name": "AMAL",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 9.43
+    },
+    "ANANDRATHI": {
+      "name": "ANANDRATHI",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ANLON": {
+      "name": "ANLON",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ANTHEM": {
+      "name": "ANTHEM",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "APARINDS": {
+      "name": "APARINDS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "APCOTEXIND": {
+      "name": "APCOTEXIND",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "APEXECO": {
+      "name": "APEXECO",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "APLLTD": {
+      "name": "APLLTD",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ARCHIDPLY": {
+      "name": "ARCHIDPLY",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "526433": {
+      "name": "ASMTEC",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ATUL": {
+      "name": "ATUL",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 9.43
+    },
+    "AUROPHARMA": {
+      "name": "AUROPHARMA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "AVALON": {
+      "name": "AVALON",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "AVTNPL": {
+      "name": "AVTNPL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "BEDMUTHA": {
+      "name": "BEDMUTHA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "BERGEPAINT": {
+      "name": "BERGEPAINT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "543926": {
+      "name": "BIZOTIC",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "544335": {
+      "name": "BRGIL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "CARRARO": {
+      "name": "CARRARO",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "CASTROLIND": {
+      "name": "CASTROLIND",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "CENTEXT": {
+      "name": "CENTEXT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "CHAMBLFERT": {
+      "name": "CHAMBLFERT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "544514": {
+      "name": "CITYSQUARE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "COALINDIA": {
+      "name": "COALINDIA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "CRAFTSMAN": {
+      "name": "CRAFTSMAN",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "CUPID": {
+      "name": "CUPID",
+      "sector": "Personal Products",
+      "score": 9.43
+    },
+    "DCMSHRIRAM": {
+      "name": "DCMSHRIRAM",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "531923": {
+      "name": "DHAMPURE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "DHARMAJ": {
+      "name": "DHARMAJ",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "542013": {
+      "name": "DOLFIN",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "DOLLAR": {
+      "name": "DOLLAR",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ECOSMOBLTY": {
+      "name": "ECOSMOBLTY",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "EXCELSOFT": {
+      "name": "EXCELSOFT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "FONEBOX": {
+      "name": "FONEBOX",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "FRONTSP": {
+      "name": "FRONTSP",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GALAXYSURF": {
+      "name": "GALAXYSURF",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GANDHAR": {
+      "name": "GANDHAR",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GANECOS": {
+      "name": "GANECOS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GARUDA": {
+      "name": "GARUDA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GGBL": {
+      "name": "GGBL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GILLETTE": {
+      "name": "GILLETTE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GLAND": {
+      "name": "GLAND",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GRINDWELL": {
+      "name": "GRINDWELL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "539479": {
+      "name": "GTV",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "532070": {
+      "name": "GUJJUBHAI",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "GVT&D": {
+      "name": "GVT&D",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "HALDYNGL": {
+      "name": "HALDYNGL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "HBLENGINE": {
+      "name": "HBLENGINE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "HECPROJECT": {
+      "name": "HECPROJECT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "HFCL": {
+      "name": "HFCL",
+      "sector": "Telecom - Services",
+      "score": 9.43
+    },
+    "HINDALCO": {
+      "name": "HINDALCO",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "HONASA": {
+      "name": "HONASA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "IBULLSLTD": {
+      "name": "IBULLSLTD",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "INDOTECH": {
+      "name": "INDOTECH",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "INFY": {
+      "name": "INFY",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "IOLCP": {
+      "name": "IOLCP",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "JAGRAN": {
+      "name": "JAGRAN",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "542446": {
+      "name": "JONJUA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "KALYANKJIL": {
+      "name": "KALYANKJIL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "KANPRPLA": {
+      "name": "KANPRPLA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "524174": {
+      "name": "KESARPE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "MACPOWER": {
+      "name": "MACPOWER",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "MASTEK": {
+      "name": "MASTEK",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "MAYURUNIQ": {
+      "name": "MAYURUNIQ",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "MODINATUR": {
+      "name": "MODINATUR",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "MSPL": {
+      "name": "MSPL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "517554": {
+      "name": "NHCFOODS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "NYKAA": {
+      "name": "NYKAA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ORIENTHOT": {
+      "name": "ORIENTHOT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "PANACHE": {
+      "name": "PANACHE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "PARAS": {
+      "name": "PARAS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "544330": {
+      "name": "PARMESHWAR",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "PARTYCRUS": {
+      "name": "PARTYCRUS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "PRADPME": {
+      "name": "PRADPME",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "PTC": {
+      "name": "PTC",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "QPOWER": {
+      "name": "QPOWER",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RAJESHEXPO": {
+      "name": "RAJESHEXPO",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RAJPALAYAM": {
+      "name": "RAJPALAYAM",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "500360": {
+      "name": "RAPICUT",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RELIABLE": {
+      "name": "RELIABLE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RNBDENIMS": {
+      "name": "RNBDENIMS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "ROUTE": {
+      "name": "ROUTE",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RPEL": {
+      "name": "RPEL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RPPL": {
+      "name": "RPPL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RPTECH": {
+      "name": "RPTECH",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "RSL": {
+      "name": "RSL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SCANSTL": {
+      "name": "SCANSTL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SEDEMAC": {
+      "name": "SEDEMAC",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SEJALLTD": {
+      "name": "SEJALLTD",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SHAILY": {
+      "name": "SHAILY",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "540259": {
+      "name": "SHANGAR",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SHERA": {
+      "name": "SHERA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SHRJAGP": {
+      "name": "SHRJAGP",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "507998": {
+      "name": "SIMMOND",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "513472": {
+      "name": "SIMPLEXCAS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SJS": {
+      "name": "SJS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SKIPPER": {
+      "name": "SKIPPER",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "SPECTRUM": {
+      "name": "SPECTRUM",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "526231": {
+      "name": "STDSFAC",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "540738": {
+      "name": "STL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SURYODAY": {
+      "name": "SURYODAY",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "543373": {
+      "name": "SVRL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SWARAJ": {
+      "name": "SWARAJ",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "SYNCOMF": {
+      "name": "SYNCOMF",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "TANLA": {
+      "name": "TANLA",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "TDPOWERSYS": {
+      "name": "TDPOWERSYS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "TITAN": {
+      "name": "TITAN",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "524717": {
+      "name": "TITANBIO",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "TRITONV": {
+      "name": "TRITONV",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "UNIVASTU": {
+      "name": "UNIVASTU",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "V2RETAIL": {
+      "name": "V2RETAIL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "VGCL": {
+      "name": "VGCL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "WAAREERTL": {
+      "name": "WAAREERTL",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "WINDLAS": {
+      "name": "WINDLAS",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "WTICAB": {
+      "name": "WTICAB",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "544310": {
+      "name": "YASHHV",
+      "sector": "Unmatched",
+      "score": 9.43
+    },
+    "AARVI": {
+      "name": "AARVI",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "ACGL": {
+      "name": "ACGL",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "ASAL": {
+      "name": "ASAL",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "543943": {
+      "name": "ASARFI",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "BBTCL": {
+      "name": "BBTCL",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "504646": {
+      "name": "BGWTATO",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "FIEMIND": {
+      "name": "FIEMIND",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "523160": {
+      "name": "FOSECOC",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "GNFC": {
+      "name": "GNFC",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "509024": {
+      "name": "GOLDLEG",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "HINDZINC": {
+      "name": "HINDZINC",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "HPTL": {
+      "name": "HPTL",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "INFINIUM": {
+      "name": "INFINIUM",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "INFOBEAN": {
+      "name": "INFOBEAN",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "KKCL": {
+      "name": "KKCL",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "MEGAFLEX": {
+      "name": "MEGAFLEX",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "SPECIALITY": {
+      "name": "SPECIALITY",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "STUDDS": {
+      "name": "STUDDS",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "TBZ": {
+      "name": "TBZ",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "VMARCIND": {
+      "name": "VMARCIND",
+      "sector": "Unmatched",
+      "score": 7.55
+    },
+    "ADSL": {
+      "name": "ADSL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "AHLUCONT": {
+      "name": "AHLUCONT",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "508929": {
+      "name": "AIRLTD",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "AMNPLST": {
+      "name": "AMNPLST",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ASHOKA": {
+      "name": "ASHOKA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ASTEC": {
+      "name": "ASTEC",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ASTRAZEN": {
+      "name": "ASTRAZEN",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ATGL": {
+      "name": "ATGL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "AVANTIFEED": {
+      "name": "AVANTIFEED",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "AWHCL": {
+      "name": "AWHCL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "511634": {
+      "name": "AXENTRA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "509053": {
+      "name": "BANASFN",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "BBTC": {
+      "name": "BBTC",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "BHARATRAS": {
+      "name": "BHARATRAS",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "BLAL": {
+      "name": "BLAL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "BLBLIMITED": {
+      "name": "BLBLIMITED",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "BNAGROCHEM": {
+      "name": "BNAGROCHEM",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "BRITANNIA": {
+      "name": "BRITANNIA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "CESC": {
+      "name": "CESC",
+      "sector": "Power",
+      "score": 7.08
+    },
+    "CIEINDIA": {
+      "name": "CIEINDIA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "CMRSL": {
+      "name": "CMRSL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "542866": {
+      "name": "COLAB",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "531472": {
+      "name": "CYBELEIND",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "DATAMATICS": {
+      "name": "DATAMATICS",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "DBCORP": {
+      "name": "DBCORP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "539559": {
+      "name": "DEEPAI",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "DELTACORP": {
+      "name": "DELTACORP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ELITECON": {
+      "name": "ELITECON",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "EPACK": {
+      "name": "EPACK",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "531502": {
+      "name": "ESARIND",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "FIRSTCRY": {
+      "name": "FIRSTCRY",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "FOCE": {
+      "name": "FOCE",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "526727": {
+      "name": "GARNET",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "GLOTTIS": {
+      "name": "GLOTTIS",
+      "sector": "Transport Services",
+      "score": 7.08
+    },
+    "GODREJCP": {
+      "name": "GODREJCP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "542682": {
+      "name": "HARISH",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "HINDWAREAP": {
+      "name": "HINDWAREAP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "HMAAGRO": {
+      "name": "HMAAGRO",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "HRYNSHP": {
+      "name": "HRYNSHP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ICICIGI": {
+      "name": "ICICIGI",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ISTLTD": {
+      "name": "ISTLTD",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "IVALUE": {
+      "name": "IVALUE",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "JKLAKSHMI": {
+      "name": "JKLAKSHMI",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "JPOLYINVST": {
+      "name": "JPOLYINVST",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "JTEKTINDIA": {
+      "name": "JTEKTINDIA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "KAMAHOLD": {
+      "name": "KAMAHOLD",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "KEC": {
+      "name": "KEC",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "KPIGREEN": {
+      "name": "KPIGREEN",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "521167": {
+      "name": "MAXGROW",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "MHRIL": {
+      "name": "MHRIL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "NAHARCAP": {
+      "name": "NAHARCAP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "NEAGI": {
+      "name": "NEAGI",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "508905": {
+      "name": "NEXOME",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "544296": {
+      "name": "NISUS",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "531889": {
+      "name": "NWIL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "OLECTRA": {
+      "name": "OLECTRA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ONMOBILE": {
+      "name": "ONMOBILE",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "OSWALPUMPS": {
+      "name": "OSWALPUMPS",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "PACEDIGITK": {
+      "name": "PACEDIGITK",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "539143": {
+      "name": "PANTH",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "PASHUPATI": {
+      "name": "PASHUPATI",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "PGHH": {
+      "name": "PGHH",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "PNCINFRA": {
+      "name": "PNCINFRA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "506605": {
+      "name": "POLYCHEM",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "PRECAM": {
+      "name": "PRECAM",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "530589": {
+      "name": "PRIMAPLA",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "530695": {
+      "name": "PRIMEPRO",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "519299": {
+      "name": "PRIMIND",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "PYRAMID": {
+      "name": "PYRAMID",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "526873": {
+      "name": "RAJSEC",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "RAMKY": {
+      "name": "RAMKY",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "531583": {
+      "name": "RAP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "RELAXO": {
+      "name": "RELAXO",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "512115": {
+      "name": "ROSEMER",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "512047": {
+      "name": "ROYALIND",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "RPSGVENT": {
+      "name": "RPSGVENT",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "504346": {
+      "name": "RRP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "530929": {
+      "name": "RRPDEFENSE",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "RTNPOWER": {
+      "name": "RTNPOWER",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "RVHL": {
+      "name": "RVHL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SAGCEM": {
+      "name": "SAGCEM",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SALASAR": {
+      "name": "SALASAR",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SANOFICONR": {
+      "name": "SANOFICONR",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SHAKTIPUMP": {
+      "name": "SHAKTIPUMP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SHEKHAWATI": {
+      "name": "SHEKHAWATI",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "531169": {
+      "name": "SKPSEC",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "521178": {
+      "name": "SRMCL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "530821": {
+      "name": "SSPDL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SUBROS": {
+      "name": "SUBROS",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "SUMEETINDS": {
+      "name": "SUMEETINDS",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SUPRAJIT": {
+      "name": "SUPRAJIT",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SURAJEST": {
+      "name": "SURAJEST",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SUYOG": {
+      "name": "SUYOG",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SWANCORP": {
+      "name": "SWANCORP",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "SYMPHONY": {
+      "name": "SYMPHONY",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "521228": {
+      "name": "TATIAGLOB",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "TCC": {
+      "name": "TCC",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "THERMAX": {
+      "name": "THERMAX",
+      "sector": "Electrical Equipment",
+      "score": 7.08
+    },
+    "TVSELECT": {
+      "name": "TVSELECT",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "VEDL": {
+      "name": "VEDL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "543931": {
+      "name": "VEEFIN",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "VHL": {
+      "name": "VHL",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "VSTTILLERS": {
+      "name": "VSTTILLERS",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "WAAREEINDO": {
+      "name": "WAAREEINDO",
+      "sector": "Unmatched",
+      "score": 7.08
+    },
+    "ARIES": {
+      "name": "ARIES",
+      "sector": "Unmatched",
+      "score": 5.66
+    },
+    "3BBLACKBIO": {
+      "name": "3BBLACKBIO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "5PAISA": {
+      "name": "5PAISA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542012": {
+      "name": "A1L",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AARON": {
+      "name": "AARON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AARTECH": {
+      "name": "AARTECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AARTIPHARM": {
+      "name": "AARTIPHARM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AAVAS": {
+      "name": "AAVAS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ABCOTS": {
+      "name": "ABCOTS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ACCENTMIC": {
+      "name": "ACCENTMIC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530043": {
+      "name": "ACKNIT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ADANIENSOL": {
+      "name": "ADANIENSOL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ADFFOODS": {
+      "name": "ADFFOODS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ADISOFT": {
+      "name": "ADISOFT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ADOR": {
+      "name": "ADOR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ADVANCE": {
+      "name": "ADVANCE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "506947": {
+      "name": "ADVPETR-B",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539196": {
+      "name": "AEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AEROENTER": {
+      "name": "AEROENTER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AEROPLANE": {
+      "name": "AEROPLANE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AFFLE": {
+      "name": "AFFLE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AGI": {
+      "name": "AGI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AHCL": {
+      "name": "AHCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AJOONI": {
+      "name": "AJOONI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AKCAPIT": {
+      "name": "AKCAPIT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AKUMS": {
+      "name": "AKUMS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539115": {
+      "name": "ALANSCOTT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ALCODIS": {
+      "name": "ALCODIS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ALMONDZ": {
+      "name": "ALMONDZ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ALPHAGEO": {
+      "name": "ALPHAGEO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "519471": {
+      "name": "AMBARPIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AMBUJACEM": {
+      "name": "AMBUJACEM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AMCL": {
+      "name": "AMCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AMRUTANJAN": {
+      "name": "AMRUTANJAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ANMOL": {
+      "name": "ANMOL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ANTELOPUS": {
+      "name": "ANTELOPUS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ANYA": {
+      "name": "ANYA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ANZEN": {
+      "name": "ANZEN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523537": {
+      "name": "APMIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "APOLLOTYRE": {
+      "name": "APOLLOTYRE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "APRAMEYA": {
+      "name": "APRAMEYA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "506979": {
+      "name": "APTPACK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "APTUS": {
+      "name": "APTUS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ARFIN": {
+      "name": "ARFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ARIS": {
+      "name": "ARIS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ARVSMART": {
+      "name": "ARVSMART",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538716": {
+      "name": "ARYACAPM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ASHIKAG": {
+      "name": "ASHIKAG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ASHWINI": {
+      "name": "ASHWINI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ASKAUTOLTD": {
+      "name": "ASKAUTOLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "541865": {
+      "name": "ASRL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ASSAMENT": {
+      "name": "ASSAMENT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ASTERDM": {
+      "name": "ASTERDM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ASTRAMICRO": {
+      "name": "ASTRAMICRO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ATLANTAELE": {
+      "name": "ATLANTAELE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ATULAUTO": {
+      "name": "ATULAUTO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "532090": {
+      "name": "ATVOENT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530233": {
+      "name": "AUROLAB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AURUM": {
+      "name": "AURUM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AXTEL": {
+      "name": "AXTEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BAGFILMS": {
+      "name": "BAGFILMS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BAIDFIN": {
+      "name": "BAIDFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BAJAJCON": {
+      "name": "BAJAJCON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BAJAJHLDNG": {
+      "name": "BAJAJHLDNG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BALAXI": {
+      "name": "BALAXI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539834": {
+      "name": "BALGOPAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "519295": {
+      "name": "BAMBINO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BANSALWIRE": {
+      "name": "BANSALWIRE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "513502": {
+      "name": "BAROEXT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "524687": {
+      "name": "BASANTGL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BBL": {
+      "name": "BBL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BBOX": {
+      "name": "BBOX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "517246": {
+      "name": "BCCFUBA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BCP": {
+      "name": "BCP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "524828": {
+      "name": "BDH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BEACON": {
+      "name": "BEACON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BEEKAY": {
+      "name": "BEEKAY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BEL": {
+      "name": "BEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BELRISE": {
+      "name": "BELRISE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544052": {
+      "name": "BENCHMARK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BGLOBAL": {
+      "name": "BGLOBAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BHAGYANGR": {
+      "name": "BHAGYANGR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BHARTIARTL": {
+      "name": "BHARTIARTL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BHARTIHEXA": {
+      "name": "BHARTIHEXA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540956": {
+      "name": "BHATIA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544551": {
+      "name": "BHAVIK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BHEL": {
+      "name": "BHEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514272": {
+      "name": "BHILSPIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BI": {
+      "name": "BI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BIRLACABLE": {
+      "name": "BIRLACABLE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BIRLACORPN": {
+      "name": "BIRLACORPN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BLKASHYAP": {
+      "name": "BLKASHYAP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BLUEWATER": {
+      "name": "BLUEWATER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542669": {
+      "name": "BMW",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543971": {
+      "name": "BONDADA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514440": {
+      "name": "BPAGRI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543543": {
+      "name": "BRRL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BSOFT": {
+      "name": "BSOFT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "BTTL": {
+      "name": "BTTL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CALSOFT": {
+      "name": "CALSOFT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CARYSIL": {
+      "name": "CARYSIL",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "CCL": {
+      "name": "CCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514336": {
+      "name": "CCME",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514171": {
+      "name": "CEETAIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CEINSYS": {
+      "name": "CEINSYS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CEMPRO": {
+      "name": "CEMPRO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CENTURYPLY": {
+      "name": "CENTURYPLY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CERA": {
+      "name": "CERA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543920": {
+      "name": "CFF",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CHALET": {
+      "name": "CHALET",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CHEMBOND": {
+      "name": "CHEMBOND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "519477": {
+      "name": "CIANAGRO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538786": {
+      "name": "CITIZEN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CLASSICEIL": {
+      "name": "CLASSICEIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "COASTCORP": {
+      "name": "COASTCORP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "513353": {
+      "name": "COCHINM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "COMMITTED": {
+      "name": "COMMITTED",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "COMPUSOFT": {
+      "name": "COMPUSOFT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "COMSYN": {
+      "name": "COMSYN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542727": {
+      "name": "CPML",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CPPLUS": {
+      "name": "CPPLUS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538770": {
+      "name": "CRANEINFRA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "512093": {
+      "name": "CRANESSOFT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CREDITACC": {
+      "name": "CREDITACC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CREST": {
+      "name": "CREST",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523105": {
+      "name": "CROPSTER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CTE": {
+      "name": "CTE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CUDML": {
+      "name": "CUDML",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CYBERTECH": {
+      "name": "CYBERTECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "CYIENT": {
+      "name": "CYIENT",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "532329": {
+      "name": "DANLAW",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DATAPATTNS": {
+      "name": "DATAPATTNS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DAVANGERE": {
+      "name": "DAVANGERE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DBOL": {
+      "name": "DBOL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DBSTOCKBRO": {
+      "name": "DBSTOCKBRO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DCMNVL": {
+      "name": "DCMNVL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DCW": {
+      "name": "DCW",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "DEEDEV": {
+      "name": "DEEDEV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DEEPAKNTR": {
+      "name": "DEEPAKNTR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514030": {
+      "name": "DEEPAKSPIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DEEPINDS": {
+      "name": "DEEPINDS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DELPHIFX": {
+      "name": "DELPHIFX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DESTINY": {
+      "name": "DESTINY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DEVYANI": {
+      "name": "DEVYANI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "521216": {
+      "name": "DHANROTO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DHUNINV": {
+      "name": "DHUNINV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DIACABS": {
+      "name": "DIACABS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DIAMINESQ": {
+      "name": "DIAMINESQ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DISHTV": {
+      "name": "DISHTV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DIVGIITTS": {
+      "name": "DIVGIITTS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DIVISLAB": {
+      "name": "DIVISLAB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DRAGARWQ": {
+      "name": "DRAGARWQ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DRSDILIP": {
+      "name": "DRSDILIP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DTIL": {
+      "name": "DTIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DYNAMATECH": {
+      "name": "DYNAMATECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "DYNAMIC": {
+      "name": "DYNAMIC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "E2E": {
+      "name": "E2E",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EBGNG": {
+      "name": "EBGNG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526703": {
+      "name": "ECOPLAST",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "EFFWA": {
+      "name": "EFFWA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EMAMIREAL": {
+      "name": "EMAMIREAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EMCURE": {
+      "name": "EMCURE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538882": {
+      "name": "EMERALD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EMIL": {
+      "name": "EMIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EMKAY": {
+      "name": "EMKAY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "512441": {
+      "name": "ENBETRD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ENKEIWHEL": {
+      "name": "ENKEIWHEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EPACKPEB": {
+      "name": "EPACKPEB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ERIS": {
+      "name": "ERIS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ESABINDIA": {
+      "name": "ESABINDIA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ESAFSFB": {
+      "name": "ESAFSFB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "532016": {
+      "name": "ESPIRE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ESTER": {
+      "name": "ESTER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EVEREADY": {
+      "name": "EVEREADY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EXPLEOSOL": {
+      "name": "EXPLEOSOL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "FDC": {
+      "name": "FDC",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "FERMENTA": {
+      "name": "FERMENTA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531191": {
+      "name": "FILTRON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "FISCHER": {
+      "name": "FISCHER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "FMGOETZE": {
+      "name": "FMGOETZE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GABRIEL": {
+      "name": "GABRIEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GAEL": {
+      "name": "GAEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GALLANTT": {
+      "name": "GALLANTT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540097": {
+      "name": "GAMCO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GARFIBRES": {
+      "name": "GARFIBRES",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GATEWAY": {
+      "name": "GATEWAY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GAYAPROJ": {
+      "name": "GAYAPROJ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GEEKAYWIRE": {
+      "name": "GEEKAYWIRE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539486": {
+      "name": "GEETANJ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GENSOL": {
+      "name": "GENSOL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GESHIP": {
+      "name": "GESHIP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GFLLIMITED": {
+      "name": "GFLLIMITED",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GFSTEELS": {
+      "name": "GFSTEELS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GKB": {
+      "name": "GKB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GLENMARK": {
+      "name": "GLENMARK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "513528": {
+      "name": "GLITTEKG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544665": {
+      "name": "GLOBALLOG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GLOBALPET": {
+      "name": "GLOBALPET",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GLOBUSSPR": {
+      "name": "GLOBUSSPR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GLOSTERLTD": {
+      "name": "GLOSTERLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GMRAIRPORT": {
+      "name": "GMRAIRPORT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GOCOLORS": {
+      "name": "GOCOLORS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GODFRYPHLP": {
+      "name": "GODFRYPHLP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GODREJIND": {
+      "name": "GODREJIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544504": {
+      "name": "GOELCONS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GOKEX": {
+      "name": "GOKEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GOKUL": {
+      "name": "GOKUL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GOLDIAM": {
+      "name": "GOLDIAM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523676": {
+      "name": "GOLKUNDIA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GRADIENTE": {
+      "name": "GRADIENTE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GRANULES": {
+      "name": "GRANULES",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GRCL": {
+      "name": "GRCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GREENPANEL": {
+      "name": "GREENPANEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GREENPLY": {
+      "name": "GREENPLY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GRETEX": {
+      "name": "GRETEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539522": {
+      "name": "GROVY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544675": {
+      "name": "GTIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GUJALKALI": {
+      "name": "GUJALKALI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "513507": {
+      "name": "GUJCONT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "GVPIL": {
+      "name": "GVPIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "537839": {
+      "name": "HBGHOTELS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HBPOR": {
+      "name": "HBPOR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HCLTECH": {
+      "name": "HCLTECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HDFCBANK": {
+      "name": "HDFCBANK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HDFCLIFE": {
+      "name": "HDFCLIFE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539984": {
+      "name": "HIIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HINDCON": {
+      "name": "HINDCON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HINDUNILVR": {
+      "name": "HINDUNILVR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526717": {
+      "name": "HPBL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530055": {
+      "name": "HRMNYCP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HTMEDIA": {
+      "name": "HTMEDIA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "504375": {
+      "name": "IDREAM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "IEX": {
+      "name": "IEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "535667": {
+      "name": "IFINSEC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539692": {
+      "name": "IFINSER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531997": {
+      "name": "IKOMA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "IMAGICAA": {
+      "name": "IMAGICAA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "IMPAL": {
+      "name": "IMPAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INDIGRID": {
+      "name": "INDIGRID",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INDOAMIN": {
+      "name": "INDOAMIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INDOMIM": {
+      "name": "INDOMIM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INDSWFTLAB": {
+      "name": "INDSWFTLAB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INDUSINDBK": {
+      "name": "INDUSINDBK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "541353": {
+      "name": "INNOVATORS",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "533315": {
+      "name": "INOVSYNTH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531314": {
+      "name": "INTCAPL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INTEGRITY": {
+      "name": "INTEGRITY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INVICTA": {
+      "name": "INVICTA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "INVPRECQ": {
+      "name": "INVPRECQ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "IRCTC": {
+      "name": "IRCTC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "IVP": {
+      "name": "IVP",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "544005": {
+      "name": "Intellig Sup Tru",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "JAGSNPHARM": {
+      "name": "JAGSNPHARM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JAINREC": {
+      "name": "JAINREC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JARO": {
+      "name": "JARO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "500220": {
+      "name": "JASCHIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514318": {
+      "name": "JATTAINDUS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "506520": {
+      "name": "JAYCH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JEYYAM": {
+      "name": "JEYYAM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531550": {
+      "name": "JHACC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JINDRILL": {
+      "name": "JINDRILL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JINDWORLD": {
+      "name": "JINDWORLD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JIWANRAM": {
+      "name": "JIWANRAM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JKIPL": {
+      "name": "JKIPL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JSLL": {
+      "name": "JSLL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JSWSTEEL": {
+      "name": "JSWSTEEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "JTLIND": {
+      "name": "JTLIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "534796": {
+      "name": "JUJHARLOGI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "516078": {
+      "name": "JUMBO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543939": {
+      "name": "KAKA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526935": {
+      "name": "KALIND",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "544023": {
+      "name": "KALYANI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KAMATHOTEL": {
+      "name": "KAMATHOTEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KANSAINER": {
+      "name": "KANSAINER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KAPSTON": {
+      "name": "KAPSTON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531784": {
+      "name": "KCLINFRA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KCP": {
+      "name": "KCP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KCPSUGIND": {
+      "name": "KCPSUGIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KDL": {
+      "name": "KDL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KEN": {
+      "name": "KEN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KENNAMET": {
+      "name": "KENNAMET",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KERNEX": {
+      "name": "KERNEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "537392": {
+      "name": "KETOMOTORS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KHAICHEM": {
+      "name": "KHAICHEM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KIRIINDUS": {
+      "name": "KIRIINDUS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KKJEWELS": {
+      "name": "KKJEWELS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KNACK": {
+      "name": "KNACK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KOTHARIPET": {
+      "name": "KOTHARIPET",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KOVAI": {
+      "name": "KOVAI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530139": {
+      "name": "KREONFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "500248": {
+      "name": "KRISNAFILA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KRITINUT": {
+      "name": "KRITINUT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KRMAYURVED": {
+      "name": "KRMAYURVED",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KRN": {
+      "name": "KRN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KRSNAA": {
+      "name": "KRSNAA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KRYSTAL": {
+      "name": "KRYSTAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KSE": {
+      "name": "KSE",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "533289": {
+      "name": "KTIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "511728": {
+      "name": "KZLFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LADDERUP": {
+      "name": "LADDERUP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "505302": {
+      "name": "LAKSHMIEW",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LAKSHMIMIL": {
+      "name": "LAKSHMIMIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "532275": {
+      "name": "LANDMARC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LAOPALA": {
+      "name": "LAOPALA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LATTEYS": {
+      "name": "LATTEYS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LAURUSLABS": {
+      "name": "LAURUSLABS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "532829": {
+      "name": "LEHAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LEMERITE": {
+      "name": "LEMERITE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LEMONTREE": {
+      "name": "LEMONTREE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LENSKART": {
+      "name": "LENSKART",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LGBBROSLTD": {
+      "name": "LGBBROSLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LIBERTSHOE": {
+      "name": "LIBERTSHOE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "507759": {
+      "name": "LIMECHM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LKPSEC": {
+      "name": "LKPSEC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LORDSCHLO": {
+      "name": "LORDSCHLO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "501261": {
+      "name": "LORDSMARK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LOVABLE": {
+      "name": "LOVABLE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LPDC": {
+      "name": "LPDC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544518": {
+      "name": "LTELEVATOR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LTM": {
+      "name": "LTM",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "LTTS": {
+      "name": "LTTS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "LYKALABS": {
+      "name": "LYKALABS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MADHUCON": {
+      "name": "MADHUCON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MADHUSUDAN": {
+      "name": "MADHUSUDAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MAHAPEXLTD": {
+      "name": "MAHAPEXLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MAHASTEEL": {
+      "name": "MAHASTEEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MAHLOG": {
+      "name": "MAHLOG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MAKERSL": {
+      "name": "MAKERSL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MALUPAPER": {
+      "name": "MALUPAPER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MANALIPETC": {
+      "name": "MANALIPETC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MANAPPURAM": {
+      "name": "MANAPPURAM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MANORG": {
+      "name": "MANORG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "500206": {
+      "name": "MARGOFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MARKSANS": {
+      "name": "MARKSANS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MASTER": {
+      "name": "MASTER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MASTERTR": {
+      "name": "MASTERTR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MATRIMONY": {
+      "name": "MATRIMONY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MAXHEALTH": {
+      "name": "MAXHEALTH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MAZDA": {
+      "name": "MAZDA",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "MBLINFRA": {
+      "name": "MBLINFRA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MCX": {
+      "name": "MCX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MEDIASSIST": {
+      "name": "MEDIASSIST",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MEGASTAR": {
+      "name": "MEGASTAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539012": {
+      "name": "MEGRISOFT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531127": {
+      "name": "MENAMANI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MENONBE": {
+      "name": "MENONBE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MFML": {
+      "name": "MFML",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MGEL": {
+      "name": "MGEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MICEL": {
+      "name": "MICEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MKEXIM": {
+      "name": "MKEXIM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MMP": {
+      "name": "MMP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "519287": {
+      "name": "MODAIRY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "515008": {
+      "name": "MODINSULAT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MODISONLTD": {
+      "name": "MODISONLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MOKSH": {
+      "name": "MOKSH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MOLDTECH": {
+      "name": "MOLDTECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MONOLITH": {
+      "name": "MONOLITH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MOTOGENFIN": {
+      "name": "MOTOGENFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "532470": {
+      "name": "MPFSL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MPHASIS": {
+      "name": "MPHASIS",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "544553": {
+      "name": "MPKSTEELS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MPSLTD": {
+      "name": "MPSLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MRF": {
+      "name": "MRF",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "MSL": {
+      "name": "MSL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MTARTECH": {
+      "name": "MTARTECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540254": {
+      "name": "MTPL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MUNJALAU": {
+      "name": "MUNJALAU",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "MYMUDRA": {
+      "name": "MYMUDRA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NAHARSPING": {
+      "name": "NAHARSPING",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531289": {
+      "name": "NATFIT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "502587": {
+      "name": "NATHIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NAVA": {
+      "name": "NAVA",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "NAVINFLUOR": {
+      "name": "NAVINFLUOR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NBIFIN": {
+      "name": "NBIFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NCC": {
+      "name": "NCC",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "NECCLTD": {
+      "name": "NECCLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539016": {
+      "name": "NEIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NELCAST": {
+      "name": "NELCAST",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "NEPHROCARE": {
+      "name": "NEPHROCARE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NGLFINE": {
+      "name": "NGLFINE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NICCOPAR": {
+      "name": "NICCOPAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NIITLTD": {
+      "name": "NIITLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NILASPACES": {
+      "name": "NILASPACES",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NINSYS": {
+      "name": "NINSYS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544495": {
+      "name": "NISMGMT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NITINSPIN": {
+      "name": "NITINSPIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NMDC": {
+      "name": "NMDC",
+      "sector": "Minerals & Mining",
+      "score": 4.72
+    },
+    "NOIDATOLL": {
+      "name": "NOIDATOLL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544205": {
+      "name": "NPL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530127": {
+      "name": "NPRFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NRBBEARING": {
+      "name": "NRBBEARING",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NRL": {
+      "name": "NRL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "NSIL": {
+      "name": "NSIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530219": {
+      "name": "NUTRICIRCLE",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "OBCL": {
+      "name": "OBCL",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "ODYCORP": {
+      "name": "ODYCORP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "OFSS": {
+      "name": "OFSS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526415": {
+      "name": "OKPLA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "OLIL": {
+      "name": "OLIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "521105": {
+      "name": "OLYMPTX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "532167": {
+      "name": "OMKARPH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ORIENTCER": {
+      "name": "ORIENTCER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ORIENTELEC": {
+      "name": "ORIENTELEC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "OSWALSEEDS": {
+      "name": "OSWALSEEDS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "500319": {
+      "name": "OSWALSUG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PACIFICI": {
+      "name": "PACIFICI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PAISALO": {
+      "name": "PAISALO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538860": {
+      "name": "PANAFIC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PAR": {
+      "name": "PAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PARADEEP": {
+      "name": "PARADEEP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540359": {
+      "name": "PARMAX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542694": {
+      "name": "PARSHVA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "541347": {
+      "name": "PARVATI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "511734": {
+      "name": "PASUFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PASUPTAC": {
+      "name": "PASUPTAC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PATANJALI": {
+      "name": "PATANJALI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PCCL": {
+      "name": "PCCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PERFECT": {
+      "name": "PERFECT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PETRONET": {
+      "name": "PETRONET",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PGHL": {
+      "name": "PGHL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PGIL": {
+      "name": "PGIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PHOENIXLTD": {
+      "name": "PHOENIXLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PHOENXINTL": {
+      "name": "PHOENXINTL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PILANIINVS": {
+      "name": "PILANIINVS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PIONRINV": {
+      "name": "PIONRINV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PML": {
+      "name": "PML",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PNGJL": {
+      "name": "PNGJL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "POLICYBZR": {
+      "name": "POLICYBZR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "POLYCAB": {
+      "name": "POLYCAB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "POLYSIL": {
+      "name": "POLYSIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "POONAWALLA": {
+      "name": "POONAWALLA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "POSITRON": {
+      "name": "POSITRON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PPSL": {
+      "name": "PPSL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540717": {
+      "name": "PQIF",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PREMIERENE": {
+      "name": "PREMIERENE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543363": {
+      "name": "PREVEST",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PRICOLLTD": {
+      "name": "PRICOLLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PRITIKAUTO": {
+      "name": "PRITIKAUTO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PRIVISCL": {
+      "name": "PRIVISCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PROZONER": {
+      "name": "PROZONER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530077": {
+      "name": "PURETROP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544191": {
+      "name": "PURPLEFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PVRINOX": {
+      "name": "PVRINOX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538540": {
+      "name": "RAAMA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RACE": {
+      "name": "RACE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RADIANTCMS": {
+      "name": "RADIANTCMS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526813": {
+      "name": "RAGHUNAT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RAJINDLTD": {
+      "name": "RAJINDLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RAJRATAN": {
+      "name": "RAJRATAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RAMAPHO": {
+      "name": "RAMAPHO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RAMASTEEL": {
+      "name": "RAMASTEEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523289": {
+      "name": "RAMAVISION",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RAMCOIND": {
+      "name": "RAMCOIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RAMCOSYS": {
+      "name": "RAMCOSYS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RANEHOLDIN": {
+      "name": "RANEHOLDIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RBLBANK": {
+      "name": "RBLBANK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "533285": {
+      "name": "RDBIPL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544755": {
+      "name": "RECODE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "REDINGTON": {
+      "name": "REDINGTON",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "REFEX": {
+      "name": "REFEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RELIANCE": {
+      "name": "RELIANCE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RELIGARE": {
+      "name": "RELIGARE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RGL": {
+      "name": "RGL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540590": {
+      "name": "RIDDHICORP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RILINFRA": {
+      "name": "RILINFRA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RISHABH": {
+      "name": "RISHABH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526492": {
+      "name": "RISHIROOP",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "RNFI": {
+      "name": "RNFI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RRIL": {
+      "name": "RRIL",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "RRKABEL": {
+      "name": "RRKABEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540082": {
+      "name": "RSTL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RTNINDIA": {
+      "name": "RTNINDIA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RUBFILA": {
+      "name": "RUBFILA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RUBICON": {
+      "name": "RUBICON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "RULKA": {
+      "name": "RULKA",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "SAB": {
+      "name": "SAB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SACHEEROME": {
+      "name": "SACHEEROME",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SAGARDEEP": {
+      "name": "SAGARDEEP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAGILITY": {
+      "name": "SAGILITY",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "SAHANA": {
+      "name": "SAHANA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAHLIBHFI": {
+      "name": "SAHLIBHFI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAICAPI": {
+      "name": "SAICAPI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAILIFE": {
+      "name": "SAILIFE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAKHTISUG": {
+      "name": "SAKHTISUG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAMMAANCAP": {
+      "name": "SAMMAANCAP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAMPANN": {
+      "name": "SAMPANN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543897": {
+      "name": "SANCODE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523116": {
+      "name": "SANCTRN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SANDUMA": {
+      "name": "SANDUMA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "524703": {
+      "name": "SANDUPHQ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SANGANI": {
+      "name": "SANGANI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SANGINITA": {
+      "name": "SANGINITA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SANSERA": {
+      "name": "SANSERA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514280": {
+      "name": "SANTETX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SARDAEN": {
+      "name": "SARDAEN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SARLAPOLY": {
+      "name": "SARLAPOLY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SARTELE": {
+      "name": "SARTELE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "505703": {
+      "name": "SATANIBRG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SAWALIYA": {
+      "name": "SAWALIYA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SBC": {
+      "name": "SBC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SBCL": {
+      "name": "SBCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544074": {
+      "name": "SBVCL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SCPL": {
+      "name": "SCPL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543782": {
+      "name": "SEALMATIC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SEIL": {
+      "name": "SEIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SEITINVIT": {
+      "name": "SEITINVIT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SEPC": {
+      "name": "SEPC",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "512399": {
+      "name": "SERA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SESHAPAPER": {
+      "name": "SESHAPAPER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SGFIN": {
+      "name": "SGFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHAH": {
+      "name": "SHAH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHARDACROP": {
+      "name": "SHARDACROP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHETHJI": {
+      "name": "SHETHJI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530797": {
+      "name": "SHGANEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHILPAMED": {
+      "name": "SHILPAMED",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHIVAUM": {
+      "name": "SHIVAUM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHRADHA": {
+      "name": "SHRADHA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHREDIGCEM": {
+      "name": "SHREDIGCEM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHRITECH": {
+      "name": "SHRITECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SHUKRAPHAR": {
+      "name": "SHUKRAPHAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SIDDHICOTS": {
+      "name": "SIDDHICOTS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SIDDHIKA": {
+      "name": "SIDDHIKA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SIGIND": {
+      "name": "SIGIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SIGMA": {
+      "name": "SIGMA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SILINV": {
+      "name": "SILINV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544810": {
+      "name": "SILL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543536": {
+      "name": "SILVERPRL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SINCLAIR": {
+      "name": "SINCLAIR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530977": {
+      "name": "SKCIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SKMEGGPROD": {
+      "name": "SKMEGGPROD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SKYGOLD": {
+      "name": "SKYGOLD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SMARTLINK": {
+      "name": "SMARTLINK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542034": {
+      "name": "SMGOLD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "512014": {
+      "name": "SOBME",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SOLARINDS": {
+      "name": "SOLARINDS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SONAMLTD": {
+      "name": "SONAMLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SONATSOFTW": {
+      "name": "SONATSOFTW",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SOTL": {
+      "name": "SOTL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542376": {
+      "name": "SPACAPS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SPANDANA": {
+      "name": "SPANDANA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526827": {
+      "name": "SPICEISLIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539895": {
+      "name": "SPICELOUNG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543464": {
+      "name": "SPITZE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SPLPETRO": {
+      "name": "SPLPETRO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SPORTKING": {
+      "name": "SPORTKING",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SPUNWEB": {
+      "name": "SPUNWEB",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SRF": {
+      "name": "SRF",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SRIVASAVI": {
+      "name": "SRIVASAVI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523222": {
+      "name": "SRMENERGY",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SSWL": {
+      "name": "SSWL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "513488": {
+      "name": "SSWRL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "STAR": {
+      "name": "STAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "STEELCAS": {
+      "name": "STEELCAS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "STEL": {
+      "name": "STEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "STLSTRINF": {
+      "name": "STLSTRINF",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "STYLAMIND": {
+      "name": "STYLAMIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530231": {
+      "name": "SUBSM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543828": {
+      "name": "SUDARSHAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUMIT": {
+      "name": "SUMIT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUMMITSEC": {
+      "name": "SUMMITSEC",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUNDROP": {
+      "name": "SUNDROP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531433": {
+      "name": "SUNGOLD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUNRAKSHAK": {
+      "name": "SUNRAKSHAK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUNSHIEL": {
+      "name": "SUNSHIEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUNTV": {
+      "name": "SUNTV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "526133": {
+      "name": "SUPERTEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540168": {
+      "name": "SUPRAPFSL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUPREMEINF": {
+      "name": "SUPREMEINF",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUPRIYA": {
+      "name": "SUPRIYA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "518075": {
+      "name": "SURAJ",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SURYALAXMI": {
+      "name": "SURYALAXMI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SURYAROSNI": {
+      "name": "SURYAROSNI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544793": {
+      "name": "SUSAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SUTLEJTEX": {
+      "name": "SUTLEJTEX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543799": {
+      "name": "SVJ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SVLL": {
+      "name": "SVLL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SWARAJENG": {
+      "name": "SWARAJENG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539278": {
+      "name": "SYMBIOX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SYRMA": {
+      "name": "SYRMA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531173": {
+      "name": "SYSCHEM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TAINWALCHM": {
+      "name": "TAINWALCHM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TAKE": {
+      "name": "TAKE",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "538987": {
+      "name": "TALBROSENG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "506854": {
+      "name": "TANFACIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "540332": {
+      "name": "TANVI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TBI": {
+      "name": "TBI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TCS": {
+      "name": "TCS",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "TECHLABS": {
+      "name": "TECHLABS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TEJA": {
+      "name": "TEJA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531628": {
+      "name": "TEJASSVI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TENNIND": {
+      "name": "TENNIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TEXINFRA": {
+      "name": "TEXINFRA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TGVSL": {
+      "name": "TGVSL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "THYROCARE": {
+      "name": "THYROCARE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TIGERLOGS": {
+      "name": "TIGERLOGS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "523752": {
+      "name": "TIHIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TIIL": {
+      "name": "TIIL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "503663": {
+      "name": "TILAK",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544740": {
+      "name": "TIPCO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531814": {
+      "name": "TIRSARJ",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TMCV": {
+      "name": "TMCV",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TOTAL": {
+      "name": "TOTAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TRAVELFOOD": {
+      "name": "TRAVELFOOD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TREL": {
+      "name": "TREL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TRENT": {
+      "name": "TRENT",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "531279": {
+      "name": "TRISHAKT",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "TVSHLTD": {
+      "name": "TVSHLTD",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UBL": {
+      "name": "UBL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UEL": {
+      "name": "UEL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UFBL": {
+      "name": "UFBL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UFLEX": {
+      "name": "UFLEX",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "UFO": {
+      "name": "UFO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UGROCAP": {
+      "name": "UGROCAP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UMIYA-MRO": {
+      "name": "UMIYA-MRO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544464": {
+      "name": "UML",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538610": {
+      "name": "UNISON",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UNIVPHOTO": {
+      "name": "UNIVPHOTO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "UYFINCORP": {
+      "name": "UYFINCORP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VADILALIND": {
+      "name": "VADILALIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VAIBHAVGBL": {
+      "name": "VAIBHAVGBL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "542910": {
+      "name": "VALENCIA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539123": {
+      "name": "VBIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VELJAN": {
+      "name": "VELJAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VENUSREM": {
+      "name": "VENUSREM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VERTIS": {
+      "name": "VERTIS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VIESL": {
+      "name": "VIESL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VIGOR": {
+      "name": "VIGOR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VIJIFIN": {
+      "name": "VIJIFIN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VIJSOLX": {
+      "name": "VIJSOLX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544371": {
+      "name": "VIKRAMAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530477": {
+      "name": "VIKRAMTH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VINATIORGA": {
+      "name": "VINATIORGA",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VINSYS": {
+      "name": "VINSYS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VINYAS": {
+      "name": "VINYAS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "530627": {
+      "name": "VIPULORG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VISACHROME": {
+      "name": "VISACHROME",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "531025": {
+      "name": "VISAGAR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VISAMAN": {
+      "name": "VISAMAN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VIYASH": {
+      "name": "VIYASH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VOITHPAPR": {
+      "name": "VOITHPAPR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "VOLTAS": {
+      "name": "VOLTAS",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "544765": {
+      "name": "VPAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WAAREEENER": {
+      "name": "WAAREEENER",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WABAG": {
+      "name": "WABAG",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WARDINMOBI": {
+      "name": "WARDINMOBI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WELCORP": {
+      "name": "WELCORP",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WESTLIFE": {
+      "name": "WESTLIFE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WHIRLPOOL": {
+      "name": "WHIRLPOOL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "514470": {
+      "name": "WINSOMTX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "538451": {
+      "name": "WORTH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "511147": {
+      "name": "WSFX",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "WSTCSTPAPR": {
+      "name": "WSTCSTPAPR",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "511601": {
+      "name": "YASHMGM",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "YASHO": {
+      "name": "YASHO",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "YOGI": {
+      "name": "YOGI",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544568": {
+      "name": "ZAPPFRESH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "539963": {
+      "name": "ZEAL",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ZENSARTECH": {
+      "name": "ZENSARTECH",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "503641": {
+      "name": "ZODIACVEN",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ZUARIIND": {
+      "name": "ZUARIIND",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "ZYDUSLIFE": {
+      "name": "ZYDUSLIFE",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "543443": {
+      "name": "ASCENSIVE",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "BLACKROSE": {
+      "name": "BLACKROSE",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "BPCL": {
+      "name": "BPCL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "CENTENKA": {
+      "name": "CENTENKA",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "530959": {
+      "name": "DIANATEA",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "DYCL": {
+      "name": "DYCL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "543518": {
+      "name": "EIGHTY",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "ENGINERSIN": {
+      "name": "ENGINERSIN",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "538787": {
+      "name": "GBFL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "531111": {
+      "name": "GOTHIPL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "532145": {
+      "name": "HOTLSILV",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "526871": {
+      "name": "INTECCAP",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "JUNIPER": {
+      "name": "JUNIPER",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "534535": {
+      "name": "META",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "MWL": {
+      "name": "MWL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "ONGC": {
+      "name": "ONGC",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "503092": {
+      "name": "PASUPATSPG",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "511185": {
+      "name": "RAJVI",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "507966": {
+      "name": "RASRESOR",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "531962": {
+      "name": "SHREMETAL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "TNPL": {
+      "name": "TNPL",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "544186": {
+      "name": "TOTEM",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "524408": {
+      "name": "UNIVSTAR",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "USHAFIN": {
+      "name": "USHAFIN",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "511110": {
+      "name": "VBDESAIFIN",
+      "sector": "Unmatched",
+      "score": 2.83
+    },
+    "WEWIN": {
+      "name": "WEWIN",
+      "sector": "Unmatched",
+      "score": 2.83
+    }
+  }
+}

@@ -1,0 +1,352 @@
+screenA,screenB,commonCount,commonStockCodes
+s1_Quarterly Turnaround_P,s1_cheaper than usual and going ok_f,37,500360; 505693; 514280; 524136; 524218; 532015; 544074; 544330; 544335; 544675; 544769; 544843; 544975; APLLTD; CORDSCABLE; COSMOFIRST; DYNPRO; EMMVEE; FONEBOX; GALAXYSURF; GARUDA; HARIOMPIPE; HEROMOTOCO; HINDZINC; KANPRPLA; KRISHNADEF; KRYSTAL; OMAXAUTO; ORIENTELEC; PARTYCRUS; RAJINDLTD; RNBDENIMS; RPTECH; SERVICE; SONAMLTD; VRLLOG; WEBELSOLAR
+s1_Quarterly Turnaround_P,Quaterly_results_prem,32,500360; 505693; 524218; 526137; 526231; 532015; 544330; 544675; 544769; 544809; 544843; 544848; 544975; ADISOFT; APEXECO; CORDSCABLE; COSMOFIRST; DYNAMIC; FONEBOX; GANDHAR; HARIOMPIPE; MARUSHIKA; OMAXAUTO; PARTYCRUS; POSITRON; PULZ; RAPIDFLEET; RPTECH; SOTL; TOTAL; UNIVASTU; WEBELSOLAR
+s1_Quarterly Turnaround_P,s1_Quality Compounders_roe_p,28,505893; 512103; 532329; 543926; 544224; 544330; 544518; 544695; 544769; 544975; AJANTPHARM; ANLON; APEXECO; EFFWA; EMMVEE; GARUDA; HINDZINC; IKS; KENNAMET; KMCSHIL; KNACK; KPL; KRISHNADEF; MANORAMA; PARTYCRUS; POLYCAB; TECHNOCRAF; WEBELSOLAR
+s1_GARP - Growh_trajectory_f,s1_Quarterly Turnaround_P,26,526433; 532015; 543373; 543926; 544330; 544335; ANLON; APEXECO; COFORGE; CRAFTSMAN; HARIOMPIPE; KALYANKJIL; KMCSHIL; KORE; KRISHNADEF; LAGNAM; LUMAXTECH; MANORAMA; PARTYCRUS; POLYCAB; SEJALLTD; SPECTRUM; TDPOWERSYS; TIMEX; UNIVASTU; WEBELSOLAR
+s1_cheaper than usual and going ok_f,s1_Quality Compounders_roe_p,21,544330; 544769; 544975; ALLDIGI; BLS; BORORENEW; ECOSMOBLTY; EMMVEE; GARUDA; HINDZINC; INDOTECH; JYOTIRES; KOTHARIPET; KRISHNADEF; MODINATUR; NATIONALUM; PARTYCRUS; SHARDACROP; SWARAJENG; TRAVELFOOD; WEBELSOLAR
+cheaper_than_usual_prem,s1_cheaper than usual and going ok_f,20,500360; 511626; 512399; 538565; BLS; BORORENEW; FONEBOX; GARUDA; GLOBALPET; GULPOLY; MODINATUR; NILAINFRA; ORIANA; RAJINDLTD; RNBDENIMS; SERVICE; SHRITECH; USASEEDS; WEBELSOLAR; WTICAB
+s1_fii_intrest_p,s1_Quarterly Turnaround_P,20,544310; 544810; APARINDS; ARIS; AVALON; EXIDEIND; GANDHAR; HEROMOTOCO; JAMNAAUTO; KALYANKJIL; MARKSANS; NEPHROPLUS; NYKAA; RUBICON; SBCL; SHADOWFAX; SHAILY; SHETHJI; SYRMA; VRLLOG
+3)Unique factors,aNUNAY NEW,19,523160; ACGL; ASAL; BIRLACORPN; EMAMIPAP; GOODYEAR; GULPOLY; HINDCOPPER; HINDZINC; MANIKA; MARALOVER; NAHARSPING; OMAXAUTO; RHL; SAHYADRI; SAYAJIIND; SPECIALITY; VISAKAIND; VMARCIND
+s1_Underated_f,s1_cheaper than usual and going ok_f,18,505693; 513252; ADVENZYMES; ALLDIGI; AMRUTANJAN; BBTC; BORORENEW; CARYSIL; DOLLAR; GREENPLY; GULPOLY; INFY; MASTEK; NILAINFRA; PRITIKAUTO; SEKURITIND; TANLA; VOITHPAPR
+s1_High Margin Moat Businesses_F,s1_Quality Compounders_roe_p,17,544224; 544695; ALLDIGI; BLS; BORORENEW; CRIZAC; ECLERX; EMMVEE; FRONTSP; GILLETTE; HBLENGINE; HINDCOPPER; JSLL; KMCSHIL; KPL; MANORAMA; TRAVELFOOD
+s1_cheaper than usual and going ok_f,Quaterly_results_prem,17,500360; 505693; 524218; 532015; 544330; 544675; 544769; 544843; 544975; CORDSCABLE; COSMOFIRST; FONEBOX; HARIOMPIPE; OMAXAUTO; PARTYCRUS; RPTECH; WEBELSOLAR
+s1_book_value_f,s1_Underated_f,16,500319; 512441; 530617; 530695; 531784; 538496; 538770; 539692; 540259; 540730; 542446; BFINVEST; GKB; NBIFIN; RAJPALAYAM; SILINV
+s1_good going_f,s1_Quarterly Turnaround_P,15,531287; 532015; 538546; 541144; BBTCL; EFFWA; HARIOMPIPE; HPTL; INFINIUM; LAGNAM; MANAKSTEEL; MARKSANS; OMAXAUTO; SAMBHV; VMARCIND
+3)Unique factors,s1_Quarterly Turnaround_P,14,538546; 544335; 544897; HARIOMPIPE; HEROMOTOCO; HINDZINC; JAYNECOIND; KMCSHIL; MANIKA; OMAXAUTO; POSITRON; RAJINDLTD; SPUNWEB; VMARCIND
+Magic Formula,s1_cheaper than usual and going ok_f,14,532015; 544330; 544746; 544769; BBTC; BRAHMINFRA; GARUDA; HECPROJECT; NATIONALUM; NILAINFRA; ORIANA; PARTYCRUS; TRANSRAILL; WEBELSOLAR
+s1_GARP - Growh_trajectory_f,s1_cheaper than usual and going ok_f,14,531173; 532015; 544330; 544335; BLS; BORORENEW; GOKULAGRO; GULPOLY; HARIOMPIPE; HECPROJECT; INDOTECH; KRISHNADEF; PARTYCRUS; WEBELSOLAR
+s1_GARP - Growh_trajectory_f,s1_Quality Compounders_roe_p,14,543926; 544330; ANLON; APEXECO; BLS; BORORENEW; FRONTSP; INDOTECH; KMCSHIL; KRISHNADEF; MANORAMA; PARTYCRUS; POLYCAB; WEBELSOLAR
+s1_cheaper than usual and going ok_f,Moving_average_L3,13,513252; 539196; 541353; 543943; 544975; BBTC; CLAYCRAFT; GARUDA; INDOTECH; MODINATUR; SHARDACROP; TRANSRAILL; WEBELSOLAR
+s1_Underated_f,Moving_average_L3,12,513252; APLAPOLLO; ATUL; BBTC; CCAVENUE; FCSSOFT; GUJENERGY; INDBANK; MAHLIFE; PAGEIND; SCHAND; SUYOG
+s1_High Margin Moat Businesses_F,s1_cheaper than usual and going ok_f,12,512399; ADVENZYMES; AJMERA; ALLDIGI; BLS; BORORENEW; BRAHMINFRA; EMMVEE; GPPL; KRSNAA; TRAVELFOOD; VOITHPAPR
+3)Unique factors,s1_cheaper than usual and going ok_f,11,544335; 544687; GOKULAGRO; GPPL; GULPOLY; HARIOMPIPE; HEROMOTOCO; HINDZINC; NATIONALUM; OMAXAUTO; RAJINDLTD
+Magic Formula,s1_Quarterly Turnaround_P,11,532015; 544330; 544769; 544809; 544897; 544904; DYNAMIC; GARUDA; MARUSHIKA; PARTYCRUS; WEBELSOLAR
+Magic Formula,s1_Quality Compounders_roe_p,11,530741; 531502; 544330; 544769; CHENNPETRO; GARUDA; GGBL; NATIONALUM; PARTYCRUS; SYSTANGO; WEBELSOLAR
+s1_Quarterly Turnaround_P,RSI_L3,11,505893; 517246; 541144; 543373; 544330; ABCIND; BHAGYANGR; DYNAMIC; FONEBOX; SPECTRUM; VMARCIND
+s1_good going_f,3)Unique factors,10,521178; 538546; ACGL; FIEMIND; GOKULAGRO; GULPOLY; HARIOMPIPE; OMAXAUTO; TPLPLASTEH; VMARCIND
+s1_good going_f,s1_cheaper than usual and going ok_f,10,517514; 532015; 543943; GOKULAGRO; GREENPLY; GULPOLY; HARIOMPIPE; MODINATUR; OMAXAUTO; ONDOOR
+3)Unique factors,Magic Formula,10,512257; 521178; 526739; 542682; 544897; 544910; CHENNPETRO; IOC; MHLXMIRU; NATIONALUM
+aNUNAY NEW,s1_Quarterly Turnaround_P,10,APCOTEXIND; BBTCL; DYNPRO; GVT&D; HINDZINC; KAJARIACER; MANIKA; MILKYMIST; OMAXAUTO; VMARCIND
+Magic Formula,s1_book_value_f,10,505685; 508905; 526727; 530695; 538897; BFINVEST; CORALFINAC; HRYNSHP; PALASHSECU; SILINV
+Magic Formula,s1_Underated_f,10,512257; 521228; 530695; 531268; 542046; 542682; BBTC; BFINVEST; NILAINFRA; SILINV
+s1_Underated_f,RSI_L3,10,APTUS; ASMS; CRISIL; GREENPLY; HOMEFIRST; KKCL; MEDICO; PUNJABCHEM; SIGIND; VSTTILLERS
+1)Undervalued stocks,s1_Quarterly Turnaround_P,9,544330; ADISOFT; APEXECO; BUILDPRO; PARTYCRUS; POSITRON; SANDUMA; UNIVASTU; WEBELSOLAR
+s1_Underated_f,s1_High Margin Moat Businesses_F,9,543363; ADVENZYMES; AFFLE; ALLDIGI; BORORENEW; GILLETTE; HCLTECH; PGHL; VOITHPAPR
+s1_Quality Compounders_roe_p,Moving_average_L3,9,544975; GARUDA; GODFRYPHLP; INDOTECH; MODINATUR; PAGEIND; SHANTIGOLD; SHARDACROP; WEBELSOLAR
+3)Unique factors,s1_book_value_f,8,514030; 531814; 532304; 538787; ANMOL; RHL; SICAGEN; VERANDA
+Magic Formula,Quaterly_results_prem,8,532015; 544330; 544769; 544809; DYNAMIC; MARUSHIKA; PARTYCRUS; WEBELSOLAR
+s1_Underated_f,s1_fii_intrest_p,8,AMRUTANJAN; ATUL; CASTROLIND; EPL; GUJENERGY; JAMNAAUTO; TEAMLEASE; VGUARD
+s1_Underated_f,s1_Promoter Conviction_f,8,514470; 523116; DABUR; LTM; RAJPALAYAM; SIGIND; TCI; TEAMLEASE
+s1_Underated_f,s1_Quality Compounders_roe_p,8,ALLDIGI; BORORENEW; CASTROLIND; GILLETTE; INFOBEAN; IRCTC; LTM; PAGEIND
+s1_Underated_f,Moving_average_L2,8,ARVINDFASN; BORORENEW; JITFINFRA; MINDTECK; NEWGEN; SONATSOFTW; SOUTHWEST; TEAMLEASE
+s1_High Margin Moat Businesses_F,s1_Quarterly Turnaround_P,8,544224; 544695; EMMVEE; KMCSHIL; KPL; MANORAMA; RPEL; TEAMTECH
+s1_fii_intrest_p,s1_Promoter Conviction_f,8,ASTERDM; COMSYN; FILATEX; FISCHER; GANDHAR; GRETEX; TEAMLEASE; VRLLOG
+s1_Promoter Conviction_f,s1_cheaper than usual and going ok_f,8,519471; 531173; 543943; JYOTIRES; MALLCOM; MAYURUNIQ; UYFINCORP; VRLLOG
+s1_Promoter Conviction_f,Moving_average_L3,8,523309; 543943; ALANKIT; CHAMBLFERT; ELECTCAST; MAHSEAMLES; MKEXIM; REPRO
+s1_good going_f,s1_Quality Compounders_roe_p,7,ACGL; ECLERX; EFFWA; FIEMIND; INFOBEAN; JSLL; MODINATUR
+1)Undervalued stocks,s1_cheaper than usual and going ok_f,7,539196; 544330; GOKULAGRO; ORIANA; PARTYCRUS; TRANSRAILL; WEBELSOLAR
+1)Undervalued stocks,Quaterly_results_prem,7,544330; ADISOFT; APEXECO; PARTYCRUS; POSITRON; UNIVASTU; WEBELSOLAR
+3)Unique factors,s1_Quality Compounders_roe_p,7,ACGL; CHENNPETRO; FIEMIND; HINDCOPPER; HINDZINC; KMCSHIL; NATIONALUM
+aNUNAY NEW,s1_Underated_f,7,ASAL; BBTCL; DOLLAR; ENKEIWHEL; GULPOLY; KAJARIACER; PUNJABCHEM
+aNUNAY NEW,s1_Free Cash Flow Machines_f,7,519477; BIRLACORPN; DYNPRO; JAGRAN; OMAXAUTO; SAHYADRI; UFO
+Magic Formula,Moving_average_L2,7,544774; CORALFINAC; CUDML; DRCSYSTEMS; GKENERGY; SYSTANGO; WAAREEINDO
+cheaper_than_usual_prem,s1_Quarterly Turnaround_P,7,500360; FONEBOX; GARUDA; RAJINDLTD; RNBDENIMS; SERVICE; WEBELSOLAR
+s1_book_value_f,Moving_average_L3,7,BCG; GENUSPAPER; GSFC; MURUDCERA; PFS; RAYMONDLSL; ZUARI
+s1_Underated_f,s1_Quarterly Turnaround_P,7,505693; BBTCL; CENTEXT; DONEAR; JAMNAAUTO; JETFREIGHT; KAJARIACER
+s1_Promoter Conviction_f,promoter_holding_prem,7,507968; 519031; 538786; ASTERDM; BLISSGVS; ELPROINTL; RBA
+s1_Promoter Conviction_f,s1_Quarterly Turnaround_P,7,526137; 542013; AARON; AIROLAM; GANDHAR; SHREEPUSHK; VRLLOG
+s1_GARP - Growh_trajectory_f,Quaterly_results_prem,7,532015; 544330; APEXECO; HARIOMPIPE; PARTYCRUS; UNIVASTU; WEBELSOLAR
+s1_good going_f,aNUNAY NEW,6,ACGL; BBTCL; GULPOLY; MRF; OMAXAUTO; VMARCIND
+1)Undervalued stocks,s1_GARP - Growh_trajectory_f,6,544330; APEXECO; GOKULAGRO; PARTYCRUS; UNIVASTU; WEBELSOLAR
+3)Unique factors,s1_Free Cash Flow Machines_f,6,544897; ANMOL; BIRLACORPN; JAYNECOIND; OMAXAUTO; SAHYADRI
+aNUNAY NEW,s1_cheaper than usual and going ok_f,6,DOLLAR; DYNPRO; GRINDWELL; GULPOLY; HINDZINC; OMAXAUTO
+aNUNAY NEW,RSI_L3,6,HINDCOPPER; KOKUYOCMLN; MANALIPETC; ORIENTCER; PUNJABCHEM; VMARCIND
+Magic Formula,s1_GARP - Growh_trajectory_f,6,532015; 544330; HECPROJECT; PARTYCRUS; SPARC; WEBELSOLAR
+s1_book_value_f,s1_Free Cash Flow Machines_f,6,500319; 509053; 544495; ANMOL; NAGREEKEXP; SWARNSAR
+s1_book_value_f,Moving_average_L2,6,500028; 500298; CORALFINAC; ENIL; GSPLTRANS; OSWALGREEN
+s1_High Margin Moat Businesses_F,s1_fii_intrest_p,6,526775; ANTHEM; GLAND; HINDCOPPER; SJS; THYROCARE
+s1_High Margin Moat Businesses_F,s1_GARP - Growh_trajectory_f,6,526775; BLS; BORORENEW; FRONTSP; KMCSHIL; MANORAMA
+s1_Free Cash Flow Machines_f,s1_Quarterly Turnaround_P,6,513059; 524136; 544897; DYNPRO; JAYNECOIND; OMAXAUTO
+s1_Free Cash Flow Machines_f,s1_cheaper than usual and going ok_f,6,511147; 524136; DYNPRO; MASTEK; NILAINFRA; OMAXAUTO
+s1_Quarterly Turnaround_P,Moving_average_L3,6,543746; 544848; 544975; GARUDA; SANDUMA; WEBELSOLAR
+s1_Quality Compounders_roe_p,Quaterly_results_prem,6,544330; 544769; 544975; APEXECO; PARTYCRUS; WEBELSOLAR
+s1_good going_f,s1_GARP - Growh_trajectory_f,5,532015; GOKULAGRO; GULPOLY; HARIOMPIPE; LAGNAM
+1)Undervalued stocks,Magic Formula,5,544330; ORIANA; PARTYCRUS; TRANSRAILL; WEBELSOLAR
+3)Unique factors,s1_GARP - Growh_trajectory_f,5,544335; GOKULAGRO; GULPOLY; HARIOMPIPE; KMCSHIL
+3)Unique factors,RSI_L3,5,CHENNPETRO; GOKULAGRO; HINDCOPPER; VERANDA; VMARCIND
+Magic Formula,RSI_L3,5,524336; 544330; 544637; CHENNPETRO; DYNAMIC
+cheaper_than_usual_prem,s1_Quality Compounders_roe_p,5,BLS; BORORENEW; GARUDA; MODINATUR; WEBELSOLAR
+s1_book_value_f,Moving_average_L1,5,526961; 532425; GENCON; PNCINFRA; SARTELE
+s1_Underated_f,s1_Free Cash Flow Machines_f,5,500319; EMPIND; MASTEK; NILAINFRA; TEAMLEASE
+s1_Promoter Conviction_f,Moving_average_L2,5,531173; ASHAPURMIN; MALLCOM; TEAMLEASE; URBAN
+s1_GARP - Growh_trajectory_f,RSI_L3,5,543373; 544330; GOKULAGRO; SPECTRUM; THANGAMAYL
+s1_cheaper than usual and going ok_f,Moving_average_L2,5,531173; BORORENEW; ECOSMOBLTY; MALLCOM; SRIT
+s1_Quality Compounders_roe_p,Moving_average_L2,5,BORORENEW; CEINSYS; CRIZAC; ECOSMOBLTY; SYSTANGO
+s1_good going_f,s1_Underated_f,4,BBTCL; GREENPLY; GULPOLY; INFOBEAN
+s1_good going_f,RSI_L3,4,541144; GOKULAGRO; GREENPLY; VMARCIND
+1)Undervalued stocks,s1_Quality Compounders_roe_p,4,544330; APEXECO; PARTYCRUS; WEBELSOLAR
+1)Undervalued stocks,Moving_average_L3,4,539196; SANDUMA; TRANSRAILL; WEBELSOLAR
+3)Unique factors,s1_Underated_f,4,512257; 542682; ASAL; GULPOLY
+Magic Formula,cheaper_than_usual_prem,4,GARUDA; NILAINFRA; ORIANA; WEBELSOLAR
+Magic Formula,s1_Free Cash Flow Machines_f,4,531502; 544897; BLBLIMITED; NILAINFRA
+Magic Formula,Moving_average_L1,4,544924; GGBL; ORIANA; QUALIANCE
+Magic Formula,Moving_average_L3,4,BBTC; GARUDA; TRANSRAILL; WEBELSOLAR
+cheaper_than_usual_prem,s1_GARP - Growh_trajectory_f,4,BLS; BORORENEW; GULPOLY; WEBELSOLAR
+s1_fii_intrest_p,s1_cheaper than usual and going ok_f,4,AMRUTANJAN; GLOBALPET; HEROMOTOCO; VRLLOG
+s1_Promoter Conviction_f,s1_Quality Compounders_roe_p,4,ACGL; JYOTIRES; LTM; SILVERTUC
+s1_Free Cash Flow Machines_f,Moving_average_L3,4,523309; IRIS; PTC; ROUTE
+s1_cheaper than usual and going ok_f,RSI_L3,4,544330; FONEBOX; GOKULAGRO; GREENPLY
+s1_Quality Compounders_roe_p,RSI_L3,4,505893; 544330; CHENNPETRO; HINDCOPPER
+s1_good going_f,Magic Formula,3,521178; 532015; 540782
+s1_good going_f,Quaterly_results_prem,3,532015; HARIOMPIPE; OMAXAUTO
+1)Undervalued stocks,RSI_L3,3,543709; 544330; GOKULAGRO
+3)Unique factors,s1_High Margin Moat Businesses_F,3,GPPL; HINDCOPPER; KMCSHIL
+3)Unique factors,s1_fii_intrest_p,3,HEROMOTOCO; HINDCOPPER; SEDEMAC
+3)Unique factors,Quaterly_results_prem,3,HARIOMPIPE; OMAXAUTO; POSITRON
+aNUNAY NEW,s1_Quality Compounders_roe_p,3,ACGL; HINDCOPPER; HINDZINC
+Low on 10 year average earnings,RSI_L3,3,KSE; MANALIPETC; VSTIND
+cheaper_than_usual_prem,s1_Underated_f,3,BORORENEW; GULPOLY; NILAINFRA
+cheaper_than_usual_prem,s1_High Margin Moat Businesses_F,3,512399; BLS; BORORENEW
+cheaper_than_usual_prem,Moving_average_L3,3,GARUDA; MODINATUR; WEBELSOLAR
+cheaper_than_usual_prem,Quaterly_results_prem,3,500360; FONEBOX; WEBELSOLAR
+s1_book_value_f,s1_Promoter Conviction_f,3,PNCINFRA; PONNIERODE; RAJPALAYAM
+s1_Underated_f,s1_GARP - Growh_trajectory_f,3,BORORENEW; GULPOLY; SAMPANN
+s1_Underated_f,Moving_average_L1,3,542012; ATALREAL; LATENTVIEW
+s1_fii_intrest_p,s1_Free Cash Flow Machines_f,3,SIDDHICOTS; SIS; TEAMLEASE
+s1_fii_intrest_p,s1_GARP - Growh_trajectory_f,3,526775; KALYANKJIL; SKIPPER
+s1_fii_intrest_p,Moving_average_L3,3,ATUL; GLOBUSSPR; GUJENERGY
+s1_Promoter Conviction_f,s1_Free Cash Flow Machines_f,3,523309; BEDMUTHA; TEAMLEASE
+s1_Promoter Conviction_f,Moving_average_L1,3,FISCHER; IITL; PNCINFRA
+s1_Free Cash Flow Machines_f,Moving_average_L2,3,519477; TEAMLEASE; VAIBHAVGBL
+s1_GARP - Growh_trajectory_f,Moving_average_L2,3,531173; BORORENEW; V2RETAIL
+s1_Quality Compounders_roe_p,Moving_average_L1,3,543926; GGBL; JSLL
+RSI_L3,Quaterly_results_prem,3,544330; DYNAMIC; FONEBOX
+Moving_average_L3,Quaterly_results_prem,3,544848; 544975; WEBELSOLAR
+s1_good going_f,cheaper_than_usual_prem,2,GULPOLY; MODINATUR
+s1_good going_f,s1_High Margin Moat Businesses_F,2,ECLERX; JSLL
+s1_good going_f,s1_Promoter Conviction_f,2,543943; ACGL
+s1_good going_f,Moving_average_L3,2,543943; MODINATUR
+1)Undervalued stocks,3)Unique factors,2,GOKULAGRO; POSITRON
+1)Undervalued stocks,cheaper_than_usual_prem,2,ORIANA; WEBELSOLAR
+3)Unique factors,cheaper_than_usual_prem,2,GULPOLY; RAJINDLTD
+3)Unique factors,s1_Promoter Conviction_f,2,ACGL; VISAKAIND
+aNUNAY NEW,s1_book_value_f,2,RHL; TNPL
+aNUNAY NEW,s1_fii_intrest_p,2,HINDCOPPER; TENNIND
+aNUNAY NEW,s1_Promoter Conviction_f,2,ACGL; VISAKAIND
+aNUNAY NEW,Moving_average_L2,2,519477; ADROITIND
+aNUNAY NEW,Moving_average_L3,2,GVPIL; HEIDELBERG
+Magic Formula,s1_fii_intrest_p,2,544805; NMDC
+Magic Formula,s1_Promoter Conviction_f,2,NAHARPOLY; SHERA
+Low on 10 year average earnings,s1_Quality Compounders_roe_p,2,ACCELYA; COALINDIA
+Low on 10 year average earnings,Moving_average_L3,2,CHAMBLFERT; ROUTE
+Quaterly_pic_prem,s1_book_value_f,2,HEXATRADEX; ZUARIIND
+Quaterly_pic_prem,RSI_L3,2,GREENPOWER; ONESOURCE
+cheaper_than_usual_prem,Moving_average_L1,2,ORIANA; RNBDENIMS
+s1_book_value_f,RSI_L3,2,UFLEX; VERANDA
+s1_High Margin Moat Businesses_F,RSI_L3,2,ESDS; HINDCOPPER
+s1_High Margin Moat Businesses_F,Moving_average_L2,2,BORORENEW; CRIZAC
+s1_fii_intrest_p,s1_Quality Compounders_roe_p,2,CASTROLIND; HINDCOPPER
+s1_fii_intrest_p,RSI_L3,2,AVL; HINDCOPPER
+s1_fii_intrest_p,Moving_average_L1,2,501261; FISCHER
+s1_fii_intrest_p,Moving_average_L2,2,RRKABEL; TEAMLEASE
+s1_Promoter Conviction_f,Quaterly_results_prem,2,526137; GANDHAR
+s1_GARP - Growh_trajectory_f,Moving_average_L3,2,INDOTECH; WEBELSOLAR
+s1_Quarterly Turnaround_P,Moving_average_L1,2,543926; RNBDENIMS
+s1_Quarterly Turnaround_P,Moving_average_L2,2,BAJAJCON; BUILDPRO
+s1_cheaper than usual and going ok_f,Moving_average_L1,2,ORIANA; RNBDENIMS
+s1_good going_f,1)Undervalued stocks,1,GOKULAGRO
+s1_good going_f,s1_fii_intrest_p,1,MARKSANS
+s1_good going_f,s1_Free Cash Flow Machines_f,1,OMAXAUTO
+s1_good going_f,Moving_average_L1,1,JSLL
+1)Undervalued stocks,Moving_average_L1,1,ORIANA
+1)Undervalued stocks,Moving_average_L2,1,BUILDPRO
+3)Unique factors,FCF yield,1,VERANDA
+aNUNAY NEW,Low on 10 year average earnings,1,MANALIPETC
+aNUNAY NEW,cheaper_than_usual_prem,1,GULPOLY
+aNUNAY NEW,s1_High Margin Moat Businesses_F,1,HINDCOPPER
+aNUNAY NEW,s1_GARP - Growh_trajectory_f,1,GULPOLY
+aNUNAY NEW,Quaterly_results_prem,1,OMAXAUTO
+Magic Formula,Low on 10 year average earnings,1,505685
+Magic Formula,s1_High Margin Moat Businesses_F,1,BRAHMINFRA
+Magic Formula,promoter_holding_prem,1,531502
+FCF yield,s1_book_value_f,1,VERANDA
+FCF yield,s1_Underated_f,1,SURYODAY
+FCF yield,RSI_L3,1,VERANDA
+Low on 10 year average earnings,s1_book_value_f,1,505685
+Low on 10 year average earnings,s1_Promoter Conviction_f,1,CHAMBLFERT
+Low on 10 year average earnings,s1_Free Cash Flow Machines_f,1,ROUTE
+Quaterly_pic_prem,s1_Underated_f,1,540254
+Quaterly_pic_prem,s1_Promoter Conviction_f,1,526137
+Quaterly_pic_prem,s1_Quarterly Turnaround_P,1,526137
+Quaterly_pic_prem,Moving_average_L1,1,542727
+Quaterly_pic_prem,Moving_average_L2,1,506134
+Quaterly_pic_prem,Quaterly_results_prem,1,526137
+cheaper_than_usual_prem,s1_fii_intrest_p,1,GLOBALPET
+cheaper_than_usual_prem,s1_Free Cash Flow Machines_f,1,NILAINFRA
+cheaper_than_usual_prem,RSI_L3,1,FONEBOX
+cheaper_than_usual_prem,Moving_average_L2,1,BORORENEW
+s1_book_value_f,RSI_L1,1,RAJESHEXPO
+s1_Underated_f,Quaterly_results_prem,1,505693
+s1_High Margin Moat Businesses_F,s1_Promoter Conviction_f,1,KOVAI
+s1_High Margin Moat Businesses_F,Moving_average_L1,1,JSLL
+s1_High Margin Moat Businesses_F,Moving_average_L3,1,DIVGIITTS
+s1_fii_intrest_p,promoter_holding_prem,1,ASTERDM
+s1_fii_intrest_p,Quaterly_results_prem,1,GANDHAR
+s1_Promoter Conviction_f,s1_GARP - Growh_trajectory_f,1,531173
+s1_Promoter Conviction_f,RSI_L3,1,SIGIND
+promoter_holding_prem,s1_Free Cash Flow Machines_f,1,531502
+promoter_holding_prem,s1_Quality Compounders_roe_p,1,531502
+s1_Free Cash Flow Machines_f,s1_Quality Compounders_roe_p,1,531502
+s1_Free Cash Flow Machines_f,RSI_L3,1,ARSSBL
+s1_Free Cash Flow Machines_f,Quaterly_results_prem,1,OMAXAUTO
+s1_GARP - Growh_trajectory_f,Moving_average_L1,1,543926
+s1_good going_f,FCF yield,0,
+s1_good going_f,Low on 10 year average earnings,0,
+s1_good going_f,Quaterly_pic_prem,0,
+s1_good going_f,s1_book_value_f,0,
+s1_good going_f,promoter_holding_prem,0,
+s1_good going_f,high book value,0,
+s1_good going_f,RSI_L1,0,
+s1_good going_f,Moving_average_L2,0,
+1)Undervalued stocks,aNUNAY NEW,0,
+1)Undervalued stocks,FCF yield,0,
+1)Undervalued stocks,Low on 10 year average earnings,0,
+1)Undervalued stocks,Quaterly_pic_prem,0,
+1)Undervalued stocks,s1_book_value_f,0,
+1)Undervalued stocks,s1_Underated_f,0,
+1)Undervalued stocks,s1_High Margin Moat Businesses_F,0,
+1)Undervalued stocks,s1_fii_intrest_p,0,
+1)Undervalued stocks,s1_Promoter Conviction_f,0,
+1)Undervalued stocks,promoter_holding_prem,0,
+1)Undervalued stocks,s1_Free Cash Flow Machines_f,0,
+1)Undervalued stocks,high book value,0,
+1)Undervalued stocks,RSI_L1,0,
+3)Unique factors,Low on 10 year average earnings,0,
+3)Unique factors,Quaterly_pic_prem,0,
+3)Unique factors,promoter_holding_prem,0,
+3)Unique factors,high book value,0,
+3)Unique factors,RSI_L1,0,
+3)Unique factors,Moving_average_L1,0,
+3)Unique factors,Moving_average_L2,0,
+3)Unique factors,Moving_average_L3,0,
+aNUNAY NEW,Magic Formula,0,
+aNUNAY NEW,FCF yield,0,
+aNUNAY NEW,Quaterly_pic_prem,0,
+aNUNAY NEW,promoter_holding_prem,0,
+aNUNAY NEW,high book value,0,
+aNUNAY NEW,RSI_L1,0,
+aNUNAY NEW,Moving_average_L1,0,
+Magic Formula,FCF yield,0,
+Magic Formula,Quaterly_pic_prem,0,
+Magic Formula,high book value,0,
+Magic Formula,RSI_L1,0,
+FCF yield,Low on 10 year average earnings,0,
+FCF yield,Quaterly_pic_prem,0,
+FCF yield,cheaper_than_usual_prem,0,
+FCF yield,s1_High Margin Moat Businesses_F,0,
+FCF yield,s1_fii_intrest_p,0,
+FCF yield,s1_Promoter Conviction_f,0,
+FCF yield,promoter_holding_prem,0,
+FCF yield,s1_Free Cash Flow Machines_f,0,
+FCF yield,s1_GARP - Growh_trajectory_f,0,
+FCF yield,s1_Quarterly Turnaround_P,0,
+FCF yield,s1_cheaper than usual and going ok_f,0,
+FCF yield,s1_Quality Compounders_roe_p,0,
+FCF yield,high book value,0,
+FCF yield,RSI_L1,0,
+FCF yield,Moving_average_L1,0,
+FCF yield,Moving_average_L2,0,
+FCF yield,Moving_average_L3,0,
+FCF yield,Quaterly_results_prem,0,
+Low on 10 year average earnings,Quaterly_pic_prem,0,
+Low on 10 year average earnings,cheaper_than_usual_prem,0,
+Low on 10 year average earnings,s1_Underated_f,0,
+Low on 10 year average earnings,s1_High Margin Moat Businesses_F,0,
+Low on 10 year average earnings,s1_fii_intrest_p,0,
+Low on 10 year average earnings,promoter_holding_prem,0,
+Low on 10 year average earnings,s1_GARP - Growh_trajectory_f,0,
+Low on 10 year average earnings,s1_Quarterly Turnaround_P,0,
+Low on 10 year average earnings,s1_cheaper than usual and going ok_f,0,
+Low on 10 year average earnings,high book value,0,
+Low on 10 year average earnings,RSI_L1,0,
+Low on 10 year average earnings,Moving_average_L1,0,
+Low on 10 year average earnings,Moving_average_L2,0,
+Low on 10 year average earnings,Quaterly_results_prem,0,
+Quaterly_pic_prem,cheaper_than_usual_prem,0,
+Quaterly_pic_prem,s1_High Margin Moat Businesses_F,0,
+Quaterly_pic_prem,s1_fii_intrest_p,0,
+Quaterly_pic_prem,promoter_holding_prem,0,
+Quaterly_pic_prem,s1_Free Cash Flow Machines_f,0,
+Quaterly_pic_prem,s1_GARP - Growh_trajectory_f,0,
+Quaterly_pic_prem,s1_cheaper than usual and going ok_f,0,
+Quaterly_pic_prem,s1_Quality Compounders_roe_p,0,
+Quaterly_pic_prem,high book value,0,
+Quaterly_pic_prem,RSI_L1,0,
+Quaterly_pic_prem,Moving_average_L3,0,
+cheaper_than_usual_prem,s1_book_value_f,0,
+cheaper_than_usual_prem,s1_Promoter Conviction_f,0,
+cheaper_than_usual_prem,promoter_holding_prem,0,
+cheaper_than_usual_prem,high book value,0,
+cheaper_than_usual_prem,RSI_L1,0,
+s1_book_value_f,s1_High Margin Moat Businesses_F,0,
+s1_book_value_f,s1_fii_intrest_p,0,
+s1_book_value_f,promoter_holding_prem,0,
+s1_book_value_f,s1_GARP - Growh_trajectory_f,0,
+s1_book_value_f,s1_Quarterly Turnaround_P,0,
+s1_book_value_f,s1_cheaper than usual and going ok_f,0,
+s1_book_value_f,s1_Quality Compounders_roe_p,0,
+s1_book_value_f,high book value,0,
+s1_book_value_f,Quaterly_results_prem,0,
+s1_Underated_f,promoter_holding_prem,0,
+s1_Underated_f,high book value,0,
+s1_Underated_f,RSI_L1,0,
+s1_High Margin Moat Businesses_F,promoter_holding_prem,0,
+s1_High Margin Moat Businesses_F,s1_Free Cash Flow Machines_f,0,
+s1_High Margin Moat Businesses_F,high book value,0,
+s1_High Margin Moat Businesses_F,RSI_L1,0,
+s1_High Margin Moat Businesses_F,Quaterly_results_prem,0,
+s1_fii_intrest_p,high book value,0,
+s1_fii_intrest_p,RSI_L1,0,
+s1_Promoter Conviction_f,high book value,0,
+s1_Promoter Conviction_f,RSI_L1,0,
+promoter_holding_prem,s1_GARP - Growh_trajectory_f,0,
+promoter_holding_prem,s1_Quarterly Turnaround_P,0,
+promoter_holding_prem,s1_cheaper than usual and going ok_f,0,
+promoter_holding_prem,high book value,0,
+promoter_holding_prem,RSI_L1,0,
+promoter_holding_prem,RSI_L3,0,
+promoter_holding_prem,Moving_average_L1,0,
+promoter_holding_prem,Moving_average_L2,0,
+promoter_holding_prem,Moving_average_L3,0,
+promoter_holding_prem,Quaterly_results_prem,0,
+s1_Free Cash Flow Machines_f,s1_GARP - Growh_trajectory_f,0,
+s1_Free Cash Flow Machines_f,high book value,0,
+s1_Free Cash Flow Machines_f,RSI_L1,0,
+s1_Free Cash Flow Machines_f,Moving_average_L1,0,
+s1_GARP - Growh_trajectory_f,high book value,0,
+s1_GARP - Growh_trajectory_f,RSI_L1,0,
+s1_Quarterly Turnaround_P,high book value,0,
+s1_Quarterly Turnaround_P,RSI_L1,0,
+s1_cheaper than usual and going ok_f,high book value,0,
+s1_cheaper than usual and going ok_f,RSI_L1,0,
+s1_Quality Compounders_roe_p,high book value,0,
+s1_Quality Compounders_roe_p,RSI_L1,0,
+high book value,RSI_L1,0,
+high book value,RSI_L3,0,
+high book value,Moving_average_L1,0,
+high book value,Moving_average_L2,0,
+high book value,Moving_average_L3,0,
+high book value,Quaterly_results_prem,0,
+RSI_L1,RSI_L3,0,
+RSI_L1,Moving_average_L1,0,
+RSI_L1,Moving_average_L2,0,
+RSI_L1,Moving_average_L3,0,
+RSI_L1,Quaterly_results_prem,0,
+RSI_L3,Moving_average_L1,0,
+RSI_L3,Moving_average_L2,0,
+RSI_L3,Moving_average_L3,0,
+Moving_average_L1,Moving_average_L2,0,
+Moving_average_L1,Moving_average_L3,0,
+Moving_average_L1,Quaterly_results_prem,0,
+Moving_average_L2,Moving_average_L3,0,
+Moving_average_L2,Quaterly_results_prem,0,

@@ -1,0 +1,18 @@
+{
+  "screenUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+  "screenTitle": "FCF yield",
+  "totalPages": 1,
+  "stockCount": 2,
+  "stocks": [
+    {
+      "name": "Veranda Learning",
+      "code": "VERANDA",
+      "url": "https://www.screener.in/company/VERANDA/consolidated/"
+    },
+    {
+      "name": "Suryoday Small",
+      "code": "SURYODAY",
+      "url": "https://www.screener.in/company/SURYODAY/"
+    }
+  ]
+}

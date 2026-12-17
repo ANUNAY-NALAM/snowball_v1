@@ -1,0 +1,6150 @@
+{
+  "date": "2026-10-01",
+  "stocks": {
+    "BLS": {
+      "name": "BLS Internat.",
+      "sector": "Leisure Services",
+      "score": 30.66
+    },
+    "530741": {
+      "name": "Ovobel Foods",
+      "sector": "Food Products",
+      "score": 28.77
+    },
+    "BORORENEW": {
+      "name": "Borosil Renew.",
+      "sector": "Industrial Products",
+      "score": 26.42
+    },
+    "532015": {
+      "name": "Gravity (India)",
+      "sector": "Textiles & Apparels",
+      "score": 24.06
+    },
+    "GULPOLY": {
+      "name": "Gulshan Polyols",
+      "sector": "Agricultural Food & other Products",
+      "score": 24.06
+    },
+    "SAHYADRI": {
+      "name": "Sahyadri Industr",
+      "sector": "Other Construction Materials",
+      "score": 21.7
+    },
+    "ALLDIGI": {
+      "name": "Alldigi Tech",
+      "sector": "Commercial Services & Supplies",
+      "score": 21.23
+    },
+    "ATUL": {
+      "name": "Atul",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 21.23
+    },
+    "ROUTE": {
+      "name": "Route Mobile",
+      "sector": "Telecom - Services",
+      "score": 21.23
+    },
+    "SILVERTUC": {
+      "name": "Silver Touch",
+      "sector": "IT - Software",
+      "score": 21.23
+    },
+    "542579": {
+      "name": "Ashapuri Gold",
+      "sector": "Consumer Durables",
+      "score": 19.81
+    },
+    "JSLL": {
+      "name": "Jeena Sikho",
+      "sector": "Leisure Services",
+      "score": 19.81
+    },
+    "FIEMIND": {
+      "name": "Fiem Industries",
+      "sector": "Auto Components",
+      "score": 19.34
+    },
+    "MHLXMIRU": {
+      "name": "Mahalaxmi Rubtec",
+      "sector": "Textiles & Apparels",
+      "score": 19.34
+    },
+    "NILE": {
+      "name": "NILE",
+      "sector": "Minerals & Mining",
+      "score": 19.34
+    },
+    "NATIONALUM": {
+      "name": "Natl. Aluminium",
+      "sector": "Non - Ferrous Metals",
+      "score": 19.34
+    },
+    "AFSL": {
+      "name": "Abans Financial",
+      "sector": "Finance",
+      "score": 18.87
+    },
+    "ALGOQUANT": {
+      "name": "Algoquant Fin",
+      "sector": "Finance",
+      "score": 18.87
+    },
+    "WAAREEINDO": {
+      "name": "Indosolar",
+      "sector": "Electrical Equipment",
+      "score": 18.87
+    },
+    "MANORAMA": {
+      "name": "Manorama Indust.",
+      "sector": "Food Products",
+      "score": 18.87
+    },
+    "NMDC": {
+      "name": "NMDC",
+      "sector": "Minerals & Mining",
+      "score": 18.87
+    },
+    "TVSHLTD": {
+      "name": "TVS Holdings",
+      "sector": "Finance",
+      "score": 18.87
+    },
+    "TEAMLEASE": {
+      "name": "Team Lease Serv.",
+      "sector": "Commercial Services & Supplies",
+      "score": 18.87
+    },
+    "THANGAMAYL": {
+      "name": "Thangamayil Jew.",
+      "sector": "Consumer Durables",
+      "score": 18.87
+    },
+    "WEBELSOLAR": {
+      "name": "Websol Energy",
+      "sector": "Electrical Equipment",
+      "score": 18.87
+    },
+    "504646": {
+      "name": "Bhagwati Auto",
+      "sector": "Auto Components",
+      "score": 16.98
+    },
+    "HINDCOPPER": {
+      "name": "Hindustan Copper",
+      "sector": "Non - Ferrous Metals",
+      "score": 16.98
+    },
+    "KMCSHIL": {
+      "name": "KMC Speciality",
+      "sector": "Healthcare Services",
+      "score": 16.98
+    },
+    "531287": {
+      "name": "National Plastic",
+      "sector": "Industrial Products",
+      "score": 16.98
+    },
+    "OMAXAUTO": {
+      "name": "Omax Autos",
+      "sector": "Auto Components",
+      "score": 16.98
+    },
+    "ADVENZYMES": {
+      "name": "Advanced Enzyme",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 16.51
+    },
+    "BFINVEST": {
+      "name": "BF Investment",
+      "sector": "Finance",
+      "score": 16.51
+    },
+    "BRAHMINFRA": {
+      "name": "Brahmaputra Inf.",
+      "sector": "Construction",
+      "score": 16.51
+    },
+    "CHAMBLFERT": {
+      "name": "Chambal Fert.",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 16.51
+    },
+    "DCMSHRIRAM": {
+      "name": "DCM Shriram",
+      "sector": "Diversified",
+      "score": 16.51
+    },
+    "KALYANKJIL": {
+      "name": "Kalyan Jewellers",
+      "sector": "Consumer Durables",
+      "score": 16.51
+    },
+    "POLICYBZR": {
+      "name": "PB Fintech.",
+      "sector": "Financial Technology (Fintech)",
+      "score": 16.51
+    },
+    "RAJESHEXPO": {
+      "name": "Rajesh Exports",
+      "sector": "Consumer Durables",
+      "score": 16.51
+    },
+    "SPARC": {
+      "name": "SPARC",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 16.51
+    },
+    "505685": {
+      "name": "Taparia Tools",
+      "sector": "Industrial Products",
+      "score": 16.51
+    },
+    "TITAN": {
+      "name": "Titan Company",
+      "sector": "Consumer Durables",
+      "score": 16.51
+    },
+    "ACGL": {
+      "name": "Auto.Corp.of Goa",
+      "sector": "Auto Components",
+      "score": 14.62
+    },
+    "ASAL": {
+      "name": "Automotive Stamp",
+      "sector": "Auto Components",
+      "score": 14.62
+    },
+    "CHENNPETRO": {
+      "name": "C P C L",
+      "sector": "Petroleum Products",
+      "score": 14.62
+    },
+    "519477": {
+      "name": "CIAN Agro",
+      "sector": "Agricultural Food & other Products",
+      "score": 14.62
+    },
+    "INFOBEAN": {
+      "name": "InfoBeans Tech.",
+      "sector": "IT - Software",
+      "score": 14.62
+    },
+    "526739": {
+      "name": "Narmada Gelatine",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 14.62
+    },
+    "544224": {
+      "name": "Afcom Holdings",
+      "sector": "Transport Services",
+      "score": 14.15
+    },
+    "ASHAPURMIN": {
+      "name": "Ashapura Minech.",
+      "sector": "Minerals & Mining",
+      "score": 14.15
+    },
+    "COFORGE": {
+      "name": "Coforge",
+      "sector": "IT - Software",
+      "score": 14.15
+    },
+    "COMSYN": {
+      "name": "Commerl. Synbags",
+      "sector": "Industrial Products",
+      "score": 14.15
+    },
+    "DOLATALGO": {
+      "name": "Dolat Algotech",
+      "sector": "Capital Markets",
+      "score": 14.15
+    },
+    "ECOSMOBLTY": {
+      "name": "Ecos (India)",
+      "sector": "Transport Services",
+      "score": 14.15
+    },
+    "EMMVEE": {
+      "name": "Emmvee Photovol.",
+      "sector": "Electrical Equipment",
+      "score": 14.15
+    },
+    "FORCEMOT": {
+      "name": "Force Motors",
+      "sector": "Automobiles",
+      "score": 14.15
+    },
+    "GANDHAR": {
+      "name": "Gandhar Oil Ref.",
+      "sector": "Petroleum Products",
+      "score": 14.15
+    },
+    "GUJENERGY": {
+      "name": "Gujarat Energy",
+      "sector": "Gas",
+      "score": 14.15
+    },
+    "JAYBEE": {
+      "name": "Jay Bee Laminati",
+      "sector": "Industrial Products",
+      "score": 14.15
+    },
+    "KORE": {
+      "name": "Jay Jalaram Tech",
+      "sector": "Retailing",
+      "score": 14.15
+    },
+    "KAJARIACER": {
+      "name": "Kajaria Ceramics",
+      "sector": "Consumer Durables",
+      "score": 14.15
+    },
+    "KPL": {
+      "name": "Kwality Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 14.15
+    },
+    "505693": {
+      "name": "La Tim Metal & I",
+      "sector": "Metals & Minerals Trading",
+      "score": 14.15
+    },
+    "544695": {
+      "name": "Msafe Equipments",
+      "sector": "Non - Ferrous Metals",
+      "score": 14.15
+    },
+    "PRAMARA": {
+      "name": "Pramara Promotio",
+      "sector": "Media",
+      "score": 14.15
+    },
+    "PUNJABCHEM": {
+      "name": "Punjab Chemicals",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 14.15
+    },
+    "RAMKY": {
+      "name": "Ramky Infra",
+      "sector": "Construction",
+      "score": 14.15
+    },
+    "524218": {
+      "name": "Resonance Speci.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 14.15
+    },
+    "SAPPL": {
+      "name": "Sh. Ajit Pulp",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 14.15
+    },
+    "SHADOWFAX": {
+      "name": "Shadowfax Technologies",
+      "sector": "Transport Services",
+      "score": 14.15
+    },
+    "SKIPPER": {
+      "name": "Skipper",
+      "sector": "Electrical Equipment",
+      "score": 14.15
+    },
+    "SURYODAY": {
+      "name": "Suryoday Small",
+      "sector": "Banks",
+      "score": 14.15
+    },
+    "SYSTANGO": {
+      "name": "Systango Tech",
+      "sector": "IT - Software",
+      "score": 14.15
+    },
+    "TIMEX": {
+      "name": "Timex Group",
+      "sector": "Consumer Durables",
+      "score": 14.15
+    },
+    "526775": {
+      "name": "Valiant Commun.",
+      "sector": "Telecom - Equipment & Accessories",
+      "score": 14.15
+    },
+    "538565": {
+      "name": "Vistar Amar",
+      "sector": "Food Products",
+      "score": 14.15
+    },
+    "EMAMIPAP": {
+      "name": "Emami Paper",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 12.26
+    },
+    "GOKULAGRO": {
+      "name": "Gokul Agro",
+      "sector": "Agricultural Food & other Products",
+      "score": 12.26
+    },
+    "GPPL": {
+      "name": "Guj Pipavav Port",
+      "sector": "Transport Infrastructure",
+      "score": 12.26
+    },
+    "JAYNECOIND": {
+      "name": "Jayaswal Neco",
+      "sector": "Industrial Products",
+      "score": 12.26
+    },
+    "MANAKSTEEL": {
+      "name": "Manaksia Steels",
+      "sector": "Ferrous Metals",
+      "score": 12.26
+    },
+    "ONDOOR": {
+      "name": "On Door Concepts",
+      "sector": "Retailing",
+      "score": 12.26
+    },
+    "RELIABLE": {
+      "name": "Reliable Data",
+      "sector": "Finance",
+      "score": 12.26
+    },
+    "SWARNSAR": {
+      "name": "SwarnsaritaJewel",
+      "sector": "Consumer Durables",
+      "score": 12.26
+    },
+    "VISAKAIND": {
+      "name": "Visaka Industrie",
+      "sector": "Cement & Cement Products",
+      "score": 12.26
+    },
+    "ECLERX": {
+      "name": "eClerx Services",
+      "sector": "Commercial Services & Supplies",
+      "score": 12.26
+    },
+    "ABLBL": {
+      "name": "A B Lifestyle",
+      "sector": "Retailing",
+      "score": 11.79
+    },
+    "544435": {
+      "name": "Adcounty Media.",
+      "sector": "Media",
+      "score": 11.79
+    },
+    "AGARIND": {
+      "name": "Agarwal Indl.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 11.79
+    },
+    "AHLUCONT": {
+      "name": "Ahluwalia Contr.",
+      "sector": "Construction",
+      "score": 11.79
+    },
+    "ALOKINDS": {
+      "name": "Alok Industries",
+      "sector": "Textiles & Apparels",
+      "score": 11.79
+    },
+    "AMBUJACEM": {
+      "name": "Ambuja Cements",
+      "sector": "Cement & Cement Products",
+      "score": 11.79
+    },
+    "ARSSBL": {
+      "name": "Anand Rathi Shar",
+      "sector": "Capital Markets",
+      "score": 11.79
+    },
+    "AVANTIFEED": {
+      "name": "Avanti Feeds",
+      "sector": "Food Products",
+      "score": 11.79
+    },
+    "BBL": {
+      "name": "Bharat Bijlee",
+      "sector": "Electrical Equipment",
+      "score": 11.79
+    },
+    "BHARATRAS": {
+      "name": "Bharat Rasayan",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 11.79
+    },
+    "CAMLINFINE": {
+      "name": "Camlin Fine",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 11.79
+    },
+    "CERA": {
+      "name": "Cera Sanitary.",
+      "sector": "Consumer Durables",
+      "score": 11.79
+    },
+    "DEEPAKNTR": {
+      "name": "Deepak Nitrite",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 11.79
+    },
+    "DVL": {
+      "name": "Dhunseri Vent.",
+      "sector": "Industrial Products",
+      "score": 11.79
+    },
+    "ESCORTS": {
+      "name": "Escorts Kubota",
+      "sector": "Agricultural, Commercial & Construction Vehicles",
+      "score": 11.79
+    },
+    "GSMFOILS": {
+      "name": "GSM Foils",
+      "sector": "Industrial Products",
+      "score": 11.79
+    },
+    "GLOBUSSPR": {
+      "name": "Globus Spirits",
+      "sector": "Beverages",
+      "score": 11.79
+    },
+    "GLOSTERLTD": {
+      "name": "Gloster Ltd",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 11.79
+    },
+    "GODREJIND": {
+      "name": "Godrej Industrie",
+      "sector": "Diversified",
+      "score": 11.79
+    },
+    "HEIDELBERG": {
+      "name": "Heidelberg Cem.",
+      "sector": "Cement & Cement Products",
+      "score": 11.79
+    },
+    "HINDUNILVR": {
+      "name": "Hind. Unilever",
+      "sector": "Diversified FMCG",
+      "score": 11.79
+    },
+    "INDIGRID": {
+      "name": "IndiGrid Trust",
+      "sector": "Power",
+      "score": 11.79
+    },
+    "IEX": {
+      "name": "Indian Energy Ex",
+      "sector": "Capital Markets",
+      "score": 11.79
+    },
+    "INTELLECT": {
+      "name": "Intellect Design",
+      "sector": "IT - Software",
+      "score": 11.79
+    },
+    "JARO": {
+      "name": "Jaro Institute",
+      "sector": "Other Consumer Services",
+      "score": 11.79
+    },
+    "512233": {
+      "name": "Jaybharat Text",
+      "sector": "Textiles & Apparels",
+      "score": 11.79
+    },
+    "JIOFIN": {
+      "name": "Jio Financial",
+      "sector": "Finance",
+      "score": 11.79
+    },
+    "KEC": {
+      "name": "KEC International",
+      "sector": "Construction",
+      "score": 11.79
+    },
+    "KANSAINER": {
+      "name": "Kansai Nerolac",
+      "sector": "Consumer Durables",
+      "score": 11.79
+    },
+    "LATENTVIEW": {
+      "name": "Latent View",
+      "sector": "IT - Software",
+      "score": 11.79
+    },
+    "MARUTI": {
+      "name": "Maruti Suzuki",
+      "sector": "Automobiles",
+      "score": 11.79
+    },
+    "NSIL": {
+      "name": "Nalwa Sons Invst",
+      "sector": "Finance",
+      "score": 11.79
+    },
+    "NILAINFRA": {
+      "name": "Nila Infrastruct",
+      "sector": "Realty",
+      "score": 11.79
+    },
+    "ORIENTELEC": {
+      "name": "Orient Electric",
+      "sector": "Consumer Durables",
+      "score": 11.79
+    },
+    "PGHH": {
+      "name": "P & G Hygiene",
+      "sector": "Personal Products",
+      "score": 11.79
+    },
+    "PNCINFRA": {
+      "name": "PNC Infratech",
+      "sector": "Construction",
+      "score": 11.79
+    },
+    "PALASHSECU": {
+      "name": "Palash Securi.",
+      "sector": "Food Products",
+      "score": 11.79
+    },
+    "PFIZER": {
+      "name": "Pfizer",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 11.79
+    },
+    "PILANIINVS": {
+      "name": "Pilani Invest.",
+      "sector": "Finance",
+      "score": 11.79
+    },
+    "POKARNA": {
+      "name": "Pokarna",
+      "sector": "Consumer Durables",
+      "score": 11.79
+    },
+    "RELIANCE": {
+      "name": "Reliance Industries",
+      "sector": "Petroleum Products",
+      "score": 11.79
+    },
+    "RPOWER": {
+      "name": "Reliance Power",
+      "sector": "Power",
+      "score": 11.79
+    },
+    "KALAMANDIR": {
+      "name": "Sai Silks",
+      "sector": "Retailing",
+      "score": 11.79
+    },
+    "SAMMAANCAP": {
+      "name": "Sammaan Capital",
+      "sector": "Finance",
+      "score": 11.79
+    },
+    "SUMMITSEC": {
+      "name": "Summit Securitie",
+      "sector": "Finance",
+      "score": 11.79
+    },
+    "SUNSHIEL": {
+      "name": "Sunshield Chem.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 11.79
+    },
+    "SUPREMEINF": {
+      "name": "Supreme Infra.",
+      "sector": "Construction",
+      "score": 11.79
+    },
+    "TRENT": {
+      "name": "Trent",
+      "sector": "Retailing",
+      "score": 11.79
+    },
+    "541358": {
+      "name": "Unifinz Capital",
+      "sector": "Finance",
+      "score": 11.79
+    },
+    "UNIHEALTH": {
+      "name": "Unihealth Hosp",
+      "sector": "Healthcare Services",
+      "score": 11.79
+    },
+    "WAAREEENER": {
+      "name": "Waaree Energies",
+      "sector": "Electrical Equipment",
+      "score": 11.79
+    },
+    "538546": {
+      "name": "Bansal Roofing",
+      "sector": "Industrial Products",
+      "score": 10.38
+    },
+    "538787": {
+      "name": "Goenka Business",
+      "sector": "Finance",
+      "score": 9.91
+    },
+    "IOC": {
+      "name": "I O C L",
+      "sector": "Petroleum Products",
+      "score": 9.91
+    },
+    "543914": {
+      "name": "Swati Projects",
+      "sector": "Finance",
+      "score": 9.91
+    },
+    "ABCOTS": {
+      "name": "AB Cotspin",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "526433": {
+      "name": "ASM Technologies",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "AVTNPL": {
+      "name": "AVT Natural Prod",
+      "sector": "Agricultural Food & other Products",
+      "score": 9.43
+    },
+    "ACUTAAS": {
+      "name": "Acutaas Chemical",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "AEROFLEX": {
+      "name": "Aeroflex",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "AJMERA": {
+      "name": "Ajmera Realty",
+      "sector": "Realty",
+      "score": 9.43
+    },
+    "APLLTD": {
+      "name": "Alembic Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "AMAL": {
+      "name": "Amal",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 9.43
+    },
+    "ANANDRATHI": {
+      "name": "Anand Rathi Wea.",
+      "sector": "Capital Markets",
+      "score": 9.43
+    },
+    "ANLON": {
+      "name": "Anlon Tech",
+      "sector": "Commercial Services & Supplies",
+      "score": 9.43
+    },
+    "ANTHEM": {
+      "name": "Anthem Bioscienc",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "APARINDS": {
+      "name": "Apar Inds.",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "APCOTEXIND": {
+      "name": "Apcotex Industri",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "APEXECO": {
+      "name": "Apex Ecotech",
+      "sector": "Other Utilities",
+      "score": 9.43
+    },
+    "ARCHIDPLY": {
+      "name": "Archidply Inds.",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "AUROPHARMA": {
+      "name": "Aurobindo Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "AVALON": {
+      "name": "Avalon Tech",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "544335": {
+      "name": "B.R.Goyal Infra.",
+      "sector": "Construction",
+      "score": 9.43
+    },
+    "BEDMUTHA": {
+      "name": "Bedmutha Indus.",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "BERGEPAINT": {
+      "name": "Berger Paints",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "BEL": {
+      "name": "Bharat Electron",
+      "sector": "Aerospace & Defense",
+      "score": 9.43
+    },
+    "543926": {
+      "name": "Bizotic Commer.",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "CARRARO": {
+      "name": "Carraro India",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "CASTROLIND": {
+      "name": "Castrol India",
+      "sector": "Petroleum Products",
+      "score": 9.43
+    },
+    "CEINSYS": {
+      "name": "Ceinsys Tech",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "CENTEXT": {
+      "name": "Century Extrus.",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "COALINDIA": {
+      "name": "Coal India",
+      "sector": "Consumable Fuels",
+      "score": 9.43
+    },
+    "CRAFTSMAN": {
+      "name": "Craftsman Auto",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "CRIZAC": {
+      "name": "Crizac",
+      "sector": "Retailing",
+      "score": 9.43
+    },
+    "CUPID": {
+      "name": "Cupid",
+      "sector": "Personal Products",
+      "score": 9.43
+    },
+    "532329": {
+      "name": "Danlaw Tech.",
+      "sector": "Industrial Manufacturing",
+      "score": 9.43
+    },
+    "531923": {
+      "name": "Dhampur.Spl.Sug.",
+      "sector": "Agricultural Food & other Products",
+      "score": 9.43
+    },
+    "DHARMAJ": {
+      "name": "Dharmaj Crop",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 9.43
+    },
+    "542013": {
+      "name": "Dolfin Rubbers",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "DOLLAR": {
+      "name": "Dollar Industrie",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "EXCELSOFT": {
+      "name": "Excelsoft Tech.",
+      "sector": "IT - Services",
+      "score": 9.43
+    },
+    "NYKAA": {
+      "name": "FSN E-Commerce",
+      "sector": "Retailing",
+      "score": 9.43
+    },
+    "FRONTSP": {
+      "name": "Frontier Springs",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "GVT&D": {
+      "name": "GE Vernova T&D",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "GGBL": {
+      "name": "Ganesh Green",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "GANECOS": {
+      "name": "Ganesha Ecosphe.",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "GARUDA": {
+      "name": "Garuda Cons",
+      "sector": "Construction",
+      "score": 9.43
+    },
+    "GILLETTE": {
+      "name": "Gillette India",
+      "sector": "Personal Products",
+      "score": 9.43
+    },
+    "GLAND": {
+      "name": "Gland Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "GRINDWELL": {
+      "name": "Grindwell Norton",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "532070": {
+      "name": "Gujjubhai Industries",
+      "sector": "Food Products",
+      "score": 9.43
+    },
+    "HBLENGINE": {
+      "name": "HBL Engineering",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "HECPROJECT": {
+      "name": "HEC Infra Proj.",
+      "sector": "Construction",
+      "score": 9.43
+    },
+    "HFCL": {
+      "name": "HFCL",
+      "sector": "Telecom - Services",
+      "score": 9.43
+    },
+    "HALDYNGL": {
+      "name": "Haldyn Glass",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "HINDALCO": {
+      "name": "Hindalco Inds.",
+      "sector": "Non - Ferrous Metals",
+      "score": 9.43
+    },
+    "IOLCP": {
+      "name": "IOL Chemicals",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "IBULLSLTD": {
+      "name": "Indiabulls",
+      "sector": "Commercial Services & Supplies",
+      "score": 9.43
+    },
+    "INDOTECH": {
+      "name": "Indo Tech.Trans.",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "INFY": {
+      "name": "Infosys",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "JAGRAN": {
+      "name": "Jagran Prakashan",
+      "sector": "Media",
+      "score": 9.43
+    },
+    "544514": {
+      "name": "Jay Ambe Super.",
+      "sector": "Retailing",
+      "score": 9.43
+    },
+    "542446": {
+      "name": "Jonjua Overseas",
+      "sector": "Commercial Services & Supplies",
+      "score": 9.43
+    },
+    "524174": {
+      "name": "Kesar Petroprod.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 9.43
+    },
+    "LUPIN": {
+      "name": "Lupin",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "MSPL": {
+      "name": "MSP Steel & Pow.",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "MACPOWER": {
+      "name": "Macpower CNC",
+      "sector": "Industrial Manufacturing",
+      "score": 9.43
+    },
+    "MASTEK": {
+      "name": "Mastek",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "MAYURUNIQ": {
+      "name": "Mayur Uniquoters",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "MODINATUR": {
+      "name": "Modi Naturals",
+      "sector": "Agricultural Food & other Products",
+      "score": 9.43
+    },
+    "517554": {
+      "name": "NHC Foods",
+      "sector": "Food Products",
+      "score": 9.43
+    },
+    "ORIANA": {
+      "name": "Oriana Power Ltd",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "ORIENTHOT": {
+      "name": "Oriental Hotels",
+      "sector": "Leisure Services",
+      "score": 9.43
+    },
+    "PTC": {
+      "name": "PTC India",
+      "sector": "Power",
+      "score": 9.43
+    },
+    "539121": {
+      "name": "Palco Metals Ltd",
+      "sector": "Non - Ferrous Metals",
+      "score": 9.43
+    },
+    "PANACHE": {
+      "name": "Panache Digilife",
+      "sector": "IT - Services",
+      "score": 9.43
+    },
+    "PARAS": {
+      "name": "Paras Defence",
+      "sector": "Aerospace & Defense",
+      "score": 9.43
+    },
+    "544330": {
+      "name": "Parmeshwar Metal",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "PARTYCRUS": {
+      "name": "Party Cruisers",
+      "sector": "Other Consumer Services",
+      "score": 9.43
+    },
+    "PRADPME": {
+      "name": "Pradeep Metals",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "PREMIERPOL": {
+      "name": "Premier Polyfilm",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "QPOWER": {
+      "name": "Quality Power El",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "RNBDENIMS": {
+      "name": "R&B Denims",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "RILINFRA": {
+      "name": "Rachana Infra.",
+      "sector": "Construction",
+      "score": 9.43
+    },
+    "RPEL": {
+      "name": "Raghav Product.",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "RAJPALAYAM": {
+      "name": "Rajapalayam Mill",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "RSL": {
+      "name": "Rajputana Stain.",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "RPPL": {
+      "name": "Rajshree Polypac",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "500360": {
+      "name": "Rapicut Carbides",
+      "sector": "Industrial Manufacturing",
+      "score": 9.43
+    },
+    "RPTECH": {
+      "name": "Rashi Peripheral",
+      "sector": "IT - Hardware",
+      "score": 9.43
+    },
+    "SEAMECLTD": {
+      "name": "SEAMEC Ltd",
+      "sector": "Transport Services",
+      "score": 9.43
+    },
+    "SJS": {
+      "name": "SJS Enterprises",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "SARTELE": {
+      "name": "Sar Televenture",
+      "sector": "Telecom - Services",
+      "score": 9.43
+    },
+    "SCANSTL": {
+      "name": "Scan Steels",
+      "sector": "Ferrous Metals",
+      "score": 9.43
+    },
+    "SEDEMAC": {
+      "name": "Sedemac Mechatro",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "SEJALLTD": {
+      "name": "Sejal Glass",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "SHRJAGP": {
+      "name": "Sh. Jagdamba Pol",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "SHAILY": {
+      "name": "Shaily Engineer.",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "540259": {
+      "name": "Shangar Decor",
+      "sector": "Commercial Services & Supplies",
+      "score": 9.43
+    },
+    "SHANTIGOLD": {
+      "name": "Shanti Gold",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "543373": {
+      "name": "Shri Venkatesh",
+      "sector": "Agricultural Food & other Products",
+      "score": 9.43
+    },
+    "SIDDHIKA": {
+      "name": "Siddhika Coatins",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "507998": {
+      "name": "Simm. Marshall",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "513472": {
+      "name": "Simplex Castings",
+      "sector": "Industrial Products",
+      "score": 9.43
+    },
+    "SPECTRUM": {
+      "name": "Spectrum Electr.",
+      "sector": "Industrial Manufacturing",
+      "score": 9.43
+    },
+    "526231": {
+      "name": "Standard Surfact",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 9.43
+    },
+    "SWARAJ": {
+      "name": "Swaraj Suiting",
+      "sector": "Textiles & Apparels",
+      "score": 9.43
+    },
+    "TDPOWERSYS": {
+      "name": "TD Power Systems",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "TANLA": {
+      "name": "Tanla Platforms",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "524717": {
+      "name": "Titan Biotech",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 9.43
+    },
+    "TRANSRAILL": {
+      "name": "Transrail Light",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "TRITONV": {
+      "name": "Triton Valves",
+      "sector": "Auto Components",
+      "score": 9.43
+    },
+    "UFO": {
+      "name": "UFO Moviez",
+      "sector": "Entertainment",
+      "score": 9.43
+    },
+    "UNIVASTU": {
+      "name": "Univastu India",
+      "sector": "Construction",
+      "score": 9.43
+    },
+    "V2RETAIL": {
+      "name": "V2 Retail",
+      "sector": "Retailing",
+      "score": 9.43
+    },
+    "VGCL": {
+      "name": "Vibrant Glo. Cap",
+      "sector": "Finance",
+      "score": 9.43
+    },
+    "WAAREERTL": {
+      "name": "Waaree Renewab.",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "WINDLAS": {
+      "name": "Windlas Biotech",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.43
+    },
+    "WTICAB": {
+      "name": "Wise Travel",
+      "sector": "Transport Services",
+      "score": 9.43
+    },
+    "WEL": {
+      "name": "Wonder Electric.",
+      "sector": "Consumer Durables",
+      "score": 9.43
+    },
+    "544310": {
+      "name": "Yash Highvoltage",
+      "sector": "Electrical Equipment",
+      "score": 9.43
+    },
+    "ZENSARTECH": {
+      "name": "Zensar Tech.",
+      "sector": "IT - Software",
+      "score": 9.43
+    },
+    "AARVI": {
+      "name": "Aarvi Encon",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.55
+    },
+    "BBTCL": {
+      "name": "B&B Triplewall",
+      "sector": "Industrial Products",
+      "score": 7.55
+    },
+    "BIRLACORPN": {
+      "name": "Birla Corpn.",
+      "sector": "Cement & Cement Products",
+      "score": 7.55
+    },
+    "517514": {
+      "name": "D & H India",
+      "sector": "Industrial Manufacturing",
+      "score": 7.55
+    },
+    "EFFWA": {
+      "name": "Effwa Infra",
+      "sector": "Other Utilities",
+      "score": 7.55
+    },
+    "GNFC": {
+      "name": "G N F C",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.55
+    },
+    "509024": {
+      "name": "Golden Legand Ls",
+      "sector": "Finance",
+      "score": 7.55
+    },
+    "HPTL": {
+      "name": "HP Telecom",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.55
+    },
+    "HINDZINC": {
+      "name": "Hindustan Zinc",
+      "sector": "Non - Ferrous Metals",
+      "score": 7.55
+    },
+    "KKCL": {
+      "name": "Kewal Kir.Cloth.",
+      "sector": "Textiles & Apparels",
+      "score": 7.55
+    },
+    "LADDERUP": {
+      "name": "Ladderup Finance",
+      "sector": "Finance",
+      "score": 7.55
+    },
+    "MARKSANS": {
+      "name": "Marksans Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 7.55
+    },
+    "MEGAFLEX": {
+      "name": "Mega Flex Plast.",
+      "sector": "Industrial Products",
+      "score": 7.55
+    },
+    "SAMBHV": {
+      "name": "Sambhv Steel",
+      "sector": "Industrial Products",
+      "score": 7.55
+    },
+    "STUDDS": {
+      "name": "Studds Accessor.",
+      "sector": "Auto Components",
+      "score": 7.55
+    },
+    "TBZ": {
+      "name": "T B Z",
+      "sector": "Consumer Durables",
+      "score": 7.55
+    },
+    "VMARCIND": {
+      "name": "V-Marc India",
+      "sector": "Industrial Products",
+      "score": 7.55
+    },
+    "VIGOR": {
+      "name": "Vigor Plast",
+      "sector": "Industrial Products",
+      "score": 7.55
+    },
+    "ABREL": {
+      "name": "A B Real Estate",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "ACC": {
+      "name": "ACC",
+      "sector": "Cement & Cement Products",
+      "score": 7.08
+    },
+    "AMJLAND": {
+      "name": "AMJ Land Holdin.",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "BIRLAMONEY": {
+      "name": "Adit.Birla Money",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "ABFRL": {
+      "name": "Aditya Bir. Fas.",
+      "sector": "Retailing",
+      "score": 7.08
+    },
+    "ARE&M": {
+      "name": "Amara Raja Ener.",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "AMBER": {
+      "name": "Amber Enterp.",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "ARVINDFASN": {
+      "name": "Arvind Fashions.",
+      "sector": "Retailing",
+      "score": 7.08
+    },
+    "ASHOKA": {
+      "name": "Ashoka Buildcon",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "ASALCBR": {
+      "name": "Assoc.Alcohols",
+      "sector": "Beverages",
+      "score": 7.08
+    },
+    "ASTRAZEN": {
+      "name": "Astrazeneca Phar",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 7.08
+    },
+    "AURIONPRO": {
+      "name": "Aurionpro Sol.",
+      "sector": "IT - Software",
+      "score": 7.08
+    },
+    "511634": {
+      "name": "Axentra Corp",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "BCLIND": {
+      "name": "BCL Industries",
+      "sector": "Beverages",
+      "score": 7.08
+    },
+    "BLBLIMITED": {
+      "name": "BLB",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "BAJAJ-AUTO": {
+      "name": "Bajaj Auto",
+      "sector": "Automobiles",
+      "score": 7.08
+    },
+    "BAJAJELEC": {
+      "name": "Bajaj Electrical",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "BAJAJFINSV": {
+      "name": "Bajaj Finserv",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "BLIL": {
+      "name": "Balmer Law. Inv.",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "BALMLAWRIE": {
+      "name": "Balmer Lawrie",
+      "sector": "Diversified",
+      "score": 7.08
+    },
+    "BANKINDIA": {
+      "name": "Bank of India",
+      "sector": "Banks",
+      "score": 7.08
+    },
+    "BATAINDIA": {
+      "name": "Bata India",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "BAYERCROP": {
+      "name": "Bayer Crop Sci.",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "513307": {
+      "name": "Belding India",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "BHAGCHEM": {
+      "name": "Bhagiradha Chem.",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "BDL": {
+      "name": "Bharat Dynamics",
+      "sector": "Aerospace & Defense",
+      "score": 7.08
+    },
+    "BIKAJI": {
+      "name": "Bikaji Foods",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "BLUEDART": {
+      "name": "Blue Dart Expres",
+      "sector": "Transport Services",
+      "score": 7.08
+    },
+    "BOMDYEING": {
+      "name": "Bombay Dyeing",
+      "sector": "Textiles & Apparels",
+      "score": 7.08
+    },
+    "BOROSCI": {
+      "name": "Borosil Scienti.",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "BRITANNIA": {
+      "name": "Britannia Inds.",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "BUTTERFLY": {
+      "name": "Butterfly Gan Ap",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "CESC": {
+      "name": "CESC",
+      "sector": "Power",
+      "score": 7.08
+    },
+    "CAMPUS": {
+      "name": "Campus Activewe.",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "CANFINHOME": {
+      "name": "Can Fin Homes",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "CRAMC": {
+      "name": "Canara Robeco",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "CHEMBONDCH": {
+      "name": "Chembond Chemic.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "CHOLAHLDNG": {
+      "name": "Chola Financial",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "CHOLAFIN": {
+      "name": "Cholaman.Inv.&Fn",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "542866": {
+      "name": "Colab Platforms",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "CONCOR": {
+      "name": "Container Corpn.",
+      "sector": "Transport Services",
+      "score": 7.08
+    },
+    "CORALFINAC": {
+      "name": "Coral India Fin.",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "COROMANDEL": {
+      "name": "Coromandel Inter",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "CROMPTON": {
+      "name": "Crompton Gr. Con",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "CMRSL": {
+      "name": "Cyber Media Res.",
+      "sector": "Media",
+      "score": 7.08
+    },
+    "DBCORP": {
+      "name": "D B Corp",
+      "sector": "Media",
+      "score": 7.08
+    },
+    "DEN": {
+      "name": "Den Networks",
+      "sector": "Entertainment",
+      "score": 7.08
+    },
+    "DHANBANK": {
+      "name": "Dhanlaxmi Bank",
+      "sector": "Banks",
+      "score": 7.08
+    },
+    "DIGITIDE": {
+      "name": "Digitide Solutio",
+      "sector": "IT - Services",
+      "score": 7.08
+    },
+    "DCAL": {
+      "name": "Dishman Carbogen",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 7.08
+    },
+    "DREDGECORP": {
+      "name": "Dredging Corpn.",
+      "sector": "Engineering Services",
+      "score": 7.08
+    },
+    "DSSL": {
+      "name": "Dynacons Sys.",
+      "sector": "IT - Services",
+      "score": 7.08
+    },
+    "EIDPARRY": {
+      "name": "EID Parry",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "EMSLIMITED": {
+      "name": "EMS",
+      "sector": "Other Utilities",
+      "score": 7.08
+    },
+    "ERIS": {
+      "name": "ERIS Lifescience",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 7.08
+    },
+    "ECORECO": {
+      "name": "Eco Recyc.",
+      "sector": "Other Utilities",
+      "score": 7.08
+    },
+    "EICHERMOT": {
+      "name": "Eicher Motors",
+      "sector": "Automobiles",
+      "score": 7.08
+    },
+    "ELECTHERM": {
+      "name": "Electrotherm(I)",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "EPACK": {
+      "name": "Epack Durable",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "EPIGRAL": {
+      "name": "Epigral",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "531502": {
+      "name": "Esaar (India)",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "EUREKAFORB": {
+      "name": "Eureka Forbes",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "EUROPRATIK": {
+      "name": "Euro Pratik Sale",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "FORTIS": {
+      "name": "Fortis Health.",
+      "sector": "Healthcare Services",
+      "score": 7.08
+    },
+    "GMDCLTD": {
+      "name": "G M D C",
+      "sector": "Minerals & Mining",
+      "score": 7.08
+    },
+    "GHCL": {
+      "name": "GHCL",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "GKENERGY": {
+      "name": "GK Energy",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "GSPCROP": {
+      "name": "GSP Crop Science",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "GANESHCP": {
+      "name": "Ganesh Consumer",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "GRSE": {
+      "name": "Garden Reach Sh.",
+      "sector": "Aerospace & Defense",
+      "score": 7.08
+    },
+    "526727": {
+      "name": "Garnet Construct",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "GENUSPOWER": {
+      "name": "Genus Power",
+      "sector": "Electrical Equipment",
+      "score": 7.08
+    },
+    "GPIL": {
+      "name": "Godawari Power",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "GODREJCP": {
+      "name": "Godrej Consumer",
+      "sector": "Personal Products",
+      "score": 7.08
+    },
+    "GODREJPROP": {
+      "name": "Godrej Propert.",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "GOODYEAR": {
+      "name": "Goodyear India",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "GRASIM": {
+      "name": "Grasim Inds",
+      "sector": "Cement & Cement Products",
+      "score": 7.08
+    },
+    "GRAVITA": {
+      "name": "Gravita India",
+      "sector": "Minerals & Mining",
+      "score": 7.08
+    },
+    "GREENLAM": {
+      "name": "Greenlam Industr",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "HUDCO": {
+      "name": "H U D C O",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "HGINFRA": {
+      "name": "H.G. Infra Engg.",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "HDBFS": {
+      "name": "HDB FINANC SER",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "HMAAGRO": {
+      "name": "HMA Agro Inds.",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "HPL": {
+      "name": "HPL Electric",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "HAPPSTMNDS": {
+      "name": "Happiest Minds",
+      "sector": "IT - Software",
+      "score": 7.08
+    },
+    "542682": {
+      "name": "Harish Textile",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "HRYNSHP": {
+      "name": "Hariyana Ship",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "HATHWAY": {
+      "name": "Hathway Cable",
+      "sector": "Entertainment",
+      "score": 7.08
+    },
+    "HEALTHX": {
+      "name": "Health X Platform",
+      "sector": "Healthcare Services",
+      "score": 7.08
+    },
+    "HEMIPROP": {
+      "name": "Hemisphere Prop",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "HGS": {
+      "name": "Hinduja Global",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "HORIZONIND": {
+      "name": "Horizon Industrial",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "IOB": {
+      "name": "I O B",
+      "sector": "Banks",
+      "score": 7.08
+    },
+    "ICEMAKE": {
+      "name": "ICE Make Refrig.",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "ICRA": {
+      "name": "ICRA",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "IFBIND": {
+      "name": "IFB Industries",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "526530": {
+      "name": "IIRM Holdings",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "IRB": {
+      "name": "IRB Infra.Devl.",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "ISTLTD": {
+      "name": "IST",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "ITI": {
+      "name": "ITI",
+      "sector": "Telecom - Equipment & Accessories",
+      "score": 7.08
+    },
+    "INDIACEM": {
+      "name": "India Cements",
+      "sector": "Cement & Cement Products",
+      "score": 7.08
+    },
+    "INDIANB": {
+      "name": "Indian Bank",
+      "sector": "Banks",
+      "score": 7.08
+    },
+    "IMFA": {
+      "name": "Indian Metals",
+      "sector": "Ferrous Metals",
+      "score": 7.08
+    },
+    "INDOTHAI": {
+      "name": "Indo Thai Sec.",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "INDUSINVIT": {
+      "name": "Indus Inf. Trust",
+      "sector": "Transport Infrastructure",
+      "score": 7.08
+    },
+    "INTLCONV": {
+      "name": "Intl. Conveyors",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "JBMA": {
+      "name": "JBM Auto",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "JKLAKSHMI": {
+      "name": "JK Lakshmi Cem.",
+      "sector": "Cement & Cement Products",
+      "score": 7.08
+    },
+    "JSWCEMENT": {
+      "name": "JSW Cement",
+      "sector": "Cement & Cement Products",
+      "score": 7.08
+    },
+    "JAICORPLTD": {
+      "name": "Jai Corp",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "JPOLYINVST": {
+      "name": "Jindal Poly Inve",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "JLHL": {
+      "name": "Jupiter Life Lin",
+      "sector": "Healthcare Services",
+      "score": 7.08
+    },
+    "JYOTHYLAB": {
+      "name": "Jyothy Labs",
+      "sector": "Household Products",
+      "score": 7.08
+    },
+    "KPITTECH": {
+      "name": "KPIT Technologi.",
+      "sector": "IT - Software",
+      "score": 7.08
+    },
+    "KELLTONTEC": {
+      "name": "Kellton Tech",
+      "sector": "IT - Services",
+      "score": 7.08
+    },
+    "LTF": {
+      "name": "L&T Finance Ltd",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "LINC": {
+      "name": "Linc",
+      "sector": "Household Products",
+      "score": 7.08
+    },
+    "M&M": {
+      "name": "M & M",
+      "sector": "Automobiles",
+      "score": 7.08
+    },
+    "M&MFIN": {
+      "name": "M & M Fin. Serv.",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "MMTC": {
+      "name": "MMTC",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "MOS": {
+      "name": "MOS Utility",
+      "sector": "Financial Technology (Fintech)",
+      "score": 7.08
+    },
+    "MAANALU": {
+      "name": "Maan Aluminium",
+      "sector": "Non - Ferrous Metals",
+      "score": 7.08
+    },
+    "MADRASFERT": {
+      "name": "Madras Fertilize",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "539219": {
+      "name": "Mauria Udyog",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "MAZDOCK": {
+      "name": "Mazagon Dock",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "METROBRAND": {
+      "name": "Metro Brands",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "MIDWESTLTD": {
+      "name": "Midwest",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "MSUMI": {
+      "name": "Motherson Wiring",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "512065": {
+      "name": "Mrugesh Trading",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "MUTHOOTMF": {
+      "name": "Muthoot Microfin",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "544467": {
+      "name": "N S D L",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "NACLIND": {
+      "name": "NACL Industries",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "NBCC": {
+      "name": "NBCC",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "NHPC": {
+      "name": "NHPC Ltd",
+      "sector": "Power",
+      "score": 7.08
+    },
+    "NIITMTS": {
+      "name": "NIIT Learning",
+      "sector": "Other Consumer Services",
+      "score": 7.08
+    },
+    "NTPC": {
+      "name": "NTPC",
+      "sector": "Power",
+      "score": 7.08
+    },
+    "NAHARCAP": {
+      "name": "Nahar Capital",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "NFL": {
+      "name": "Natl.Fertilizer",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "NAVKARCORP": {
+      "name": "Navkar Corporat.",
+      "sector": "Transport Services",
+      "score": 7.08
+    },
+    "NEAGI": {
+      "name": "Neelamalai Agro",
+      "sector": "Agricultural Food & other Products",
+      "score": 7.08
+    },
+    "NEWGEN": {
+      "name": "Newgen Software",
+      "sector": "IT - Software",
+      "score": 7.08
+    },
+    "508905": {
+      "name": "Nexome Cap. Mkt.",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "544296": {
+      "name": "Nisus Finance",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "NIVABUPA": {
+      "name": "Niva Bupa Health",
+      "sector": "Insurance",
+      "score": 7.08
+    },
+    "542628": {
+      "name": "Northern Spirits",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "NUCLEUS": {
+      "name": "Nucleus Soft.",
+      "sector": "IT - Software",
+      "score": 7.08
+    },
+    "531889": {
+      "name": "Nurture Well Industries",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "OLECTRA": {
+      "name": "Olectra Greentec",
+      "sector": "Automobiles",
+      "score": 7.08
+    },
+    "OMINFRAL": {
+      "name": "Om Infra",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "ORIENTCEM": {
+      "name": "Orient Cement",
+      "sector": "Cement & Cement Products",
+      "score": 7.08
+    },
+    "ORISSAMINE": {
+      "name": "Orissa Minerals",
+      "sector": "Minerals & Mining",
+      "score": 7.08
+    },
+    "PGEL": {
+      "name": "PG Electroplast",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "PSPPROJECT": {
+      "name": "PSP Projects",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "539143": {
+      "name": "Panth Infinity",
+      "sector": "Diversified",
+      "score": 7.08
+    },
+    "PIDILITIND": {
+      "name": "Pidilite Inds.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "506605": {
+      "name": "Polychem",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "PVSL": {
+      "name": "Popular Vehicles",
+      "sector": "Automobiles",
+      "score": 7.08
+    },
+    "PFC": {
+      "name": "Power Fin.Corpn.",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "PRECAM": {
+      "name": "Precision Camshf",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "530589": {
+      "name": "Prima Plastics",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "530695": {
+      "name": "Prime Property",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "PRINCEPIPE": {
+      "name": "Prince Pipes",
+      "sector": "Industrial Products",
+      "score": 7.08
+    },
+    "PSB": {
+      "name": "Pun. & Sind Bank",
+      "sector": "Banks",
+      "score": 7.08
+    },
+    "530929": {
+      "name": "RRP Defense",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "504346": {
+      "name": "RRPSemiconductor",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "RAINBOW": {
+      "name": "Rainbow Child.",
+      "sector": "Healthcare Services",
+      "score": 7.08
+    },
+    "526873": {
+      "name": "Rajasthan Securities",
+      "sector": "Petroleum Products",
+      "score": 7.08
+    },
+    "531583": {
+      "name": "Rap Corp",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "RTNPOWER": {
+      "name": "RattanIndia Pow.",
+      "sector": "Power",
+      "score": 7.08
+    },
+    "RVHL": {
+      "name": "Ravinder Heights",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "RIIL": {
+      "name": "Rel. Indl. Infra",
+      "sector": "Transport Services",
+      "score": 7.08
+    },
+    "RELAXO": {
+      "name": "Relaxo Footwear",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "512115": {
+      "name": "Rose Merc.",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "512047": {
+      "name": "Royal India Corp",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "RUPA": {
+      "name": "Rupa & Co",
+      "sector": "Textiles & Apparels",
+      "score": 7.08
+    },
+    "SPIC": {
+      "name": "S P I C",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "STCINDIA": {
+      "name": "S T C",
+      "sector": "Commercial Services & Supplies",
+      "score": 7.08
+    },
+    "SBFC": {
+      "name": "SBFC Finance",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "SBICARD": {
+      "name": "SBI Cards",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "SBIFUNDS": {
+      "name": "SBI Funds Mgt.",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "SJVN": {
+      "name": "SJVN",
+      "sector": "Power",
+      "score": 7.08
+    },
+    "531169": {
+      "name": "SKP Securities",
+      "sector": "Capital Markets",
+      "score": 7.08
+    },
+    "SPMLINFRA": {
+      "name": "SPML Infra",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "SRM": {
+      "name": "SRM Contractors",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "530821": {
+      "name": "SSPDL Ltd",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "SAFARI": {
+      "name": "Safari Inds.",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "SALASAR": {
+      "name": "Salasar Techno",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "SANOFICONR": {
+      "name": "Sanofi Consumer",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 7.08
+    },
+    "SERVOTECH": {
+      "name": "Servotech Renew",
+      "sector": "Electrical Equipment",
+      "score": 7.08
+    },
+    "SHRIRAMPPS": {
+      "name": "Shriram Properti",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "SOLARWORLD": {
+      "name": "Solarworld Ene.",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "SPELS": {
+      "name": "Spel Semiconduct",
+      "sector": "Electrical Equipment",
+      "score": 7.08
+    },
+    "521178": {
+      "name": "Sri Ramakr. Mill",
+      "sector": "Textiles & Apparels",
+      "score": 7.08
+    },
+    "SWSOLAR": {
+      "name": "Sterling & Wils.",
+      "sector": "Construction",
+      "score": 7.08
+    },
+    "SUMICHEM": {
+      "name": "Sumitomo Chemi.",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "SUNCLAY": {
+      "name": "Sundaram Clayton",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "SUZLON": {
+      "name": "Suzlon Energy",
+      "sector": "Electrical Equipment",
+      "score": 7.08
+    },
+    "512257": {
+      "name": "Swasti Vin. Art",
+      "sector": "Diversified",
+      "score": 7.08
+    },
+    "SWIGGY": {
+      "name": "Swiggy",
+      "sector": "Retailing",
+      "score": 7.08
+    },
+    "TATACAP": {
+      "name": "Tata Capital",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "TATAELXSI": {
+      "name": "Tata Elxsi",
+      "sector": "IT - Software",
+      "score": 7.08
+    },
+    "TMPV": {
+      "name": "Tata Motors PVeh",
+      "sector": "Automobiles",
+      "score": 7.08
+    },
+    "521228": {
+      "name": "Tatia Global",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "ANUP": {
+      "name": "The Anup Enginee",
+      "sector": "Industrial Manufacturing",
+      "score": 7.08
+    },
+    "BBTC": {
+      "name": "The Bombay Burmah",
+      "sector": "Food Products",
+      "score": 7.08
+    },
+    "TRIDENT": {
+      "name": "Trident",
+      "sector": "Textiles & Apparels",
+      "score": 7.08
+    },
+    "TIINDIA": {
+      "name": "Tube Investments",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "TURTLEMINT": {
+      "name": "Turtlemint Fintech",
+      "sector": "Financial Technology (Fintech)",
+      "score": 7.08
+    },
+    "UPL": {
+      "name": "UPL",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 7.08
+    },
+    "UNIENTER": {
+      "name": "Uniphos Enter.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 7.08
+    },
+    "VGUARD": {
+      "name": "V-Guard Industri",
+      "sector": "Consumer Durables",
+      "score": 7.08
+    },
+    "VAKRANGEE": {
+      "name": "Vakrangee",
+      "sector": "IT - Services",
+      "score": 7.08
+    },
+    "VHL": {
+      "name": "Vardhman Hold.",
+      "sector": "Finance",
+      "score": 7.08
+    },
+    "VEDL": {
+      "name": "Vedanta",
+      "sector": "Diversified Metals",
+      "score": 7.08
+    },
+    "542046": {
+      "name": "Vivid Mercantile",
+      "sector": "Realty",
+      "score": 7.08
+    },
+    "WANBURY": {
+      "name": "Wanbury",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 7.08
+    },
+    "ZFCVINDIA": {
+      "name": "ZF Commercial",
+      "sector": "Auto Components",
+      "score": 7.08
+    },
+    "ZEEL": {
+      "name": "Zee Entertainmen",
+      "sector": "Entertainment",
+      "score": 7.08
+    },
+    "TPLPLASTEH": {
+      "name": "TPL Plastech",
+      "sector": "Industrial Products",
+      "score": 5.66
+    },
+    "3BBLACKBIO": {
+      "name": "3B Blackbio",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "5PAISA": {
+      "name": "5paisa Capital",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "AEROPLANE": {
+      "name": "A C J K Exports",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "542012": {
+      "name": "A-1",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "AKCAPIT": {
+      "name": "A.K.Capital Serv",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "AAVAS": {
+      "name": "AAVAS Financiers",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "ADFFOODS": {
+      "name": "ADF Foods",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "AGI": {
+      "name": "AGI Greenpac",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "AMCL": {
+      "name": "ANB Metal",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "523537": {
+      "name": "APM Industries",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "ASKAUTOLTD": {
+      "name": "ASK Automotive",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "AWFIS": {
+      "name": "AWFIS Space",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "AARON": {
+      "name": "Aaron Industries",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "AARTECH": {
+      "name": "Aartech Solonics",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "AARTIPHARM": {
+      "name": "Aarti Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "531658": {
+      "name": "Abate As Indust",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "517494": {
+      "name": "Accel",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "ACCENTMIC": {
+      "name": "Accent Microcell",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "ADANIENSOL": {
+      "name": "Adani Energy Sol",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "541865": {
+      "name": "Add-Shop E-Reta.",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "ADISOFT": {
+      "name": "Adisoft Technol.",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "CPPLUS": {
+      "name": "Aditya Infotech",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "ADOR": {
+      "name": "Ador Welding",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "ADVANCE": {
+      "name": "Advance Agrolife",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 4.72
+    },
+    "526331": {
+      "name": "Advance Multi.",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "506947": {
+      "name": "Advance Petroch.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "ADVENTHTL": {
+      "name": "Advent Hotels",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "AEROENTER": {
+      "name": "Aeroflex Enter.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "AFFLE": {
+      "name": "Affle 3i",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "AGASTYAEN": {
+      "name": "Agastya Energy",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "AJOONI": {
+      "name": "Ajooni Biotech",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "AKUMS": {
+      "name": "Akums Drugs",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "539115": {
+      "name": "Alan Scott Ente.",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "ALCODIS": {
+      "name": "Alcokraft Dist.",
+      "sector": "Beverages",
+      "score": 4.72
+    },
+    "ALLETEC": {
+      "name": "All E Tech",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "ALMONDZ": {
+      "name": "Almondz Global",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "ALPHAGEO": {
+      "name": "Alphageo (India)",
+      "sector": "Oil",
+      "score": 4.72
+    },
+    "ALPINETEX": {
+      "name": "Alpine Texworld",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "519471": {
+      "name": "Ambar Protein",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "AMRUTANJAN": {
+      "name": "Amrutanjan Healt",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "542721": {
+      "name": "Anand Rayons",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "ACL": {
+      "name": "Andhra Cements",
+      "sector": "Cement & Cement Products",
+      "score": 4.72
+    },
+    "AHCL": {
+      "name": "Anlon Healthcare",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "ANMOL": {
+      "name": "Anmol India",
+      "sector": "Consumable Fuels",
+      "score": 4.72
+    },
+    "ANTELOPUS": {
+      "name": "Antelopus Selan",
+      "sector": "Oil",
+      "score": 4.72
+    },
+    "530109": {
+      "name": "Anupam Finserv",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "ANYA": {
+      "name": "Anya Polytech &",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 4.72
+    },
+    "ANZEN": {
+      "name": "Anzen IYEP Trust",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "APOLLOTYRE": {
+      "name": "Apollo Tyres",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "APRAMEYA": {
+      "name": "Aprameya Enginee",
+      "sector": "Healthcare Equipment & Supplies",
+      "score": 4.72
+    },
+    "506979": {
+      "name": "Apt Packaging",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "APTUS": {
+      "name": "Aptus Value Hou.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "ARFIN": {
+      "name": "Arfin India",
+      "sector": "Non - Ferrous Metals",
+      "score": 4.72
+    },
+    "ARIS": {
+      "name": "Arisinfra Solu.",
+      "sector": "Other Construction Materials",
+      "score": 4.72
+    },
+    "ARVSMART": {
+      "name": "Arvind SmartSp.",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "538716": {
+      "name": "Aryaman Capital",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "543943": {
+      "name": "Asarfi Hospital",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "ASHIKAG": {
+      "name": "Ashika Global Securities.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "ASHWINI": {
+      "name": "Ashwini Contain.",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "ASIANPAINT": {
+      "name": "Asian Paints",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "540788": {
+      "name": "Aspira Pathlab",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "ASSAMENT": {
+      "name": "Assam Entrade",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "ASTERDM": {
+      "name": "Aster DM Quality",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "ASTRAMICRO": {
+      "name": "Astra Microwave",
+      "sector": "Aerospace & Defense",
+      "score": 4.72
+    },
+    "ATALREAL": {
+      "name": "Atal Realtech",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "ATLANTAELE": {
+      "name": "Atlanta Electric",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "ATMASTCO": {
+      "name": "Atmastco Ltd",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "ATULAUTO": {
+      "name": "Atul Auto",
+      "sector": "Agricultural, Commercial & Construction Vehicles",
+      "score": 4.72
+    },
+    "532090": {
+      "name": "Atvo Enterprises",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "530233": {
+      "name": "Auro Labs.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "AURUM": {
+      "name": "Aurum Proptech",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "AUSTENG": {
+      "name": "Austin Engg Co",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "AXTEL": {
+      "name": "Axtel Industries",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "517246": {
+      "name": "B C C Fuba India",
+      "sector": "IT - Hardware",
+      "score": 4.72
+    },
+    "BHEL": {
+      "name": "B H E L",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "543543": {
+      "name": "B-Right Real",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "BCP": {
+      "name": "B.C. Power",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "BLKASHYAP": {
+      "name": "B.L.Kashyap",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "524828": {
+      "name": "BDH Industries",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "542669": {
+      "name": "BMW Industries",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "BAIDFIN": {
+      "name": "Baid Finserv",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "BAJAJCON": {
+      "name": "Bajaj Consumer",
+      "sector": "Personal Products",
+      "score": 4.72
+    },
+    "BAJAJHLDNG": {
+      "name": "Bajaj Holdings",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "BALAXI": {
+      "name": "Balaxi Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "539834": {
+      "name": "Balgopal Commer.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "BANG": {
+      "name": "Bang Overseas",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "BANSALWIRE": {
+      "name": "Bansal Wire Inds",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "513502": {
+      "name": "Baroda Extrusion",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "524687": {
+      "name": "Basant Agro Tech",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 4.72
+    },
+    "BEACON": {
+      "name": "Beacon Trust.",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "BEARDSELL": {
+      "name": "Beardsell",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "BEEKAY": {
+      "name": "Beekay Steel Ind",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "BELRISE": {
+      "name": "Belrise Industri",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "544052": {
+      "name": "Benchmark Comp.",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "BHAGYANGR": {
+      "name": "Bhagyanagar Ind",
+      "sector": "Non - Ferrous Metals",
+      "score": 4.72
+    },
+    "BHARATFORG": {
+      "name": "Bharat Forge",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "BGLOBAL": {
+      "name": "Bharatiya Glob.",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "BHARTIARTL": {
+      "name": "Bharti Airtel",
+      "sector": "Telecom - Services",
+      "score": 4.72
+    },
+    "BHARTIHEXA": {
+      "name": "Bharti Hexacom",
+      "sector": "Telecom - Services",
+      "score": 4.72
+    },
+    "540956": {
+      "name": "Bhatia Communic.",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "544551": {
+      "name": "Bhavik Enterpris",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "514272": {
+      "name": "Bhilwara Spinner",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "BTTL": {
+      "name": "Bhilwara Tech",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "BI": {
+      "name": "Bilcare",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "BIRLACABLE": {
+      "name": "Birla Cable",
+      "sector": "Telecom - Equipment & Accessories",
+      "score": 4.72
+    },
+    "BSOFT": {
+      "name": "Birlasoft Ltd",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "BBOX": {
+      "name": "Black Box",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "514440": {
+      "name": "Blue Pearl Agri",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "BLUEWATER": {
+      "name": "Blue Water",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "543971": {
+      "name": "Bondada Engineer",
+      "sector": "Telecom - Services",
+      "score": 4.72
+    },
+    "FIRSTCRY": {
+      "name": "Brainbees Solut.",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "BCG": {
+      "name": "Brightcom Group",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "CCL": {
+      "name": "CCL Products",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "514336": {
+      "name": "CCME Global",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "543920": {
+      "name": "CFF Fluid",
+      "sector": "Aerospace & Defense",
+      "score": 4.72
+    },
+    "CMSINFO": {
+      "name": "CMS Info Systems",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "CSBBANK": {
+      "name": "CSB Bank",
+      "sector": "Banks",
+      "score": 4.72
+    },
+    "CSLFINANCE": {
+      "name": "CSL Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "CTE": {
+      "name": "Cambridge Tech.",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "514171": {
+      "name": "Ceeta Industries",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "CELLECOR": {
+      "name": "Cellecor Gadgets",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "CEMPRO": {
+      "name": "Cemindia Project",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "CENTURYPLY": {
+      "name": "Century Plyboard",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "CHALET": {
+      "name": "Chalet Hotels",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "CHEMBOND": {
+      "name": "Chembond Materi.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "CINELINE": {
+      "name": "Cineline India",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "538786": {
+      "name": "Citizen Solar",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "542727": {
+      "name": "City Pulse Multi",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "CSSL": {
+      "name": "Clear Secured",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "COASTCORP": {
+      "name": "Coastal Corporat",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "513353": {
+      "name": "Cochin Minerals",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "535267": {
+      "name": "Comfort Fincap",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "COMMITTED": {
+      "name": "Committed Cargo",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "COOLCAPS": {
+      "name": "Cool Caps",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "538770": {
+      "name": "Crane Infra",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "512093": {
+      "name": "Cranes Software",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "CREDITACC": {
+      "name": "CreditAcc. Gram.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "CREST": {
+      "name": "Crest Ventures",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "523105": {
+      "name": "Cropster Agro",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "CYBERTECH": {
+      "name": "Cybertech Sys.",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "CYIENT": {
+      "name": "Cyient",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "DBSTOCKBRO": {
+      "name": "DB Intl.Stock",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "DCMNVL": {
+      "name": "DCM Nouvelle",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "DCW": {
+      "name": "DCW",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "DEEDEV": {
+      "name": "DEE Development",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "DRSDILIP": {
+      "name": "DRS Dilip Road",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "544568": {
+      "name": "DSM Fresh",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "DABUR": {
+      "name": "Dabur India",
+      "sector": "Personal Products",
+      "score": 4.72
+    },
+    "DATAPATTNS": {
+      "name": "Data Pattern",
+      "sector": "Aerospace & Defense",
+      "score": 4.72
+    },
+    "DAVANGERE": {
+      "name": "Davangere Sugar",
+      "sector": "Diversified FMCG",
+      "score": 4.72
+    },
+    "DEEPINDS": {
+      "name": "Deep Industries",
+      "sector": "Oil",
+      "score": 4.72
+    },
+    "DEEP": {
+      "name": "Deep Polymers",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "514030": {
+      "name": "Deepak Spinners",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "DELPHIFX": {
+      "name": "Delphi World",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "DEVYANI": {
+      "name": "Devyani Intl.",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "DBOL": {
+      "name": "Dhampur Bio",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "521216": {
+      "name": "Dhanalaxmi Roto",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "DHUNINV": {
+      "name": "Dhunseri Invest.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "DTIL": {
+      "name": "Dhunseri Tea",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "DIAMINESQ": {
+      "name": "Diamines & Chem.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "DIACABS": {
+      "name": "Diamond Power",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "DISHTV": {
+      "name": "Dish TV India",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "DIVGIITTS": {
+      "name": "Divgi Torq",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "DIVISLAB": {
+      "name": "Divi's Lab.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "DRAGARWQ": {
+      "name": "Dr Agarwal's Eye",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "DREAMFOLKS": {
+      "name": "Dreamfolks Servi",
+      "sector": "Transport Infrastructure",
+      "score": 4.72
+    },
+    "DYNAMATECH": {
+      "name": "Dynamatic Tech.",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "DYNAMIC": {
+      "name": "Dynamic Services",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "E2E": {
+      "name": "E2E Networks",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "ESAFSFB": {
+      "name": "ESAF Small Fin",
+      "sector": "Banks",
+      "score": 4.72
+    },
+    "ESDS": {
+      "name": "ESDS Software",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "EBIX": {
+      "name": "Ebix",
+      "sector": "Automobiles",
+      "score": 4.72
+    },
+    "538708": {
+      "name": "Econo Trade Indi",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "526703": {
+      "name": "Ecoplast",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "EMIL": {
+      "name": "Electronics Mart",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "ELIN": {
+      "name": "Elin Electronics",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "EMAMIREAL": {
+      "name": "Emami Realty Ltd",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "EMCURE": {
+      "name": "Emcure Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "538882": {
+      "name": "Emerald Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "EMKAY": {
+      "name": "Emk.Global Fin.",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "EMPIND": {
+      "name": "Empire Inds.",
+      "sector": "Diversified",
+      "score": 4.72
+    },
+    "512441": {
+      "name": "Enbee Trade",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "ENKEIWHEL": {
+      "name": "Enkei Wheels",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "ESABINDIA": {
+      "name": "Esab India",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "ESFL": {
+      "name": "Essen Speciality",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "ESTER": {
+      "name": "Ester Industries",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "EVEREADY": {
+      "name": "Eveready Inds.",
+      "sector": "Household Products",
+      "score": 4.72
+    },
+    "524790": {
+      "name": "Everest Organics",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "EXPLEOSOL": {
+      "name": "Expleo Solutions",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "FDC": {
+      "name": "FDC",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "519242": {
+      "name": "FRESITA PROTEINS",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "FASCINATE": {
+      "name": "Fascinate Textiles",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "FMGOETZE": {
+      "name": "Federal-Mogul Go",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "FERMENTA": {
+      "name": "Fermenta Biotec.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "531191": {
+      "name": "Filtron Engineer",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "FISCHER": {
+      "name": "Fischer Medical",
+      "sector": "Healthcare Equipment & Supplies",
+      "score": 4.72
+    },
+    "FOCUS": {
+      "name": "Focus Lighting",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "FONEBOX": {
+      "name": "Fonebox Retail",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "523160": {
+      "name": "Foseco Crucible (India)",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "531399": {
+      "name": "G G Automotive",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "513059": {
+      "name": "G S Auto Intl.",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "GVPIL": {
+      "name": "GE Power",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "GESHIP": {
+      "name": "GE Shipping Co",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "GFLLIMITED": {
+      "name": "GFL",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "GKB": {
+      "name": "GKB Ophthalmics",
+      "sector": "Healthcare Equipment & Supplies",
+      "score": 4.72
+    },
+    "GMRAIRPORT": {
+      "name": "GMR Airports",
+      "sector": "Transport Infrastructure",
+      "score": 4.72
+    },
+    "EBGNG": {
+      "name": "GNG Electronics",
+      "sector": "IT - Hardware",
+      "score": 4.72
+    },
+    "530457": {
+      "name": "GTT Data",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "539479": {
+      "name": "GTV Engineering",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "544675": {
+      "name": "Gabion Technol.",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "GABRIEL": {
+      "name": "Gabriel India",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "538609": {
+      "name": "Gajanan Sec.Serv",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "GALAXYSURF": {
+      "name": "Galaxy Surfact.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "GALLANTT": {
+      "name": "Gallantt Ispat L",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "540097": {
+      "name": "Gamco Ltd",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "GARFIBRES": {
+      "name": "Garware Tech.",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "GATEWAY": {
+      "name": "Gateway Distri",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "GAYAPROJ": {
+      "name": "Gayatri Projects",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "GRCL": {
+      "name": "Gayatri Rubbers",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "GEEKAYWIRE": {
+      "name": "Geekay Wires",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "539486": {
+      "name": "Geetanjali Cred.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "GENSOL": {
+      "name": "Gensol Engineer.",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "GENUSPAPER": {
+      "name": "Genus Paper & Bo",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 4.72
+    },
+    "532425": {
+      "name": "Genus Prime",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "GLENMARK": {
+      "name": "Glenmark Pharma.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "513528": {
+      "name": "Glittek Granites",
+      "sector": "Other Construction Materials",
+      "score": 4.72
+    },
+    "544665": {
+      "name": "Global Ocean",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "GLOBALPET": {
+      "name": "Global Pet Indus",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "GOCOLORS": {
+      "name": "Go Fashion (I)",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "GODFRYPHLP": {
+      "name": "Godfrey Phillips",
+      "sector": "Cigarettes & Tobacco Products",
+      "score": 4.72
+    },
+    "544504": {
+      "name": "Goel Construct.",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "GOKEX": {
+      "name": "Gokaldas Exports",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "GOKUL": {
+      "name": "Gokul Refoils",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "GOLDIAM": {
+      "name": "Goldiam Intl.",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "523676": {
+      "name": "Golkunda Diamond",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "GFSTEELS": {
+      "name": "Grand Foundry",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "GRANULES": {
+      "name": "Granules India",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "GREENPANEL": {
+      "name": "Greenpanel Inds.",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "GREENPLY": {
+      "name": "Greenply Industr",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "GCSL": {
+      "name": "Gretex Corporate",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "GRETEX": {
+      "name": "Gretex Industrie",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "539522": {
+      "name": "Grovy India",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "GAEL": {
+      "name": "Guj. Ambuja Exp",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "513507": {
+      "name": "Guj. Containers",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "506858": {
+      "name": "Guj. Petrosynth.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "GUJALKALI": {
+      "name": "Gujarat Alkalies",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "HBPOR": {
+      "name": "HB Portfolio",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "537839": {
+      "name": "HBG Hotels",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "HCLTECH": {
+      "name": "HCL Technologies",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "526717": {
+      "name": "HCP Plastene",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "HDFCBANK": {
+      "name": "HDFC Bank",
+      "sector": "Banks",
+      "score": 4.72
+    },
+    "HDFCLIFE": {
+      "name": "HDFC Life Insur.",
+      "sector": "Insurance",
+      "score": 4.72
+    },
+    "HEGAM": {
+      "name": "HEG Advanced Materials",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "HARDWYN": {
+      "name": "Hardwyn India",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "530055": {
+      "name": "Harmony Capital",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "HAVELLS": {
+      "name": "Havells India",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "HAZOOR": {
+      "name": "Haz.Multi Proj.",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "HIMATSEIDE": {
+      "name": "Himatsing. Seide",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "HINDCON": {
+      "name": "Hindcon Chemical",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "539984": {
+      "name": "Hindusthan Insulators &",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "HONASA": {
+      "name": "Honasa Consumer",
+      "sector": "Personal Products",
+      "score": 4.72
+    },
+    "IRCTC": {
+      "name": "I R C T C",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "ICELCO": {
+      "name": "IC Electricals",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "504375": {
+      "name": "IDream Film",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "531997": {
+      "name": "IKOMA Technologies",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "IVP": {
+      "name": "IVP",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "IMAGICAA": {
+      "name": "Imagica. Enter.",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "INDSWFTLAB": {
+      "name": "Ind-Swift Labs.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "IMPAL": {
+      "name": "India Motor Part",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "509051": {
+      "name": "Indian Infotech",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "500319": {
+      "name": "Indian Sucrose",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "INDIGOPNTS": {
+      "name": "Indigo Paints",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "IITL": {
+      "name": "Indl. Inv. Trust",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "INDOAMIN": {
+      "name": "Indo Amines",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "INDOMIM": {
+      "name": "Indo-MIM",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "INDUSINDBK": {
+      "name": "IndusInd Bank",
+      "sector": "Banks",
+      "score": 4.72
+    },
+    "INFINIUM": {
+      "name": "Infinium Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "541083": {
+      "name": "Inflame Applian.",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "533315": {
+      "name": "Innovassynth Technologies",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "541353": {
+      "name": "Innovators",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "531314": {
+      "name": "Integra Capital",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "IPSL": {
+      "name": "Integrated Perso",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "INTEGRITY": {
+      "name": "Integrity Infra.",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "539692": {
+      "name": "Interactive Fin",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "INVPRECQ": {
+      "name": "Inv.& Prec.Cast.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "INVICTA": {
+      "name": "Invicta Diagnos.",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "JSWSTEEL": {
+      "name": "JSW Steel",
+      "sector": "Ferrous Metals",
+      "score": 4.72
+    },
+    "JTLIND": {
+      "name": "JTL Industries",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "534796": {
+      "name": "JUJHAR LOGISTICS",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "JAGSNPHARM": {
+      "name": "Jagsonpal Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "JAINREC": {
+      "name": "Jain Resource",
+      "sector": "Diversified Metals",
+      "score": 4.72
+    },
+    "500220": {
+      "name": "Jasch Industries",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "514318": {
+      "name": "Jattashankar Ind",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "JAYKAY": {
+      "name": "Jaykay Enter.",
+      "sector": "Aerospace & Defense",
+      "score": 4.72
+    },
+    "506520": {
+      "name": "Jayshree Chem.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "JETFREIGHT": {
+      "name": "Jet Freight",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "JINDRILL": {
+      "name": "Jindal Drilling",
+      "sector": "Oil",
+      "score": 4.72
+    },
+    "JINDWORLD": {
+      "name": "Jindal Worldwide",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "JKIPL": {
+      "name": "Jinkushal Indus.",
+      "sector": "Agricultural, Commercial & Construction Vehicles",
+      "score": 4.72
+    },
+    "JIWANRAM": {
+      "name": "Jiwanram Sheo",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "516078": {
+      "name": "Jumbo Bag",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "KCP": {
+      "name": "K C P",
+      "sector": "Cement & Cement Products",
+      "score": 4.72
+    },
+    "511728": {
+      "name": "K Z Leasing",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "KPEL": {
+      "name": "K.P. Energy",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "KCPSUGIND": {
+      "name": "KCP Sugar &Inds.",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "KRMAYURVED": {
+      "name": "KRM Ayurveda",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "KRN": {
+      "name": "KRN Heat Exchan",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "516038": {
+      "name": "KS Smart Technlogies",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "KSE": {
+      "name": "KSE",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "KKJEWELS": {
+      "name": "Kabra Jewels",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "543939": {
+      "name": "Kaka Industries",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "526935": {
+      "name": "Kalind",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "KAMATHOTEL": {
+      "name": "Kamat Hotels",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "KANPRPLA": {
+      "name": "Kanpur Plastipa.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "KAPSTON": {
+      "name": "Kapston Services",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "KARAMTARA": {
+      "name": "Karamtara Engg.",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "KEN": {
+      "name": "Ken Enter.",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "KENNAMET": {
+      "name": "Kennametal India",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "KERNEX": {
+      "name": "Kernex Microsys.",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "533289": {
+      "name": "Kesar Terminals",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "537392": {
+      "name": "Keto Motors",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "KHAICHEM": {
+      "name": "Khaitan Chemical",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 4.72
+    },
+    "530215": {
+      "name": "Kings Infra",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "KIRIINDUS": {
+      "name": "Kiri Industries",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "KIRLPNU": {
+      "name": "Kirl.Pneumatic",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "KNACK": {
+      "name": "Knack Packaging",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "KOTHARIPET": {
+      "name": "Kothari Petroche",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "KOVAI": {
+      "name": "Kovai Medical",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "530139": {
+      "name": "Kreon Finnancial",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "500248": {
+      "name": "Krishna Fil. Ind",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "KRITINUT": {
+      "name": "Kriti Nutrients",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "KRSNAA": {
+      "name": "Krsnaa Diagnost.",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "KRYSTAL": {
+      "name": "Krystal Integrat",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "LGBBROSLTD": {
+      "name": "L G Balakrishnan",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "LTTS": {
+      "name": "L&T Technology",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "544518": {
+      "name": "L. T. Elevator",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "533007": {
+      "name": "LGB Forge",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "LKPSEC": {
+      "name": "LKP Securities",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "LTM": {
+      "name": "LTM",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "LAOPALA": {
+      "name": "La Opala RG",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "505302": {
+      "name": "Lakshmi Engg.",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "LAKSHMIMIL": {
+      "name": "Lakshmi Mills",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "532275": {
+      "name": "Landmarc Leisur.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "LPDC": {
+      "name": "Landmark Prop.",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "526961": {
+      "name": "Last Mile Enter.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "LATTEYS": {
+      "name": "Latteys Industri",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "LAURUSLABS": {
+      "name": "Laurus Labs",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "LEMERITE": {
+      "name": "Le Merite Export",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "532829": {
+      "name": "Lehar Footwears",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "LEMONTREE": {
+      "name": "Lemon Tree Hotel",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "LENSKART": {
+      "name": "Lenskart Solut.",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "LIBERTSHOE": {
+      "name": "Liberty Shoes",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "507759": {
+      "name": "Lime Chemicals",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "LORDSCHLO": {
+      "name": "Lords Chloro",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "501261": {
+      "name": "Lords Mark Industries",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "LOTUSCHO": {
+      "name": "Lotus Chocolate",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "LOVABLE": {
+      "name": "Lovable Lingerie",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "LYKALABS": {
+      "name": "Lyka Labs",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "538401": {
+      "name": "M E T S",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "MKEXIM": {
+      "name": "M K Exim India",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "544553": {
+      "name": "M P K Steels",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MSL": {
+      "name": "MANGALAM SEEDS",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "MBLINFRA": {
+      "name": "MBL Infrast",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "MICEL": {
+      "name": "MIC Electronics",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MMP": {
+      "name": "MMP Industries",
+      "sector": "Non - Ferrous Metals",
+      "score": 4.72
+    },
+    "532470": {
+      "name": "MPF Systems",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "MPSLTD": {
+      "name": "MPS",
+      "sector": "Printing & Publication",
+      "score": 4.72
+    },
+    "MRF": {
+      "name": "MRF",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "MTARTECH": {
+      "name": "MTAR Technologie",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "MADHUCON": {
+      "name": "Madhucon Project",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "MADHUSUDAN": {
+      "name": "Madhusudan Masa",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "MCLOUD": {
+      "name": "Magellanic Cloud",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "MAHAPEXLTD": {
+      "name": "Maha Rashtra Apx",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "MFML": {
+      "name": "Mahalaxmi Fab.",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "MAHASTEEL": {
+      "name": "Mahamaya Steel",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MGL": {
+      "name": "Mahanagar Gas",
+      "sector": "Gas",
+      "score": 4.72
+    },
+    "MAHLOG": {
+      "name": "Mahindra Logis.",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "MAKERSL": {
+      "name": "Makers Labs.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "MALUPAPER": {
+      "name": "Malu Paper",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 4.72
+    },
+    "MANALIPETC": {
+      "name": "Manali Petrochem",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "MANAPPURAM": {
+      "name": "Manappuram Fin.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "MGEL": {
+      "name": "Mangalam Global",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "MANORG": {
+      "name": "Mangalam Organic",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "MVGJL": {
+      "name": "Manoj Vaibhav",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "540254": {
+      "name": "Marg Techno-Proj",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "500206": {
+      "name": "Margo Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "MASTER": {
+      "name": "Master Component",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MASTERTR": {
+      "name": "Master Trust",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "MATRIMONY": {
+      "name": "Matrimony.com",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "MAXHEALTH": {
+      "name": "Max Healthcare",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "MAZDA": {
+      "name": "Mazda",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "MEDICO": {
+      "name": "Medico Remedies",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "MEGASTAR": {
+      "name": "Megastar Foods",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "539012": {
+      "name": "Megri Soft",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "531127": {
+      "name": "Mena Mani Inds.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "MENONBE": {
+      "name": "Menon Bearings",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "519287": {
+      "name": "Modern Dairies",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "515008": {
+      "name": "Modern Insulator",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "517336": {
+      "name": "Modern Malleable",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MODISONLTD": {
+      "name": "Modison",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "MOKSH": {
+      "name": "Moksh Ornaments",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "MOLDTKPAC": {
+      "name": "Mold-Tek Pack.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MOLDTECH": {
+      "name": "Mold-Tek Technol",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "MONOLITH": {
+      "name": "Monolithisch Ind",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "MPHASIS": {
+      "name": "Mphasis",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "MCX": {
+      "name": "Multi Comm. Exc.",
+      "sector": "Capital Markets",
+      "score": 4.72
+    },
+    "MUNJALAU": {
+      "name": "Munjal Auto Inds",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "MYMUDRA": {
+      "name": "My Mudra Fin.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "NBIFIN": {
+      "name": "NBI Indl. Fin.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "NCC": {
+      "name": "NCC",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "NGLFINE": {
+      "name": "NGL Fine Chem",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "NIITLTD": {
+      "name": "NIIT",
+      "sector": "Other Consumer Services",
+      "score": 4.72
+    },
+    "NINSYS": {
+      "name": "NINtec Systems",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "544495": {
+      "name": "NIS Management",
+      "sector": "Other Consumer Services",
+      "score": 4.72
+    },
+    "530127": {
+      "name": "NPR Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "NRBBEARING": {
+      "name": "NRB Bearings",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "NAHARSPING": {
+      "name": "Nahar Spinning",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "502587": {
+      "name": "Nath Industries",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 4.72
+    },
+    "531289": {
+      "name": "National Fitting",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "NAVA": {
+      "name": "Nava",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "NAVINFLUOR": {
+      "name": "Navin Fluo.Intl.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "539016": {
+      "name": "Neil Industries",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "NELCAST": {
+      "name": "Nelcast",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "NEPHROCARE": {
+      "name": "Nephro Care",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "NICCOPAR": {
+      "name": "Nicco Parks",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "NIDAN": {
+      "name": "Nidan Laborator.",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "531083": {
+      "name": "Nihar Info Glob.",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "NIKITA": {
+      "name": "Nikita Greentech Recycling",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 4.72
+    },
+    "NILASPACES": {
+      "name": "Nila Spaces",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "NITINSPIN": {
+      "name": "Nitin Spinners",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "NOIDATOLL": {
+      "name": "Noida Tollbridg.",
+      "sector": "Transport Infrastructure",
+      "score": 4.72
+    },
+    "NECCLTD": {
+      "name": "North Eastn.Car.",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "NRL": {
+      "name": "Nupur Recyclers",
+      "sector": "Metals & Minerals Trading",
+      "score": 4.72
+    },
+    "530219": {
+      "name": "Nutricircle",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "OBCL": {
+      "name": "OBCL",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "OBSCP": {
+      "name": "OBSC Perfection",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "526415": {
+      "name": "OK Play India",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "ODYCORP": {
+      "name": "Odyssey Corpn.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "521105": {
+      "name": "Olympia Industri",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "532167": {
+      "name": "Omkar Pharmachem",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "OLIL": {
+      "name": "OneClick Logisti",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "OPTIMYSTIX": {
+      "name": "Optimystix Entertainment",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "OFSS": {
+      "name": "Oracle Fin.Serv.",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "ORIENTCER": {
+      "name": "Orient Ceratech",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "OSWALAGRO": {
+      "name": "Oswal Agro Mills",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "OSWALGREEN": {
+      "name": "Oswal Green Tech",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "PGHL": {
+      "name": "P & G Health Ltd",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "PNGJL": {
+      "name": "P N Gadgil Jewe.",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "PVRINOX": {
+      "name": "PVR Inox",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "PACIFICI": {
+      "name": "Pacific Inds",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "538860": {
+      "name": "Panafic Industri",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "PAR": {
+      "name": "Par Drugs & Che.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "PARADEEP": {
+      "name": "Paradeep Phosph.",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 4.72
+    },
+    "540359": {
+      "name": "Parmax Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "542694": {
+      "name": "Parshva Enterpr.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "541347": {
+      "name": "Parvati Sweetner",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "PASUPTAC": {
+      "name": "Pasupati Acrylon",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "511734": {
+      "name": "Pasupati Fincap",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "PML": {
+      "name": "Paul Merchants",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "PGIL": {
+      "name": "Pearl Global Ind",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "PERFECT": {
+      "name": "Perfect Infraeng",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "544955": {
+      "name": "Peshwa Wheat",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PCCL": {
+      "name": "Petro Carbon",
+      "sector": "Minerals & Mining",
+      "score": 4.72
+    },
+    "PETRONET": {
+      "name": "Petronet LNG",
+      "sector": "Gas",
+      "score": 4.72
+    },
+    "PHOENXINTL": {
+      "name": "Phoenix Intl.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "PHOENIXLTD": {
+      "name": "Phoenix Mills",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "PPSL": {
+      "name": "Picturepost Stu.",
+      "sector": "Entertainment",
+      "score": 4.72
+    },
+    "540717": {
+      "name": "Polo Queen Ind.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "POLYCAB": {
+      "name": "Polycab India",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "POLYSIL": {
+      "name": "Polysil Irrigati",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "POONAWALLA": {
+      "name": "Poonawalla Fin",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "531971": {
+      "name": "Popees Baby Care India",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "POSITRON": {
+      "name": "Positron Energy",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "PRASOLCHEM": {
+      "name": "Prasol Chemicals",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "PREMIERENE": {
+      "name": "Premier Energies",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "543363": {
+      "name": "Prevest Denpro",
+      "sector": "Healthcare Equipment & Supplies",
+      "score": 4.72
+    },
+    "PRICOLLTD": {
+      "name": "Pricol Ltd",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "PRITIKAUTO": {
+      "name": "Pritika Auto",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "PRIVISCL": {
+      "name": "Privi Speci.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "PROZONER": {
+      "name": "Prozone Realty",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "530077": {
+      "name": "Puretrop Fruits",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "544191": {
+      "name": "Purple Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "RRKABEL": {
+      "name": "R R Kabel",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "RBLBANK": {
+      "name": "RBL Bank",
+      "sector": "Banks",
+      "score": 4.72
+    },
+    "533285": {
+      "name": "RDB Infrastruc.",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "RNFI": {
+      "name": "RNFI Services",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "RRIL": {
+      "name": "RRIL",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "538540": {
+      "name": "Raama Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "RACE": {
+      "name": "Race Eco",
+      "sector": "Other Utilities",
+      "score": 4.72
+    },
+    "RADIANTCMS": {
+      "name": "Radiant Cash",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "531694": {
+      "name": "Rainbow Foundat.",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "RAJINDLTD": {
+      "name": "Rajputana Indu.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "RAJRATAN": {
+      "name": "Rajratan Global",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "RAMASTEEL": {
+      "name": "Rama Steel Tubes",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "523289": {
+      "name": "Rama Vision",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "RAMCOIND": {
+      "name": "Ramco Inds.",
+      "sector": "Other Construction Materials",
+      "score": 4.72
+    },
+    "RAMCOSYS": {
+      "name": "Ramco Systems",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "RANEHOLDIN": {
+      "name": "Rane Holdings",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "RAPIDFLEET": {
+      "name": "Rapid Fleet",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "RTNINDIA": {
+      "name": "RattanIndia Ent",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "544755": {
+      "name": "Recode Studios",
+      "sector": "Personal Products",
+      "score": 4.72
+    },
+    "REDINGTON": {
+      "name": "Redington",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "REFEX": {
+      "name": "Refex Industries",
+      "sector": "Other Utilities",
+      "score": 4.72
+    },
+    "RELIGARE": {
+      "name": "Religare Enterp.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "REMUS": {
+      "name": "Remus Pharma.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "RGL": {
+      "name": "Renaiss. Global",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "RHETAN": {
+      "name": "Rhetan TMT Ltd",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "540590": {
+      "name": "Riddhi Corporate",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "540082": {
+      "name": "Riddhi Steel",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "RISHABH": {
+      "name": "Rishabh Instrum.",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "526492": {
+      "name": "Rishiroop",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "ROSSARI": {
+      "name": "Rossari Biotech",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "RUBFILA": {
+      "name": "Rubfila Intl.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "RUBICON": {
+      "name": "Rubicon Research",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "RULKA": {
+      "name": "Rulka",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "542034": {
+      "name": "S.M. Gold",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "SAB": {
+      "name": "SAB Industries",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "SBC": {
+      "name": "SBC Exports",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "SEPC": {
+      "name": "SEPC",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "SGFIN": {
+      "name": "SG Finserve",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SILINV": {
+      "name": "SIL Investments",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SKMEGGPROD": {
+      "name": "SKM Egg Prod.",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "542376": {
+      "name": "SPA CAPT SER",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SRF": {
+      "name": "SRF",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SRGHFL": {
+      "name": "SRG Housing",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "523222": {
+      "name": "SRM Energy Ltd",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "STEL": {
+      "name": "STEL Holdings",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SACHEEROME": {
+      "name": "Sacheerome",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SADBHAV": {
+      "name": "Sadbhav Engg.",
+      "sector": "Construction",
+      "score": 4.72
+    },
+    "SAGARDEEP": {
+      "name": "Sagardeep Alloys",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SAGILITY": {
+      "name": "Sagility",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "SAHANA": {
+      "name": "Sahana Systems",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "SAICAPI": {
+      "name": "Sai Capital",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "SAILIFE": {
+      "name": "Sai Life",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "SAKHTISUG": {
+      "name": "Sakthi Sugars",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "SAMPANN": {
+      "name": "Sampann Utpadan",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "544810": {
+      "name": "Sampark India",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "523116": {
+      "name": "Sanco Trans",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "543897": {
+      "name": "Sancode Tech.",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "524703": {
+      "name": "Sandu Pharma.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "SANDUMA": {
+      "name": "Sandur Manganese",
+      "sector": "Ferrous Metals",
+      "score": 4.72
+    },
+    "SANGANI": {
+      "name": "Sangani Hospital",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "514280": {
+      "name": "Sanrhea Tech.",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "SANSERA": {
+      "name": "Sansera Enginee.",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "SARDAEN": {
+      "name": "Sarda Energy",
+      "sector": "Ferrous Metals",
+      "score": 4.72
+    },
+    "SARLAPOLY": {
+      "name": "Sarla Performanc",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "505703": {
+      "name": "Satani Bearings",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "SOTL": {
+      "name": "Savita Oil Tech",
+      "sector": "Petroleum Products",
+      "score": 4.72
+    },
+    "SAWALIYA": {
+      "name": "Sawaliya Food",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "543782": {
+      "name": "Sealmatic India",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "512399": {
+      "name": "Sera Investments",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SESHAPAPER": {
+      "name": "Seshasayee Paper",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 4.72
+    },
+    "SHREDIGCEM": {
+      "name": "Sh. Digvijay Cem",
+      "sector": "Cement & Cement Products",
+      "score": 4.72
+    },
+    "530797": {
+      "name": "Sh. Ganesh Elas.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "513488": {
+      "name": "Sh. Steel Wire",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SHAH": {
+      "name": "Shah Metacorp",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SAHLIBHFI": {
+      "name": "Shalibhadra Fin.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SEIL": {
+      "name": "Shanti Educat.",
+      "sector": "Other Consumer Services",
+      "score": 4.72
+    },
+    "SHARDACROP": {
+      "name": "Sharda Cropchem",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 4.72
+    },
+    "538212": {
+      "name": "Sharp Investment",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SCPL": {
+      "name": "Sheetal Cool",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "SHEETAL": {
+      "name": "Sheetal Univer.",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "SHILPAMED": {
+      "name": "Shilpa Medicare",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "SHIVAUM": {
+      "name": "Shiv Aum Steels",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "SHIVACEM": {
+      "name": "Shiva Cement",
+      "sector": "Cement & Cement Products",
+      "score": 4.72
+    },
+    "SBCL": {
+      "name": "Shivalik Bimetal",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "543976": {
+      "name": "Shradha AI Tech",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "SHRADHA": {
+      "name": "Shradha Realty",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "SVLL": {
+      "name": "Shree Vasu Logis",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "SHETHJI": {
+      "name": "Shreeji Global",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "540738": {
+      "name": "Shreeji Translog",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "OSWALSEEDS": {
+      "name": "Shreeoswal Seeds",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "544074": {
+      "name": "Shri Balaji",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "523309": {
+      "name": "Shri Gang Indus",
+      "sector": "Beverages",
+      "score": 4.72
+    },
+    "530977": {
+      "name": "Shri Keshav",
+      "sector": "Cement & Cement Products",
+      "score": 4.72
+    },
+    "SHRITECH": {
+      "name": "Shri Techtex",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SHUKRAPHAR": {
+      "name": "Shukra Pharma.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "SIDDHICOTS": {
+      "name": "Siddhi Cotspin",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "SIGMA": {
+      "name": "Sigma Solve",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "507663": {
+      "name": "Signature Green",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "SIGIND": {
+      "name": "Signet Industrie",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "543536": {
+      "name": "Silver Pearl",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "SINCLAIR": {
+      "name": "Sinclairs Hotels",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "SKYGOLD": {
+      "name": "Sky Gold & Diam.",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "SKYWAYS": {
+      "name": "Skyways Air Ser.",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "SMARTLINK": {
+      "name": "Smartlink Hold.",
+      "sector": "IT - Hardware",
+      "score": 4.72
+    },
+    "512014": {
+      "name": "Sobhagya Mercant",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "SOLARINDS": {
+      "name": "Solar Industries",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SOLEX": {
+      "name": "Solex Energy",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "SONAMLTD": {
+      "name": "Sonam",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "SONATSOFTW": {
+      "name": "Sonata Software",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "SPCENET": {
+      "name": "Spacenet Enterpr",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "SPANDANA": {
+      "name": "Spandana Sphoort",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SPECTSTM": {
+      "name": "Spectrum Talent",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "526827": {
+      "name": "Spice IslandsInd",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "539895": {
+      "name": "Spice LoungeFood",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "SPICEJET": {
+      "name": "SpiceJet",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "SPORTKING": {
+      "name": "Sportking India",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "SPUNWEB": {
+      "name": "Spunweb Nonwoven",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "SRIVASAVI": {
+      "name": "Srivasavi Adhes.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SSWL": {
+      "name": "Steel Str. Wheel",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "STLSTRINF": {
+      "name": "Steel Strips Inf",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "STEELCAS": {
+      "name": "Steelcast",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "STAR": {
+      "name": "Strides Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "STYLAMIND": {
+      "name": "Stylam Industrie",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "530231": {
+      "name": "Subhash Silk",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "543828": {
+      "name": "Sudarshan Pharma",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SUMIT": {
+      "name": "Sumit Woods",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "SUNDROP": {
+      "name": "Sundrop Brands",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "531433": {
+      "name": "Sungold Capital",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SUNRAKSHAK": {
+      "name": "Sunrakshakk Inds",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "526133": {
+      "name": "Supertex Inds.",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "540168": {
+      "name": "Supra Pacific",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SPLPETRO": {
+      "name": "Supreme Petroch.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "SUPRIYA": {
+      "name": "Supriya Lifesci.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "518075": {
+      "name": "Suraj Products",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SURYAROSNI": {
+      "name": "Surya Roshni",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SURYALAXMI": {
+      "name": "Suryalak. Cott.",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "544793": {
+      "name": "Susan Electrical",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "SEITINVIT": {
+      "name": "Sustainable Ener",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "SUTLEJTEX": {
+      "name": "Sutlej Textiles",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "SWARAJENG": {
+      "name": "Swaraj Engines",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "539278": {
+      "name": "Symbiox Investme",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "SYNCOMF": {
+      "name": "Syncom Formul.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "SYRMA": {
+      "name": "Syrma SGS Tech.",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "531173": {
+      "name": "Syschem (India)",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "TBI": {
+      "name": "TBI Corn",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "TCS": {
+      "name": "TCS",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "TGVSL": {
+      "name": "TGV Sraac",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "544740": {
+      "name": "TIPCO Engineering",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "TAINWALCHM": {
+      "name": "Tainwala Chem.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "TAKE": {
+      "name": "Take",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "538987": {
+      "name": "Talbros Engg.",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "506854": {
+      "name": "Tanfac Inds.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "540332": {
+      "name": "Tanvi Foods",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "538496": {
+      "name": "Tarini Internat.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "TMCV": {
+      "name": "Tata Motors",
+      "sector": "Agricultural, Commercial & Construction Vehicles",
+      "score": 4.72
+    },
+    "TECHD": {
+      "name": "TechD Cybersec.",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "TIIL": {
+      "name": "Technocraf.Inds.",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "TECHNVISN": {
+      "name": "Technvision Ven.",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "TEJA": {
+      "name": "Teja Engineering",
+      "sector": "Oil",
+      "score": 4.72
+    },
+    "531628": {
+      "name": "Tejassvi Aaharam",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "TENNIND": {
+      "name": "Tenneco Clean",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "TERASOFT": {
+      "name": "Tera Software",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "TEXINFRA": {
+      "name": "Texmaco Infrast.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "BYKE": {
+      "name": "The Byke Hospi.",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "THYROCARE": {
+      "name": "Thyrocare Tech.",
+      "sector": "Healthcare Services",
+      "score": 4.72
+    },
+    "TIGERLOGS": {
+      "name": "Tiger Logistics",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "503663": {
+      "name": "Tilak Ventures",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "531814": {
+      "name": "Tirupati Sarjan",
+      "sector": "Realty",
+      "score": 4.72
+    },
+    "TOTAL": {
+      "name": "Total Transport",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "523752": {
+      "name": "Trans India",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "TREL": {
+      "name": "TransIndia Real",
+      "sector": "Transport Services",
+      "score": 4.72
+    },
+    "TRAVELFOOD": {
+      "name": "Travel Food",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "TECHLABS": {
+      "name": "Trident Techlabs",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "UYFINCORP": {
+      "name": "U. Y. Fincorp",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "UFLEX": {
+      "name": "Uflex",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "UGROCAP": {
+      "name": "Ugro Capital",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "UEL": {
+      "name": "Ujaas Energy",
+      "sector": "Power",
+      "score": 4.72
+    },
+    "UMIYA-MRO": {
+      "name": "Umiya Buildcon",
+      "sector": "Telecom - Equipment & Accessories",
+      "score": 4.72
+    },
+    "544464": {
+      "name": "Umiya Mobile",
+      "sector": "Retailing",
+      "score": 4.72
+    },
+    "544406": {
+      "name": "Unified Data",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "538610": {
+      "name": "Unison Metals",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "UBL": {
+      "name": "United Breweries",
+      "sector": "Beverages",
+      "score": 4.72
+    },
+    "UFBL": {
+      "name": "United Foodbrands",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "UNIVPHOTO": {
+      "name": "Universus Photo",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "539123": {
+      "name": "V B Industries",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "VISACHROME": {
+      "name": "VISA Chrome",
+      "sector": "Ferrous Metals",
+      "score": 4.72
+    },
+    "VSTIND": {
+      "name": "VST Industries",
+      "sector": "Cigarettes & Tobacco Products",
+      "score": 4.72
+    },
+    "WABAG": {
+      "name": "Va Tech Wabag",
+      "sector": "Other Utilities",
+      "score": 4.72
+    },
+    "VADILALIND": {
+      "name": "Vadilal Inds.",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "VAIBHAVGBL": {
+      "name": "Vaibhav Global",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "542910": {
+      "name": "Valencia Nutrit.",
+      "sector": "Beverages",
+      "score": 4.72
+    },
+    "544931": {
+      "name": "Vama Wovenfab",
+      "sector": "Unmatched",
+      "score": 4.72
+    },
+    "544765": {
+      "name": "Vegorama Punjabi",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "VELJAN": {
+      "name": "Veljan Denison",
+      "sector": "Auto Components",
+      "score": 4.72
+    },
+    "VENUSREM": {
+      "name": "Venus Remedies",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "VERTIS": {
+      "name": "Vertis Infra.",
+      "sector": "Transport Infrastructure",
+      "score": 4.72
+    },
+    "VIJSOLX": {
+      "name": "Vijay Solvex",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "VIJIFIN": {
+      "name": "Viji Finance",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "544371": {
+      "name": "Vikram Aroma",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "VIKRAMSOLR": {
+      "name": "Vikram Solar",
+      "sector": "Electrical Equipment",
+      "score": 4.72
+    },
+    "530477": {
+      "name": "Vikram Thermo",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "VINATIORGA": {
+      "name": "Vinati Organics",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "VINSYS": {
+      "name": "Vinsys IT Serv.",
+      "sector": "Other Consumer Services",
+      "score": 4.72
+    },
+    "VINYAS": {
+      "name": "Vinyas Innovativ",
+      "sector": "Industrial Manufacturing",
+      "score": 4.72
+    },
+    "530627": {
+      "name": "Vipul Organics",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "531025": {
+      "name": "Visagar Finan.",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "VIESL": {
+      "name": "Vision Infra",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "VIYASH": {
+      "name": "Viyash Scientific",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "VOITHPAPR": {
+      "name": "Voith Paper",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "VOLTAS": {
+      "name": "Voltas",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "511147": {
+      "name": "WSFX Global",
+      "sector": "Financial Technology (Fintech)",
+      "score": 4.72
+    },
+    "WARDINMOBI": {
+      "name": "Wardwizard Inno.",
+      "sector": "Automobiles",
+      "score": 4.72
+    },
+    "WELCORP": {
+      "name": "Welspun Corp",
+      "sector": "Industrial Products",
+      "score": 4.72
+    },
+    "WSTCSTPAPR": {
+      "name": "West Coast Paper",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 4.72
+    },
+    "WESTLIFE": {
+      "name": "Westlife Food",
+      "sector": "Leisure Services",
+      "score": 4.72
+    },
+    "WHIRLPOOL": {
+      "name": "Whirlpool India",
+      "sector": "Consumer Durables",
+      "score": 4.72
+    },
+    "514470": {
+      "name": "Winsome Textile",
+      "sector": "Textiles & Apparels",
+      "score": 4.72
+    },
+    "538451": {
+      "name": "Worth Investment",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "XTGLOBAL": {
+      "name": "XT Global Infot.",
+      "sector": "IT - Software",
+      "score": 4.72
+    },
+    "511601": {
+      "name": "Yash Mgmt & Sat.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "YASHO": {
+      "name": "Yasho Industries",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 4.72
+    },
+    "YOGI": {
+      "name": "Yogi Ltd",
+      "sector": "Finance",
+      "score": 4.72
+    },
+    "ZAGGLE": {
+      "name": "Zaggle Prepaid",
+      "sector": "IT - Services",
+      "score": 4.72
+    },
+    "539963": {
+      "name": "Zeal Aqua",
+      "sector": "Food Products",
+      "score": 4.72
+    },
+    "503641": {
+      "name": "Zodiac Vent.",
+      "sector": "Commercial Services & Supplies",
+      "score": 4.72
+    },
+    "ZUARIIND": {
+      "name": "Zuari Industries",
+      "sector": "Agricultural Food & other Products",
+      "score": 4.72
+    },
+    "ZYDUSLIFE": {
+      "name": "Zydus Lifesci.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 4.72
+    },
+    "543443": {
+      "name": "Ascensive Educa.",
+      "sector": "Other Consumer Services",
+      "score": 2.83
+    },
+    "BPCL": {
+      "name": "B P C L",
+      "sector": "Petroleum Products",
+      "score": 2.83
+    },
+    "BLACKROSE": {
+      "name": "Black Rose Indus",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 2.83
+    },
+    "CENTENKA": {
+      "name": "Century Enka",
+      "sector": "Textiles & Apparels",
+      "score": 2.83
+    },
+    "530959": {
+      "name": "Diana Tea Co",
+      "sector": "Agricultural Food & other Products",
+      "score": 2.83
+    },
+    "DYCL": {
+      "name": "Dynamic Cables",
+      "sector": "Industrial Products",
+      "score": 2.83
+    },
+    "543518": {
+      "name": "Eighty Jewellers",
+      "sector": "Consumer Durables",
+      "score": 2.83
+    },
+    "ENGINERSIN": {
+      "name": "Engineers India",
+      "sector": "Construction",
+      "score": 2.83
+    },
+    "544186": {
+      "name": "Forbes Precision",
+      "sector": "Industrial Manufacturing",
+      "score": 2.83
+    },
+    "531111": {
+      "name": "Gothi Plascon",
+      "sector": "Consumer Durables",
+      "score": 2.83
+    },
+    "526871": {
+      "name": "Intec Capital",
+      "sector": "Finance",
+      "score": 2.83
+    },
+    "JUNIPER": {
+      "name": "Juniper Hotels",
+      "sector": "Leisure Services",
+      "score": 2.83
+    },
+    "KHAITANLTD": {
+      "name": "Khaitan (India)",
+      "sector": "Consumer Durables",
+      "score": 2.83
+    },
+    "MWL": {
+      "name": "Mangalam World.",
+      "sector": "Metals & Minerals Trading",
+      "score": 2.83
+    },
+    "ONGC": {
+      "name": "O N G C",
+      "sector": "Oil",
+      "score": 2.83
+    },
+    "503092": {
+      "name": "Pasupati Spinng.",
+      "sector": "Textiles & Apparels",
+      "score": 2.83
+    },
+    "511185": {
+      "name": "Rajvi Logitrade",
+      "sector": "Transport Services",
+      "score": 2.83
+    },
+    "507966": {
+      "name": "Ras Resorts",
+      "sector": "Leisure Services",
+      "score": 2.83
+    },
+    "531962": {
+      "name": "Shree Metalloys",
+      "sector": "Finance",
+      "score": 2.83
+    },
+    "SICAGEN": {
+      "name": "Sicagen India",
+      "sector": "Commercial Services & Supplies",
+      "score": 2.83
+    },
+    "534535": {
+      "name": "String Metaverse",
+      "sector": "IT - Services",
+      "score": 2.83
+    },
+    "TNPL": {
+      "name": "T N Newsprint",
+      "sector": "Paper, Forest & Jute Products",
+      "score": 2.83
+    },
+    "524408": {
+      "name": "Universal Starch",
+      "sector": "Agricultural Food & other Products",
+      "score": 2.83
+    },
+    "USHAFIN": {
+      "name": "Usha Financial",
+      "sector": "Finance",
+      "score": 2.83
+    },
+    "511110": {
+      "name": "V B Desai Fin.",
+      "sector": "Finance",
+      "score": 2.83
+    },
+    "WEWIN": {
+      "name": "We Win Ltd",
+      "sector": "Commercial Services & Supplies",
+      "score": 2.83
+    }
+  }
+}

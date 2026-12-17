@@ -1,0 +1,5081 @@
+[
+  {
+    "screenTitle": "RSI_L3",
+    "screenUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "screenWeight": 1.0,
+    "totalStockCount": 179,
+    "uniqueStockCount": 139,
+    "uniqueStocks": [
+      {
+        "code": "3IINFOLTD",
+        "name": "3i Infotech"
+      },
+      {
+        "code": "ACC",
+        "name": "ACC"
+      },
+      {
+        "code": "AVG",
+        "name": "AVG Logistics"
+      },
+      {
+        "code": "AASTHA",
+        "name": "Aastha Spintex"
+      },
+      {
+        "code": "ACEVECTOR",
+        "name": "AceVector"
+      },
+      {
+        "code": "ADANIENT",
+        "name": "Adani Enterp."
+      },
+      {
+        "code": "ADANIGREEN",
+        "name": "Adani Green"
+      },
+      {
+        "code": "ATGL",
+        "name": "Adani Total Gas"
+      },
+      {
+        "code": "ABFRL",
+        "name": "Aditya Bir. Fas."
+      },
+      {
+        "code": "AGASTYAEN",
+        "name": "Agastya Energy"
+      },
+      {
+        "code": "ALLCARGO",
+        "name": "Allcargo Logist."
+      },
+      {
+        "code": "ANANTRAJ",
+        "name": "Anant Raj"
+      },
+      {
+        "code": "500012",
+        "name": "Andhra Petrochem"
+      },
+      {
+        "code": "ANTELOPUS",
+        "name": "Antelopus Selan"
+      },
+      {
+        "code": "APTECHT",
+        "name": "Aptech"
+      },
+      {
+        "code": "ARIHANTCAP",
+        "name": "Arihant Capital"
+      },
+      {
+        "code": "ARIHANTSUP",
+        "name": "Arihant Super."
+      },
+      {
+        "code": "ASCOM",
+        "name": "Ascom Leasing &"
+      },
+      {
+        "code": "ASIANENE",
+        "name": "Asian Energy"
+      },
+      {
+        "code": "508929",
+        "name": "Avishkar Infra"
+      },
+      {
+        "code": "511144",
+        "name": "Axis Solution"
+      },
+      {
+        "code": "BAJEL",
+        "name": "Bajel Projects"
+      },
+      {
+        "code": "521238",
+        "name": "Bharat Global"
+      },
+      {
+        "code": "BHARATRAS",
+        "name": "Bharat Rasayan"
+      },
+      {
+        "code": "BLUECLOUDS",
+        "name": "Blue Cloud Soft."
+      },
+      {
+        "code": "BSHSL",
+        "name": "Bombay Super Hyb"
+      },
+      {
+        "code": "BCONCEPTS",
+        "name": "Brand Concepts"
+      },
+      {
+        "code": "CCCL",
+        "name": "C C C L"
+      },
+      {
+        "code": "506373",
+        "name": "Citurgia Biochem"
+      },
+      {
+        "code": "CLEAN",
+        "name": "Clean Science"
+      },
+      {
+        "code": "COMFINTE",
+        "name": "Comfort Intech"
+      },
+      {
+        "code": "544361",
+        "name": "Covance Softsol"
+      },
+      {
+        "code": "512361",
+        "name": "Cupid Breweries"
+      },
+      {
+        "code": "DALBHARAT",
+        "name": "Dalmia BharatLtd"
+      },
+      {
+        "code": "DBEIL",
+        "name": "Deepak Builders"
+      },
+      {
+        "code": "DIVINEHIRA",
+        "name": "Divine Hira Jew."
+      },
+      {
+        "code": "DOLPHIN",
+        "name": "Dolphin Offshore"
+      },
+      {
+        "code": "ELITECON",
+        "name": "Elitecon Inter."
+      },
+      {
+        "code": "524444",
+        "name": "Evexia Lifecare"
+      },
+      {
+        "code": "544332",
+        "name": "Fabtech Cleanrooms"
+      },
+      {
+        "code": "GNFC",
+        "name": "G N F C"
+      },
+      {
+        "code": "EBGNG",
+        "name": "GNG Electronics"
+      },
+      {
+        "code": "GANESHHOU",
+        "name": "Ganesh Housing"
+      },
+      {
+        "code": "GOCOLORS",
+        "name": "Go Fashion (I)"
+      },
+      {
+        "code": "GOACARBON",
+        "name": "Goa Carbon"
+      },
+      {
+        "code": "540062",
+        "name": "Golden Crest"
+      },
+      {
+        "code": "GOLDKART",
+        "name": "Goldkart Jewels"
+      },
+      {
+        "code": "GAEL",
+        "name": "Guj. Ambuja Exp"
+      },
+      {
+        "code": "GKSL",
+        "name": "Gujarat Kidney"
+      },
+      {
+        "code": "HLVLTD",
+        "name": "HLV"
+      },
+      {
+        "code": "HERANBA",
+        "name": "Heranba Inds"
+      },
+      {
+        "code": "HINDADH",
+        "name": "Hind.Adhesive"
+      },
+      {
+        "code": "HCC",
+        "name": "Hind.Construct."
+      },
+      {
+        "code": "HGS",
+        "name": "Hinduja Global"
+      },
+      {
+        "code": "539724",
+        "name": "Hypersoft Tech."
+      },
+      {
+        "code": "IFCI",
+        "name": "IFCI"
+      },
+      {
+        "code": "IONEXCHANG",
+        "name": "ION Exchange"
+      },
+      {
+        "code": "IVP",
+        "name": "IVP"
+      },
+      {
+        "code": "IMAGICAA",
+        "name": "Imagica. Enter."
+      },
+      {
+        "code": "INDIACEM",
+        "name": "India Cements"
+      },
+      {
+        "code": "INDOTHAI",
+        "name": "Indo Thai Sec."
+      },
+      {
+        "code": "INDOKEM",
+        "name": "Indokem"
+      },
+      {
+        "code": "INDOWIND",
+        "name": "Indowind Energy"
+      },
+      {
+        "code": "INOXWIND",
+        "name": "Inox Wind"
+      },
+      {
+        "code": "INTENTECH",
+        "name": "Intense Tech."
+      },
+      {
+        "code": "JKSHAH",
+        "name": "J.K. Shah Commerce Education"
+      },
+      {
+        "code": "JBMA",
+        "name": "JBM Auto"
+      },
+      {
+        "code": "JPPOWER",
+        "name": "JP Power Ven."
+      },
+      {
+        "code": "JAYBEE",
+        "name": "Jay Bee Laminati"
+      },
+      {
+        "code": "512233",
+        "name": "Jaybharat Text"
+      },
+      {
+        "code": "KRITIKA",
+        "name": "Kritika Wires"
+      },
+      {
+        "code": "544797",
+        "name": "Leapfrog Engg."
+      },
+      {
+        "code": "LLOYDSENT",
+        "name": "Lloyds Enterpris"
+      },
+      {
+        "code": "MRPL",
+        "name": "M R P L"
+      },
+      {
+        "code": "MAANALU",
+        "name": "Maan Aluminium"
+      },
+      {
+        "code": "MEDIASSIST",
+        "name": "Medi Assist Ser."
+      },
+      {
+        "code": "MMWL",
+        "name": "Media Matrix"
+      },
+      {
+        "code": "539594",
+        "name": "Mishtann Foods"
+      },
+      {
+        "code": "MUNISH",
+        "name": "Munish Forge"
+      },
+      {
+        "code": "NSLNISP",
+        "name": "NMDC Steel"
+      },
+      {
+        "code": "NECLIFE",
+        "name": "Nectar Lifesci."
+      },
+      {
+        "code": "NIACL",
+        "name": "New India Assura"
+      },
+      {
+        "code": "NILASPACES",
+        "name": "Nila Spaces"
+      },
+      {
+        "code": "NORTHARC",
+        "name": "Northern Arc"
+      },
+      {
+        "code": "ORIENTCEM",
+        "name": "Orient Cement"
+      },
+      {
+        "code": "ORISSAMINE",
+        "name": "Orissa Minerals"
+      },
+      {
+        "code": "531065",
+        "name": "Oswal Overseas"
+      },
+      {
+        "code": "PIIND",
+        "name": "P I Industries"
+      },
+      {
+        "code": "534060",
+        "name": "PMC Fincorp"
+      },
+      {
+        "code": "508941",
+        "name": "Panasonic Carbon"
+      },
+      {
+        "code": "PASHUPATI",
+        "name": "Pashupati Cotsp."
+      },
+      {
+        "code": "PAVNAIND",
+        "name": "Pavna Industries"
+      },
+      {
+        "code": "540717",
+        "name": "Polo Queen Ind."
+      },
+      {
+        "code": "POCL",
+        "name": "Pondy Oxides"
+      },
+      {
+        "code": "PGINVIT",
+        "name": "Powergrid Infra."
+      },
+      {
+        "code": "PRAMODINI",
+        "name": "Pramodini Medicare"
+      },
+      {
+        "code": "PRAXIS",
+        "name": "Praxis Home"
+      },
+      {
+        "code": "PRIMO",
+        "name": "Primo Chemicals"
+      },
+      {
+        "code": "QLINE",
+        "name": "Q-Line Biotech"
+      },
+      {
+        "code": "QMSMEDI",
+        "name": "QMS Medical"
+      },
+      {
+        "code": "RBMINFRA",
+        "name": "RBM Infracon"
+      },
+      {
+        "code": "533285",
+        "name": "RDB Infrastruc."
+      },
+      {
+        "code": "RIR",
+        "name": "RIR Power Electr"
+      },
+      {
+        "code": "RAIN",
+        "name": "Rain Industries"
+      },
+      {
+        "code": "RAMRAT",
+        "name": "Ram Ratna Wires"
+      },
+      {
+        "code": "RBS",
+        "name": "Ramdevbaba Sol."
+      },
+      {
+        "code": "504903",
+        "name": "Rathi Steel"
+      },
+      {
+        "code": "RPOWER",
+        "name": "Reliance Power"
+      },
+      {
+        "code": "RITES",
+        "name": "Rites"
+      },
+      {
+        "code": "SCI",
+        "name": "S C I"
+      },
+      {
+        "code": "538992",
+        "name": "Sar Auto Prod."
+      },
+      {
+        "code": "SATIA",
+        "name": "Satia Industries"
+      },
+      {
+        "code": "STYL",
+        "name": "Seshaasai Tech."
+      },
+      {
+        "code": "SPANDANA",
+        "name": "Spandana Sphoort"
+      },
+      {
+        "code": "526827",
+        "name": "Spice IslandsInd"
+      },
+      {
+        "code": "STARCEMENT",
+        "name": "Star Cement"
+      },
+      {
+        "code": "540492",
+        "name": "Starlineps Enter"
+      },
+      {
+        "code": "STOVEKRAFT",
+        "name": "Stove Kraft"
+      },
+      {
+        "code": "544267",
+        "name": "Subam Papers"
+      },
+      {
+        "code": "SUNCLAY",
+        "name": "Sundaram Clayton"
+      },
+      {
+        "code": "SURANAT&P",
+        "name": "Surana Telecom"
+      },
+      {
+        "code": "SWELECTES",
+        "name": "Swelect Energy"
+      },
+      {
+        "code": "TMB",
+        "name": "T N Merc. Bank"
+      },
+      {
+        "code": "TARSONS",
+        "name": "Tarsons Products"
+      },
+      {
+        "code": "TRACXN",
+        "name": "Tracxn Technolo."
+      },
+      {
+        "code": "544531",
+        "name": "True Colors"
+      },
+      {
+        "code": "UJJIVANSFB",
+        "name": "Ujjivan Small"
+      },
+      {
+        "code": "URJA",
+        "name": "Urja Global"
+      },
+      {
+        "code": "UCL",
+        "name": "Ushanti Colour"
+      },
+      {
+        "code": "UTKARSHBNK",
+        "name": "Utkarsh Small F."
+      },
+      {
+        "code": "VIPCLOTHNG",
+        "name": "VIP Clothing"
+      },
+      {
+        "code": "VMSTMT",
+        "name": "VMS TMT"
+      },
+      {
+        "code": "LOANFRONT",
+        "name": "Vaibhav Vyapaar"
+      },
+      {
+        "code": "543241",
+        "name": "Veer Global Inf."
+      },
+      {
+        "code": "VIMTALABS",
+        "name": "Vimta Labs"
+      },
+      {
+        "code": "VIPULLTD",
+        "name": "Vipul Ltd"
+      },
+      {
+        "code": "VMM",
+        "name": "Vishal Mega Mart"
+      },
+      {
+        "code": "WENDT",
+        "name": "Wendt India"
+      },
+      {
+        "code": "543436",
+        "name": "Wherrelz IT"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_book_value_f",
+    "screenUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 193,
+    "uniqueStockCount": 135,
+    "uniqueStocks": [
+      {
+        "code": "3PLAND",
+        "name": "3P Land Hold."
+      },
+      {
+        "code": "AKG",
+        "name": "AKG Exim"
+      },
+      {
+        "code": "540135",
+        "name": "ARC Finance"
+      },
+      {
+        "code": "511764",
+        "name": "AastamangalamFin"
+      },
+      {
+        "code": "541865",
+        "name": "Add-Shop E-Reta."
+      },
+      {
+        "code": "ALFREDHE",
+        "name": "Alfred Herbert"
+      },
+      {
+        "code": "531223",
+        "name": "Anjani Synth."
+      },
+      {
+        "code": "APOORVA",
+        "name": "Apoorva Leasing"
+      },
+      {
+        "code": "ASIANTNE",
+        "name": "Asian Tea & Exp"
+      },
+      {
+        "code": "543927",
+        "name": "Asian Warehous."
+      },
+      {
+        "code": "530187",
+        "name": "Atharv Enter"
+      },
+      {
+        "code": "511664",
+        "name": "BGIL Films & Tec"
+      },
+      {
+        "code": "BAJAJNIV",
+        "name": "Bajaj Nivesh"
+      },
+      {
+        "code": "BANG",
+        "name": "Bang Overseas"
+      },
+      {
+        "code": "BASML",
+        "name": "Bannari Amm Spg."
+      },
+      {
+        "code": "BGLOBAL",
+        "name": "Bharatiya Glob."
+      },
+      {
+        "code": "531752",
+        "name": "Biogen Pharma"
+      },
+      {
+        "code": "532992",
+        "name": "CHL"
+      },
+      {
+        "code": "531158",
+        "name": "Catvision Ltd"
+      },
+      {
+        "code": "CELLPOINT",
+        "name": "Cell Point"
+      },
+      {
+        "code": "530309",
+        "name": "Chandra Pr. Intl"
+      },
+      {
+        "code": "520131",
+        "name": "Coastal Roadways"
+      },
+      {
+        "code": "COFFEEDAY",
+        "name": "Coffee Day Enter"
+      },
+      {
+        "code": "CONTI",
+        "name": "Continental Seed"
+      },
+      {
+        "code": "DAMODARIND",
+        "name": "Damodar Indust."
+      },
+      {
+        "code": "539559",
+        "name": "Deep Health AI"
+      },
+      {
+        "code": "DEN",
+        "name": "Den Networks"
+      },
+      {
+        "code": "543594",
+        "name": "Dipna Pharmachem"
+      },
+      {
+        "code": "538708",
+        "name": "Econo Trade Indi"
+      },
+      {
+        "code": "FMNL",
+        "name": "Future Market"
+      },
+      {
+        "code": "544348",
+        "name": "GB Logistics"
+      },
+      {
+        "code": "GFLLIMITED",
+        "name": "GFL"
+      },
+      {
+        "code": "GKWLIMITED",
+        "name": "GKW"
+      },
+      {
+        "code": "538609",
+        "name": "Gajanan Sec.Serv"
+      },
+      {
+        "code": "512443",
+        "name": "Ganon Products"
+      },
+      {
+        "code": "544156",
+        "name": "Gconnect Logitec"
+      },
+      {
+        "code": "540266",
+        "name": "Globe Commercial"
+      },
+      {
+        "code": "542850",
+        "name": "Goblin India"
+      },
+      {
+        "code": "526965",
+        "name": "Guj. Craft Inds"
+      },
+      {
+        "code": "HTMEDIA",
+        "name": "H T Media"
+      },
+      {
+        "code": "HBPOR",
+        "name": "HB Portfolio"
+      },
+      {
+        "code": "HATHWAY",
+        "name": "Hathway Cable"
+      },
+      {
+        "code": "HIMATSEIDE",
+        "name": "Himatsing. Seide"
+      },
+      {
+        "code": "HINDCOMPOS",
+        "name": "Hind.Composites"
+      },
+      {
+        "code": "HMVL",
+        "name": "Hindustan Media"
+      },
+      {
+        "code": "526445",
+        "name": "Indrayani Biotec"
+      },
+      {
+        "code": "522165",
+        "name": "Indsil Hydro"
+      },
+      {
+        "code": "538422",
+        "name": "Jackson Invest"
+      },
+      {
+        "code": "JIWANRAM",
+        "name": "Jiwanram Sheo"
+      },
+      {
+        "code": "506122",
+        "name": "Kairosoft AI"
+      },
+      {
+        "code": "539014",
+        "name": "Kalpa Commer."
+      },
+      {
+        "code": "KANANIIND",
+        "name": "Kanani Industrie"
+      },
+      {
+        "code": "KIRLOSIND",
+        "name": "Kirloskar Indus."
+      },
+      {
+        "code": "KDL",
+        "name": "Kore Digital"
+      },
+      {
+        "code": "539599",
+        "name": "Kotia Enterprise"
+      },
+      {
+        "code": "531402",
+        "name": "LWS Knitwear"
+      },
+      {
+        "code": "LOVABLE",
+        "name": "Lovable Lingerie"
+      },
+      {
+        "code": "532470",
+        "name": "MPF Systems"
+      },
+      {
+        "code": "MFML",
+        "name": "Mahalaxmi Fab."
+      },
+      {
+        "code": "511758",
+        "name": "Mansi Fin.(Chen)"
+      },
+      {
+        "code": "500206",
+        "name": "Margo Finance"
+      },
+      {
+        "code": "511688",
+        "name": "Mathew Easow Res"
+      },
+      {
+        "code": "521167",
+        "name": "Maxgrow India"
+      },
+      {
+        "code": "METROGLOBL",
+        "name": "Metroglobal"
+      },
+      {
+        "code": "MOHITE",
+        "name": "Mohite Industrie"
+      },
+      {
+        "code": "MONOPHARMA",
+        "name": "Mono Pharmacare"
+      },
+      {
+        "code": "MYSORPETRO",
+        "name": "Mysore Petro"
+      },
+      {
+        "code": "NDLVENTURE",
+        "name": "NDL Ventures"
+      },
+      {
+        "code": "530127",
+        "name": "NPR Finance"
+      },
+      {
+        "code": "NDGL",
+        "name": "Naga Dhunseri"
+      },
+      {
+        "code": "NSIL",
+        "name": "Nalwa Sons Invst"
+      },
+      {
+        "code": "502587",
+        "name": "Nath Industries"
+      },
+      {
+        "code": "539016",
+        "name": "Neil Industries"
+      },
+      {
+        "code": "NIDAN",
+        "name": "Nidan Laborator."
+      },
+      {
+        "code": "521105",
+        "name": "Olympia Industri"
+      },
+      {
+        "code": "532167",
+        "name": "Omkar Pharmachem"
+      },
+      {
+        "code": "ORIENTALTL",
+        "name": "Oriental Trimex"
+      },
+      {
+        "code": "539352",
+        "name": "P. B. Films"
+      },
+      {
+        "code": "PNC",
+        "name": "PNC Media"
+      },
+      {
+        "code": "536659",
+        "name": "PVV Infra Ltd"
+      },
+      {
+        "code": "PML",
+        "name": "Paul Merchants"
+      },
+      {
+        "code": "PHOENXINTL",
+        "name": "Phoenix Intl."
+      },
+      {
+        "code": "PILANIINVS",
+        "name": "Pilani Invest."
+      },
+      {
+        "code": "PIONEEREMB",
+        "name": "Pion. Embroider."
+      },
+      {
+        "code": "PIONRINV",
+        "name": "Pioneer Invest"
+      },
+      {
+        "code": "544178",
+        "name": "Piotex Indus."
+      },
+      {
+        "code": "PLADAINFO",
+        "name": "Plada Infotech S"
+      },
+      {
+        "code": "POLYSPIN",
+        "name": "Polyspin Exports"
+      },
+      {
+        "code": "519262",
+        "name": "Prima Agro"
+      },
+      {
+        "code": "PRUDMOULI",
+        "name": "Pruden. Sugar"
+      },
+      {
+        "code": "QFIL",
+        "name": "Quality Foils"
+      },
+      {
+        "code": "RSDFIN",
+        "name": "RSD Finance"
+      },
+      {
+        "code": "531552",
+        "name": "RTCL"
+      },
+      {
+        "code": "526813",
+        "name": "Raghunath Intl."
+      },
+      {
+        "code": "RAJTV",
+        "name": "Raj Television"
+      },
+      {
+        "code": "531583",
+        "name": "Rap Corp"
+      },
+      {
+        "code": "538611",
+        "name": "Real Touch Fin"
+      },
+      {
+        "code": "SAICAPI",
+        "name": "Sai Capital"
+      },
+      {
+        "code": "520075",
+        "name": "Samkrg Pistons"
+      },
+      {
+        "code": "533202",
+        "name": "Satchmo Holdings"
+      },
+      {
+        "code": "514264",
+        "name": "Seasons Textiles"
+      },
+      {
+        "code": "SHBAJRG",
+        "name": "Sh. Bajrang All."
+      },
+      {
+        "code": "526841",
+        "name": "Shakti Press"
+      },
+      {
+        "code": "SHANTHALA",
+        "name": "Shanthala FMCG"
+      },
+      {
+        "code": "SHIVAAGRO",
+        "name": "Shiva Global"
+      },
+      {
+        "code": "544083",
+        "name": "Shree Marutinandan Industries"
+      },
+      {
+        "code": "507663",
+        "name": "Signature Green"
+      },
+      {
+        "code": "543536",
+        "name": "Silver Pearl"
+      },
+      {
+        "code": "513699",
+        "name": "Solid Stone Co"
+      },
+      {
+        "code": "SONUINFRA",
+        "name": "Sonu Infratech"
+      },
+      {
+        "code": "SRIKPRIND",
+        "name": "Sri KPR Inds."
+      },
+      {
+        "code": "STLSTRINF",
+        "name": "Steel Strips Inf"
+      },
+      {
+        "code": "SUMMITSEC",
+        "name": "Summit Securitie"
+      },
+      {
+        "code": "531433",
+        "name": "Sungold Capital"
+      },
+      {
+        "code": "544381",
+        "name": "Super Iron"
+      },
+      {
+        "code": "512527",
+        "name": "Super Sales Ind."
+      },
+      {
+        "code": "SUPERHOUSE",
+        "name": "Superhouse Ltd"
+      },
+      {
+        "code": "526133",
+        "name": "Supertex Inds."
+      },
+      {
+        "code": "530185",
+        "name": "Surat Trade"
+      },
+      {
+        "code": "533101",
+        "name": "Suryaamba Spinni"
+      },
+      {
+        "code": "SURYALAXMI",
+        "name": "Suryalak. Cott."
+      },
+      {
+        "code": "544035",
+        "name": "Swashthik Plas."
+      },
+      {
+        "code": "539278",
+        "name": "Symbiox Investme"
+      },
+      {
+        "code": "TGBHOTELS",
+        "name": "TGB Banquets"
+      },
+      {
+        "code": "524204",
+        "name": "Teesta Agro Ind."
+      },
+      {
+        "code": "TRANSWIND",
+        "name": "Transwind Infra."
+      },
+      {
+        "code": "TRIDHYA",
+        "name": "Tridhya Tech"
+      },
+      {
+        "code": "TRUST",
+        "name": "Trust Fintech"
+      },
+      {
+        "code": "UMA",
+        "name": "Uma Converter"
+      },
+      {
+        "code": "UMAEXPORTS",
+        "name": "Uma Exports"
+      },
+      {
+        "code": "500014",
+        "name": "Utique Enterp."
+      },
+      {
+        "code": "543545",
+        "name": "Veerkrupa Jewel"
+      },
+      {
+        "code": "VINOD",
+        "name": "Vinod Texworld"
+      },
+      {
+        "code": "531051",
+        "name": "Vintage Secur."
+      },
+      {
+        "code": "531025",
+        "name": "Visagar Finan."
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_Promoter Conviction_f",
+    "screenUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 184,
+    "uniqueStockCount": 132,
+    "uniqueStocks": [
+      {
+        "code": "523537",
+        "name": "APM Industries"
+      },
+      {
+        "code": "AEROENTER",
+        "name": "Aeroflex Enter."
+      },
+      {
+        "code": "AERONEU",
+        "name": "Aeroflex Neu"
+      },
+      {
+        "code": "539115",
+        "name": "Alan Scott Ente."
+      },
+      {
+        "code": "ALEMBICLTD",
+        "name": "Alembic"
+      },
+      {
+        "code": "ALLETEC",
+        "name": "All E Tech"
+      },
+      {
+        "code": "APOLLOPIPE",
+        "name": "Apollo Pipes"
+      },
+      {
+        "code": "ASAHISONG",
+        "name": "Asahi Songwon"
+      },
+      {
+        "code": "ASIANPAINT",
+        "name": "Asian Paints"
+      },
+      {
+        "code": "540788",
+        "name": "Aspira Pathlab"
+      },
+      {
+        "code": "ASSAMENT",
+        "name": "Assam Entrade"
+      },
+      {
+        "code": "532090",
+        "name": "Atvo Enterprises"
+      },
+      {
+        "code": "BAIDFIN",
+        "name": "Baid Finserv"
+      },
+      {
+        "code": "BAJAJ-AUTO",
+        "name": "Bajaj Auto"
+      },
+      {
+        "code": "500270",
+        "name": "Baroda Rayon"
+      },
+      {
+        "code": "BEEKAY",
+        "name": "Beekay Steel Ind"
+      },
+      {
+        "code": "BHAGERIA",
+        "name": "Bhageria Indust."
+      },
+      {
+        "code": "514272",
+        "name": "Bhilwara Spinner"
+      },
+      {
+        "code": "514336",
+        "name": "CCME Global"
+      },
+      {
+        "code": "CSLFINANCE",
+        "name": "CSL Finance"
+      },
+      {
+        "code": "509486",
+        "name": "Caprihans India"
+      },
+      {
+        "code": "CENTRUM",
+        "name": "Centrum Capital"
+      },
+      {
+        "code": "CMNL",
+        "name": "Chaman Metallics"
+      },
+      {
+        "code": "CHEMBOND",
+        "name": "Chembond Materi."
+      },
+      {
+        "code": "CHEVIOT",
+        "name": "Cheviot Company"
+      },
+      {
+        "code": "COASTCORP",
+        "name": "Coastal Corporat"
+      },
+      {
+        "code": "CONCORDBIO",
+        "name": "Concord Biotech"
+      },
+      {
+        "code": "CONTROLPR",
+        "name": "Control Print"
+      },
+      {
+        "code": "CUPID",
+        "name": "Cupid"
+      },
+      {
+        "code": "CYIENT",
+        "name": "Cyient"
+      },
+      {
+        "code": "DCM",
+        "name": "DCM"
+      },
+      {
+        "code": "DEEPAKNTR",
+        "name": "Deepak Nitrite"
+      },
+      {
+        "code": "DBOL",
+        "name": "Dhampur Bio"
+      },
+      {
+        "code": "DIAMINESQ",
+        "name": "Diamines & Chem."
+      },
+      {
+        "code": "540151",
+        "name": "Diksat Transworl"
+      },
+      {
+        "code": "EMBDL",
+        "name": "Embassy Develop"
+      },
+      {
+        "code": "ESFL",
+        "name": "Essen Speciality"
+      },
+      {
+        "code": "EVONILE",
+        "name": "Evonile Pharma"
+      },
+      {
+        "code": "FIDEL",
+        "name": "Fidel Softech"
+      },
+      {
+        "code": "GESHIP",
+        "name": "GE Shipping Co"
+      },
+      {
+        "code": "GHCLTEXTIL",
+        "name": "GHCL Textiles"
+      },
+      {
+        "code": "GMRAIRPORT",
+        "name": "GMR Airports"
+      },
+      {
+        "code": "GABRIEL",
+        "name": "Gabriel India"
+      },
+      {
+        "code": "GALLANTT",
+        "name": "Gallantt Ispat L"
+      },
+      {
+        "code": "GEEKAYWIRE",
+        "name": "Geekay Wires"
+      },
+      {
+        "code": "GOKUL",
+        "name": "Gokul Refoils"
+      },
+      {
+        "code": "GRASIM",
+        "name": "Grasim Inds"
+      },
+      {
+        "code": "GREENPANEL",
+        "name": "Greenpanel Inds."
+      },
+      {
+        "code": "HEGAM",
+        "name": "HEG Advanced Materials"
+      },
+      {
+        "code": "HATSUN",
+        "name": "Hatsun Agro"
+      },
+      {
+        "code": "HIGREEN",
+        "name": "Hi-Green Carbon"
+      },
+      {
+        "code": "530315",
+        "name": "Hind.Tin Works"
+      },
+      {
+        "code": "HINDCON",
+        "name": "Hindcon Chemical"
+      },
+      {
+        "code": "ICICILIFE",
+        "name": "ICICI Life Insurance"
+      },
+      {
+        "code": "ICICIGI",
+        "name": "ICICI Lombard"
+      },
+      {
+        "code": "531253",
+        "name": "India Gelatine"
+      },
+      {
+        "code": "INDORAMA",
+        "name": "Indo Rama Synth."
+      },
+      {
+        "code": "INDOCO",
+        "name": "Indoco Remedies"
+      },
+      {
+        "code": "JMFINANCIL",
+        "name": "JM Financial"
+      },
+      {
+        "code": "JAYSREETEA",
+        "name": "Jay Shree Tea"
+      },
+      {
+        "code": "JAYAGROGN",
+        "name": "Jayant Agro Org."
+      },
+      {
+        "code": "JAYKAY",
+        "name": "Jaykay Enter."
+      },
+      {
+        "code": "JSL",
+        "name": "Jindal Stain."
+      },
+      {
+        "code": "JIOFIN",
+        "name": "Jio Financial"
+      },
+      {
+        "code": "JMA",
+        "name": "Jullundur Motor"
+      },
+      {
+        "code": "KCPSUGIND",
+        "name": "KCP Sugar &Inds."
+      },
+      {
+        "code": "KAMOPAINTS",
+        "name": "Kamdhenu Venture"
+      },
+      {
+        "code": "539620",
+        "name": "Kanoria Energy"
+      },
+      {
+        "code": "500240",
+        "name": "Kinetic Engg."
+      },
+      {
+        "code": "KECL",
+        "name": "Kirl. Electric"
+      },
+      {
+        "code": "KOTIC",
+        "name": "Kothari Indl"
+      },
+      {
+        "code": "LAOPALA",
+        "name": "La Opala RG"
+      },
+      {
+        "code": "505302",
+        "name": "Lakshmi Engg."
+      },
+      {
+        "code": "LAKSHMIMIL",
+        "name": "Lakshmi Mills"
+      },
+      {
+        "code": "LIBERTSHOE",
+        "name": "Liberty Shoes"
+      },
+      {
+        "code": "LINC",
+        "name": "Linc"
+      },
+      {
+        "code": "MROTEK",
+        "name": "MRO-TEK Networks"
+      },
+      {
+        "code": "MAHESHWARI",
+        "name": "Maheshwari Logi."
+      },
+      {
+        "code": "MARUTI",
+        "name": "Maruti Suzuki"
+      },
+      {
+        "code": "MAZDA",
+        "name": "Mazda"
+      },
+      {
+        "code": "MIIL",
+        "name": "Meghna Infracon"
+      },
+      {
+        "code": "MINDACORP",
+        "name": "Minda Corp"
+      },
+      {
+        "code": "519287",
+        "name": "Modern Dairies"
+      },
+      {
+        "code": "NCC",
+        "name": "NCC"
+      },
+      {
+        "code": "NDRAUTO",
+        "name": "NDR Auto Compon."
+      },
+      {
+        "code": "NIITLTD",
+        "name": "NIIT"
+      },
+      {
+        "code": "NINSYS",
+        "name": "NINtec Systems"
+      },
+      {
+        "code": "531289",
+        "name": "National Fitting"
+      },
+      {
+        "code": "NICCOPAR",
+        "name": "Nicco Parks"
+      },
+      {
+        "code": "NIRAJ",
+        "name": "Niraj Cement"
+      },
+      {
+        "code": "NITIRAJ",
+        "name": "Nitiraj Engineer"
+      },
+      {
+        "code": "NURECA",
+        "name": "Nureca"
+      },
+      {
+        "code": "OBCL",
+        "name": "OBCL"
+      },
+      {
+        "code": "ONIXSOLAR",
+        "name": "Onix Solar"
+      },
+      {
+        "code": "ORBTEXP",
+        "name": "Orbit Exports"
+      },
+      {
+        "code": "ORCHPHARMA",
+        "name": "Orchid Pharma"
+      },
+      {
+        "code": "526747",
+        "name": "PG Foils"
+      },
+      {
+        "code": "PARAGMILK",
+        "name": "Parag Milk Foods"
+      },
+      {
+        "code": "PENIND",
+        "name": "Pennar Industrie"
+      },
+      {
+        "code": "PERMAGN",
+        "name": "Permanent Magnet"
+      },
+      {
+        "code": "PROZONER",
+        "name": "Prozone Realty"
+      },
+      {
+        "code": "PYRAMID",
+        "name": "Pyramid Technopl"
+      },
+      {
+        "code": "RRIL",
+        "name": "RRIL"
+      },
+      {
+        "code": "RANEHOLDIN",
+        "name": "Rane Holdings"
+      },
+      {
+        "code": "RELIGARE",
+        "name": "Religare Enterp."
+      },
+      {
+        "code": "540082",
+        "name": "Riddhi Steel"
+      },
+      {
+        "code": "526492",
+        "name": "Rishiroop"
+      },
+      {
+        "code": "STEL",
+        "name": "STEL Holdings"
+      },
+      {
+        "code": "SAMMAANCAP",
+        "name": "Sammaan Capital"
+      },
+      {
+        "code": "SCANSTL",
+        "name": "Scan Steels"
+      },
+      {
+        "code": "SESHAPAPER",
+        "name": "Seshasayee Paper"
+      },
+      {
+        "code": "SHANTIGEAR",
+        "name": "Shanthi Gears"
+      },
+      {
+        "code": "SCPL",
+        "name": "Sheetal Cool"
+      },
+      {
+        "code": "SVLL",
+        "name": "Shree Vasu Logis"
+      },
+      {
+        "code": "SHUKRAMED",
+        "name": "Shukra Medtech"
+      },
+      {
+        "code": "SINCLAIR",
+        "name": "Sinclairs Hotels"
+      },
+      {
+        "code": "SOBHA",
+        "name": "Sobha"
+      },
+      {
+        "code": "SRHHYPOLTD",
+        "name": "Sr.Rayala.Hypo"
+      },
+      {
+        "code": "STAR",
+        "name": "Strides Pharma"
+      },
+      {
+        "code": "SUNSHIEL",
+        "name": "Sunshield Chem."
+      },
+      {
+        "code": "517201",
+        "name": "Switching Tech."
+      },
+      {
+        "code": "TGVSL",
+        "name": "TGV Sraac"
+      },
+      {
+        "code": "TAINWALCHM",
+        "name": "Tainwala Chem."
+      },
+      {
+        "code": "TEXMOPIPES",
+        "name": "Texmo Pipes"
+      },
+      {
+        "code": "PKTEA",
+        "name": "The Peria Karamalai Tea"
+      },
+      {
+        "code": "TREL",
+        "name": "TransIndia Real"
+      },
+      {
+        "code": "UNITEDPOLY",
+        "name": "United Polyfab"
+      },
+      {
+        "code": "UDS",
+        "name": "Updater Services"
+      },
+      {
+        "code": "542910",
+        "name": "Valencia Nutrit."
+      },
+      {
+        "code": "VEEKAYEM",
+        "name": "Veekayem Fash."
+      },
+      {
+        "code": "WSTCSTPAPR",
+        "name": "West Coast Paper"
+      },
+      {
+        "code": "WESTLIFE",
+        "name": "Westlife Food"
+      }
+    ]
+  },
+  {
+    "screenTitle": "Moving_average_L3",
+    "screenUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "screenWeight": 1.0,
+    "totalStockCount": 154,
+    "uniqueStockCount": 105,
+    "uniqueStocks": [
+      {
+        "code": "ABMKNO",
+        "name": "ABM Knowledge"
+      },
+      {
+        "code": "AIAENG",
+        "name": "AIA Engineering"
+      },
+      {
+        "code": "AWFIS",
+        "name": "AWFIS Space"
+      },
+      {
+        "code": "AWL",
+        "name": "AWL Agri Busine."
+      },
+      {
+        "code": "AIRAN",
+        "name": "Airan"
+      },
+      {
+        "code": "ALPA",
+        "name": "Alpa Laboratorie"
+      },
+      {
+        "code": "AMNPLST",
+        "name": "Amines & Plast."
+      },
+      {
+        "code": "ACL",
+        "name": "Andhra Cements"
+      },
+      {
+        "code": "ANYA",
+        "name": "Anya Polytech &"
+      },
+      {
+        "code": "517096",
+        "name": "Aplab"
+      },
+      {
+        "code": "AEPL",
+        "name": "Artemis Electri."
+      },
+      {
+        "code": "ATMASTCO",
+        "name": "Atmastco Ltd"
+      },
+      {
+        "code": "AVONMORE",
+        "name": "Avonmore Capital"
+      },
+      {
+        "code": "BCLIND",
+        "name": "BCL Industries"
+      },
+      {
+        "code": "BFUTILITIE",
+        "name": "BF Utilities"
+      },
+      {
+        "code": "BANSALWIRE",
+        "name": "Bansal Wire Inds"
+      },
+      {
+        "code": "BATAINDIA",
+        "name": "Bata India"
+      },
+      {
+        "code": "BLEL",
+        "name": "Behari Lal Engg."
+      },
+      {
+        "code": "BONDADA",
+        "name": "Bondada Engineer"
+      },
+      {
+        "code": "CSM",
+        "name": "CSM Technologies"
+      },
+      {
+        "code": "523100",
+        "name": "Cosmo Ferrites"
+      },
+      {
+        "code": "DENORA",
+        "name": "DE Nora India"
+      },
+      {
+        "code": "DMCC",
+        "name": "DMCC Speciality"
+      },
+      {
+        "code": "DHANUKA",
+        "name": "Dhanuka Agritech"
+      },
+      {
+        "code": "EMMBI",
+        "name": "Emmbi Industries"
+      },
+      {
+        "code": "EUROBOND",
+        "name": "Euro Panel"
+      },
+      {
+        "code": "522017",
+        "name": "Fluidomat"
+      },
+      {
+        "code": "FUSION",
+        "name": "Fusion Finance"
+      },
+      {
+        "code": "GMDCLTD",
+        "name": "G M D C"
+      },
+      {
+        "code": "HDBFS",
+        "name": "HDB FINANC SER"
+      },
+      {
+        "code": "HPAL",
+        "name": "HP Adhesives"
+      },
+      {
+        "code": "HAPPSTMNDS",
+        "name": "Happiest Minds"
+      },
+      {
+        "code": "500500",
+        "name": "Hindustan Motors"
+      },
+      {
+        "code": "IFGLEXPOR",
+        "name": "IFGL Refractori."
+      },
+      {
+        "code": "IRB",
+        "name": "IRB Infra.Devl."
+      },
+      {
+        "code": "IGARASHI",
+        "name": "Igarashi Motors"
+      },
+      {
+        "code": "IPL",
+        "name": "India Pesticides"
+      },
+      {
+        "code": "INDIAMART",
+        "name": "Indiamart Inter."
+      },
+      {
+        "code": "INDOFARM",
+        "name": "Indo Farm Equip."
+      },
+      {
+        "code": "IGCL",
+        "name": "Indogulf Cropsci"
+      },
+      {
+        "code": "536493",
+        "name": "JK Agri Genetics"
+      },
+      {
+        "code": "JAICORPLTD",
+        "name": "Jai Corp"
+      },
+      {
+        "code": "JARO",
+        "name": "Jaro Institute"
+      },
+      {
+        "code": "505299",
+        "name": "KPT Industries"
+      },
+      {
+        "code": "KSB",
+        "name": "KSB"
+      },
+      {
+        "code": "KHAICHEM",
+        "name": "Khaitan Chemical"
+      },
+      {
+        "code": "532829",
+        "name": "Lehar Footwears"
+      },
+      {
+        "code": "LLOYDS",
+        "name": "Lloyds Luxuries"
+      },
+      {
+        "code": "LOTUSCHO",
+        "name": "Lotus Chocolate"
+      },
+      {
+        "code": "LUMINO",
+        "name": "Lumino Inds"
+      },
+      {
+        "code": "M&MFIN",
+        "name": "M & M Fin. Serv."
+      },
+      {
+        "code": "MCLOUD",
+        "name": "Magellanic Cloud"
+      },
+      {
+        "code": "MHRIL",
+        "name": "Mahindra Holiday"
+      },
+      {
+        "code": "MAZDOCK",
+        "name": "Mazagon Dock"
+      },
+      {
+        "code": "MCLEODRUSS",
+        "name": "Mcleod Russel"
+      },
+      {
+        "code": "MUTHOOTMF",
+        "name": "Muthoot Microfin"
+      },
+      {
+        "code": "NBCC",
+        "name": "NBCC"
+      },
+      {
+        "code": "NLCINDIA",
+        "name": "NLC India"
+      },
+      {
+        "code": "NOCIL",
+        "name": "NOCIL"
+      },
+      {
+        "code": "NOVAAGRI",
+        "name": "Nova Agritech"
+      },
+      {
+        "code": "504093",
+        "name": "Panasonic Energy"
+      },
+      {
+        "code": "PVSL",
+        "name": "Popular Vehicles"
+      },
+      {
+        "code": "PRECAM",
+        "name": "Precision Camshf"
+      },
+      {
+        "code": "533608",
+        "name": "RDB Rasayans"
+      },
+      {
+        "code": "RACE",
+        "name": "Race Eco"
+      },
+      {
+        "code": "531412",
+        "name": "Radix Industries"
+      },
+      {
+        "code": "RAILTEL",
+        "name": "Railtel Corpn."
+      },
+      {
+        "code": "RALLIS",
+        "name": "Rallis India"
+      },
+      {
+        "code": "540796",
+        "name": "Ratnabhumi Dev."
+      },
+      {
+        "code": "RESPONIND",
+        "name": "Responsive Ind"
+      },
+      {
+        "code": "ROSSELLIND",
+        "name": "Rossell India"
+      },
+      {
+        "code": "RUCHINFRA",
+        "name": "Ruchi Infrastr."
+      },
+      {
+        "code": "S&SPOWER",
+        "name": "S & S Power Swit"
+      },
+      {
+        "code": "SJVN",
+        "name": "SJVN"
+      },
+      {
+        "code": "SAFEENTP",
+        "name": "Safe Enterprises"
+      },
+      {
+        "code": "SAGCEM",
+        "name": "Sagar Cements"
+      },
+      {
+        "code": "511066",
+        "name": "Sakthi Finance"
+      },
+      {
+        "code": "538714",
+        "name": "Sangam Finserv"
+      },
+      {
+        "code": "544189",
+        "name": "Sattrix Infor."
+      },
+      {
+        "code": "SAWALIYA",
+        "name": "Sawaliya Food"
+      },
+      {
+        "code": "SETCO",
+        "name": "Setco Automotive"
+      },
+      {
+        "code": "SHILCTECH",
+        "name": "Shilchar Tech."
+      },
+      {
+        "code": "SHIPROCKET",
+        "name": "Shiprocket"
+      },
+      {
+        "code": "SRTL",
+        "name": "Shree Ram Twist."
+      },
+      {
+        "code": "SIGNPOST",
+        "name": "Signpost India"
+      },
+      {
+        "code": "SOMATEX",
+        "name": "Soma Textiles"
+      },
+      {
+        "code": "521113",
+        "name": "Suditi Industrie"
+      },
+      {
+        "code": "SUNDRMBRAK",
+        "name": "Sundaram Brake"
+      },
+      {
+        "code": "SUNLITE",
+        "name": "Sunlite Recycli."
+      },
+      {
+        "code": "SURYAROSNI",
+        "name": "Surya Roshni"
+      },
+      {
+        "code": "TBI",
+        "name": "TBI Corn"
+      },
+      {
+        "code": "TERASOFT",
+        "name": "Tera Software"
+      },
+      {
+        "code": "TOLINS",
+        "name": "Tolins Tyres"
+      },
+      {
+        "code": "TIINDIA",
+        "name": "Tube Investments"
+      },
+      {
+        "code": "TUNWAL",
+        "name": "Tunwal E-Motors"
+      },
+      {
+        "code": "UNIDT",
+        "name": "United Drilling"
+      },
+      {
+        "code": "UNIVCABLES",
+        "name": "Universal Cables"
+      },
+      {
+        "code": "VGL",
+        "name": "Varvee Global"
+      },
+      {
+        "code": "532011",
+        "name": "Vashu Bhagnani"
+      },
+      {
+        "code": "VESUVIUS",
+        "name": "Vesuvius India"
+      },
+      {
+        "code": "VINATIORGA",
+        "name": "Vinati Organics"
+      },
+      {
+        "code": "VISHAL",
+        "name": "Vishal Fabrics"
+      },
+      {
+        "code": "WAAREERTL",
+        "name": "Waaree Renewab."
+      },
+      {
+        "code": "ZEELEARN",
+        "name": "Zee Learn"
+      },
+      {
+        "code": "ZEEMEDIA",
+        "name": "Zee Media"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_Underated_f",
+    "screenUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 198,
+    "uniqueStockCount": 103,
+    "uniqueStocks": [
+      {
+        "code": "AAVAS",
+        "name": "AAVAS Financiers"
+      },
+      {
+        "code": "ABBOTINDIA",
+        "name": "Abbott India"
+      },
+      {
+        "code": "517494",
+        "name": "Accel"
+      },
+      {
+        "code": "542721",
+        "name": "Anand Rayons"
+      },
+      {
+        "code": "ANUHPHR",
+        "name": "Anuh Pharma"
+      },
+      {
+        "code": "530109",
+        "name": "Anupam Finserv"
+      },
+      {
+        "code": "530267",
+        "name": "Arigato Universe"
+      },
+      {
+        "code": "AUTOIND",
+        "name": "Autoline Industr"
+      },
+      {
+        "code": "AXTEL",
+        "name": "Axtel Industries"
+      },
+      {
+        "code": "BASF",
+        "name": "BASF India"
+      },
+      {
+        "code": "BAJAJFINSV",
+        "name": "Bajaj Finserv"
+      },
+      {
+        "code": "BALPHARMA",
+        "name": "Bal Pharma"
+      },
+      {
+        "code": "BALMLAWRIE",
+        "name": "Balmer Lawrie"
+      },
+      {
+        "code": "BERGEPAINT",
+        "name": "Berger Paints"
+      },
+      {
+        "code": "BHARATGEAR",
+        "name": "Bharat Gears"
+      },
+      {
+        "code": "BSOFT",
+        "name": "Birlasoft Ltd"
+      },
+      {
+        "code": "BRITANNIA",
+        "name": "Britannia Inds."
+      },
+      {
+        "code": "CESC",
+        "name": "CESC"
+      },
+      {
+        "code": "CSBBANK",
+        "name": "CSB Bank"
+      },
+      {
+        "code": "CANFINHOME",
+        "name": "Can Fin Homes"
+      },
+      {
+        "code": "CENTRALBK",
+        "name": "Central Bank"
+      },
+      {
+        "code": "502445",
+        "name": "Citadel Realty"
+      },
+      {
+        "code": "COLPAL",
+        "name": "Colgate-Palmoliv"
+      },
+      {
+        "code": "535267",
+        "name": "Comfort Fincap"
+      },
+      {
+        "code": "DICIND",
+        "name": "DIC India"
+      },
+      {
+        "code": "526355",
+        "name": "Duropack"
+      },
+      {
+        "code": "ESCORTS",
+        "name": "Escorts Kubota"
+      },
+      {
+        "code": "GRMOVER",
+        "name": "GRM Overseas"
+      },
+      {
+        "code": "GARFIBRES",
+        "name": "Garware Tech."
+      },
+      {
+        "code": "531739",
+        "name": "Gennex Lab."
+      },
+      {
+        "code": "GENSOL",
+        "name": "Gensol Engineer."
+      },
+      {
+        "code": "GODREJAGRO",
+        "name": "Godrej Agrovet"
+      },
+      {
+        "code": "506858",
+        "name": "Guj. Petrosynth."
+      },
+      {
+        "code": "HDFCBANK",
+        "name": "HDFC Bank"
+      },
+      {
+        "code": "HAVELLS",
+        "name": "Havells India"
+      },
+      {
+        "code": "HAWKINCOOK",
+        "name": "Hawkins Cookers"
+      },
+      {
+        "code": "HITECH",
+        "name": "Hi-Tech Pipes"
+      },
+      {
+        "code": "HINDUNILVR",
+        "name": "Hind. Unilever"
+      },
+      {
+        "code": "HNDFDS",
+        "name": "Hindustan Foods"
+      },
+      {
+        "code": "HONAUT",
+        "name": "Honeywell Auto"
+      },
+      {
+        "code": "IOB",
+        "name": "I O B"
+      },
+      {
+        "code": "ICRA",
+        "name": "ICRA"
+      },
+      {
+        "code": "IFBIND",
+        "name": "IFB Industries"
+      },
+      {
+        "code": "IMPAL",
+        "name": "India Motor Part"
+      },
+      {
+        "code": "IEX",
+        "name": "Indian Energy Ex"
+      },
+      {
+        "code": "INDIGOPNTS",
+        "name": "Indigo Paints"
+      },
+      {
+        "code": "INDOAMIN",
+        "name": "Indo Amines"
+      },
+      {
+        "code": "NAUKRI",
+        "name": "Info Edg.(India)"
+      },
+      {
+        "code": "531314",
+        "name": "Integra Capital"
+      },
+      {
+        "code": "506520",
+        "name": "Jayshree Chem."
+      },
+      {
+        "code": "540850",
+        "name": "Jhandewala Foods"
+      },
+      {
+        "code": "KCP",
+        "name": "K C P"
+      },
+      {
+        "code": "KANSAINER",
+        "name": "Kansai Nerolac"
+      },
+      {
+        "code": "540515",
+        "name": "Kanungo Financi."
+      },
+      {
+        "code": "KELLTONTEC",
+        "name": "Kellton Tech"
+      },
+      {
+        "code": "LTTS",
+        "name": "L&T Technology"
+      },
+      {
+        "code": "MASFIN",
+        "name": "MAS FINANC SER"
+      },
+      {
+        "code": "539012",
+        "name": "Megri Soft"
+      },
+      {
+        "code": "539220",
+        "name": "Mishka Exim"
+      },
+      {
+        "code": "MITCON",
+        "name": "Mitcon Consult."
+      },
+      {
+        "code": "MOKSH",
+        "name": "Moksh Ornaments"
+      },
+      {
+        "code": "MPHASIS",
+        "name": "Mphasis"
+      },
+      {
+        "code": "531212",
+        "name": "Nalin Lease Fin."
+      },
+      {
+        "code": "NOIDATOLL",
+        "name": "Noida Tollbridg."
+      },
+      {
+        "code": "OLECTRA",
+        "name": "Olectra Greentec"
+      },
+      {
+        "code": "ORIRAIL",
+        "name": "Oriental Rail"
+      },
+      {
+        "code": "PATANJALI",
+        "name": "Patanjali Foods"
+      },
+      {
+        "code": "PFIZER",
+        "name": "Pfizer"
+      },
+      {
+        "code": "531454",
+        "name": "Polylink Poly."
+      },
+      {
+        "code": "PSB",
+        "name": "Pun. & Sind Bank"
+      },
+      {
+        "code": "RSYSTEMS",
+        "name": "R Systems Intl."
+      },
+      {
+        "code": "RAMAPHO",
+        "name": "Rama Phosphates"
+      },
+      {
+        "code": "RAMCOIND",
+        "name": "Ramco Inds."
+      },
+      {
+        "code": "RELIANCE",
+        "name": "Reliance Industries"
+      },
+      {
+        "code": "REPCOHOME",
+        "name": "Repco Home Fin"
+      },
+      {
+        "code": "ROSSARI",
+        "name": "Rossari Biotech"
+      },
+      {
+        "code": "542034",
+        "name": "S.M. Gold"
+      },
+      {
+        "code": "543065",
+        "name": "SM Auto Stamping"
+      },
+      {
+        "code": "SRGHFL",
+        "name": "SRG Housing"
+      },
+      {
+        "code": "SAGARDEEP",
+        "name": "Sagardeep Alloys"
+      },
+      {
+        "code": "524703",
+        "name": "Sandu Pharma."
+      },
+      {
+        "code": "SHAH",
+        "name": "Shah Metacorp"
+      },
+      {
+        "code": "531962",
+        "name": "Shree Metalloys"
+      },
+      {
+        "code": "SIRCA",
+        "name": "Sirca Paints"
+      },
+      {
+        "code": "526479",
+        "name": "Sky Industries"
+      },
+      {
+        "code": "STEELCITY",
+        "name": "Steel City Sec."
+      },
+      {
+        "code": "SUPRAJIT",
+        "name": "Suprajit Engg."
+      },
+      {
+        "code": "TCS",
+        "name": "TCS"
+      },
+      {
+        "code": "540332",
+        "name": "Tanvi Foods"
+      },
+      {
+        "code": "TATAPOWER",
+        "name": "Tata Power Co."
+      },
+      {
+        "code": "532975",
+        "name": "Telogica"
+      },
+      {
+        "code": "503663",
+        "name": "Tilak Ventures"
+      },
+      {
+        "code": "ULTRAMAR",
+        "name": "Ultramarine Pig."
+      },
+      {
+        "code": "538610",
+        "name": "Unison Metals"
+      },
+      {
+        "code": "538918",
+        "name": "Vani Commercials"
+      },
+      {
+        "code": "540570",
+        "name": "Variman Global"
+      },
+      {
+        "code": "VEEDOL",
+        "name": "Veedol Corporat"
+      },
+      {
+        "code": "540252",
+        "name": "Viram Suvarn"
+      },
+      {
+        "code": "538451",
+        "name": "Worth Investment"
+      },
+      {
+        "code": "XTGLOBAL",
+        "name": "XT Global Infot."
+      },
+      {
+        "code": "YESBANK",
+        "name": "Yes Bank"
+      },
+      {
+        "code": "ZFCVINDIA",
+        "name": "ZF Commercial"
+      },
+      {
+        "code": "ZENSARTECH",
+        "name": "Zensar Tech."
+      }
+    ]
+  },
+  {
+    "screenTitle": "Moving_average_L2",
+    "screenUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "screenWeight": 1.4,
+    "totalStockCount": 137,
+    "uniqueStockCount": 101,
+    "uniqueStocks": [
+      {
+        "code": "ABLBL",
+        "name": "A B Lifestyle"
+      },
+      {
+        "code": "531658",
+        "name": "Abate As Indust"
+      },
+      {
+        "code": "ADVENTHTL",
+        "name": "Advent Hotels"
+      },
+      {
+        "code": "AGARIND",
+        "name": "Agarwal Indl."
+      },
+      {
+        "code": "AHLUCONT",
+        "name": "Ahluwalia Contr."
+      },
+      {
+        "code": "ALOKINDS",
+        "name": "Alok Industries"
+      },
+      {
+        "code": "APCL",
+        "name": "Anjani Portland"
+      },
+      {
+        "code": "AWHCL",
+        "name": "Antony Waste han"
+      },
+      {
+        "code": "AVIENCE",
+        "name": "Avience Biomedi."
+      },
+      {
+        "code": "BAJAJST",
+        "name": "Bajaj Steel Inds"
+      },
+      {
+        "code": "BESTAGRO",
+        "name": "Best Agrolife"
+      },
+      {
+        "code": "BHARATWIRE",
+        "name": "Bharat Wire"
+      },
+      {
+        "code": "FIRSTCRY",
+        "name": "Brainbees Solut."
+      },
+      {
+        "code": "544347",
+        "name": "CLN Energy"
+      },
+      {
+        "code": "CMSINFO",
+        "name": "CMS Info Systems"
+      },
+      {
+        "code": "CAMLINFINE",
+        "name": "Camlin Fine"
+      },
+      {
+        "code": "CAPACITE",
+        "name": "Capacit'e Infra."
+      },
+      {
+        "code": "544343",
+        "name": "CapitalNumbers"
+      },
+      {
+        "code": "538817",
+        "name": "Captain Pipes"
+      },
+      {
+        "code": "544151",
+        "name": "Chatha Foods"
+      },
+      {
+        "code": "CREDITACC",
+        "name": "CreditAcc. Gram."
+      },
+      {
+        "code": "DBCORP",
+        "name": "D B Corp"
+      },
+      {
+        "code": "DSFCL",
+        "name": "DCM Shriram Fine Chemicals"
+      },
+      {
+        "code": "DGCONTENT",
+        "name": "Digicontent"
+      },
+      {
+        "code": "DREAMFOLKS",
+        "name": "Dreamfolks Servi"
+      },
+      {
+        "code": "DREDGECORP",
+        "name": "Dredging Corpn."
+      },
+      {
+        "code": "EBIX",
+        "name": "Ebix"
+      },
+      {
+        "code": "ELIN",
+        "name": "Elin Electronics"
+      },
+      {
+        "code": "524790",
+        "name": "Everest Organics"
+      },
+      {
+        "code": "530457",
+        "name": "GTT Data"
+      },
+      {
+        "code": "GVKPIL",
+        "name": "GVK Power Infra."
+      },
+      {
+        "code": "GEMAROMA",
+        "name": "Gem Aromatics"
+      },
+      {
+        "code": "HARDWYN",
+        "name": "Hardwyn India"
+      },
+      {
+        "code": "HARRMALAYA",
+        "name": "Harri. Malayalam"
+      },
+      {
+        "code": "541083",
+        "name": "Inflame Applian."
+      },
+      {
+        "code": "INOXGREEN",
+        "name": "Inox Green"
+      },
+      {
+        "code": "IPSL",
+        "name": "Integrated Perso"
+      },
+      {
+        "code": "516038",
+        "name": "KS Smart Technlogies"
+      },
+      {
+        "code": "544511",
+        "name": "Karbonsteel Eng."
+      },
+      {
+        "code": "524174",
+        "name": "Kesar Petroprod."
+      },
+      {
+        "code": "KSOLVES",
+        "name": "Ksolves India"
+      },
+      {
+        "code": "LCCPROJECT",
+        "name": "LCC Projects"
+      },
+      {
+        "code": "533007",
+        "name": "LGB Forge"
+      },
+      {
+        "code": "LEMERITE",
+        "name": "Le Merite Export"
+      },
+      {
+        "code": "MKPL",
+        "name": "M K Proteins"
+      },
+      {
+        "code": "NACLIND",
+        "name": "NACL Industries"
+      },
+      {
+        "code": "NILE",
+        "name": "NILE"
+      },
+      {
+        "code": "NITCO",
+        "name": "Nitco"
+      },
+      {
+        "code": "508875",
+        "name": "Nitin Castings"
+      },
+      {
+        "code": "526415",
+        "name": "OK Play India"
+      },
+      {
+        "code": "ONEGLOBAL",
+        "name": "One Global Serv"
+      },
+      {
+        "code": "ORIENTPPR",
+        "name": "Orient Paper"
+      },
+      {
+        "code": "OSWALAGRO",
+        "name": "Oswal Agro Mills"
+      },
+      {
+        "code": "PGHH",
+        "name": "P & G Hygiene"
+      },
+      {
+        "code": "PENINLAND",
+        "name": "Peninsula Land"
+      },
+      {
+        "code": "PRAJIND",
+        "name": "Praj Industries"
+      },
+      {
+        "code": "PRAENG",
+        "name": "Prajay Engineers"
+      },
+      {
+        "code": "PRAKASH",
+        "name": "Prakash Industri"
+      },
+      {
+        "code": "RKSWAMY",
+        "name": "R K Swamy"
+      },
+      {
+        "code": "531694",
+        "name": "Rainbow Foundat."
+      },
+      {
+        "code": "REFEX",
+        "name": "Refex Industries"
+      },
+      {
+        "code": "RELAXO",
+        "name": "Relaxo Footwear"
+      },
+      {
+        "code": "544940",
+        "name": "Robokidz Eduventures"
+      },
+      {
+        "code": "RUDRA",
+        "name": "Rudra Global"
+      },
+      {
+        "code": "SDREAMS",
+        "name": "S D Retail"
+      },
+      {
+        "code": "SADBHAV",
+        "name": "Sadbhav Engg."
+      },
+      {
+        "code": "SAURASHCEM",
+        "name": "Saurashtra Cem."
+      },
+      {
+        "code": "SHANKESH",
+        "name": "Shankesh Jewellers"
+      },
+      {
+        "code": "SHIVACEM",
+        "name": "Shiva Cement"
+      },
+      {
+        "code": "SHIVAMAUTO",
+        "name": "Shivam Autotech"
+      },
+      {
+        "code": "543976",
+        "name": "Shradha AI Tech"
+      },
+      {
+        "code": "SHREYANIND",
+        "name": "Shreyans Inds."
+      },
+      {
+        "code": "SKCIL",
+        "name": "Shri Keshav"
+      },
+      {
+        "code": "SOLEX",
+        "name": "Solex Energy"
+      },
+      {
+        "code": "SPCENET",
+        "name": "Spacenet Enterpr"
+      },
+      {
+        "code": "SPECTSTM",
+        "name": "Spectrum Talent"
+      },
+      {
+        "code": "544482",
+        "name": "Star Imaging"
+      },
+      {
+        "code": "SUMICHEM",
+        "name": "Sumitomo Chemi."
+      },
+      {
+        "code": "541701",
+        "name": "Supershakti Met."
+      },
+      {
+        "code": "SUPREMEINF",
+        "name": "Supreme Infra."
+      },
+      {
+        "code": "SBGLP",
+        "name": "Suratwwala Busi."
+      },
+      {
+        "code": "544793",
+        "name": "Susan Electrical"
+      },
+      {
+        "code": "543391",
+        "name": "Suyog Gurbaxani"
+      },
+      {
+        "code": "SUZLON",
+        "name": "Suzlon Energy"
+      },
+      {
+        "code": "503816",
+        "name": "Swadeshi Polytex"
+      },
+      {
+        "code": "TCIEXP",
+        "name": "TCI Express"
+      },
+      {
+        "code": "TTML",
+        "name": "Tata Tele. Mah."
+      },
+      {
+        "code": "BYKE",
+        "name": "The Byke Hospi."
+      },
+      {
+        "code": "HITECHGEAR",
+        "name": "The Hi-Tech Gear"
+      },
+      {
+        "code": "524582",
+        "name": "Tirupati Starch"
+      },
+      {
+        "code": "VAKRANGEE",
+        "name": "Vakrangee"
+      },
+      {
+        "code": "DBREALTY",
+        "name": "Valor Estate"
+      },
+      {
+        "code": "VIKASLIFE",
+        "name": "Vikas Lifecare"
+      },
+      {
+        "code": "VIRINCHI",
+        "name": "Virinchi"
+      },
+      {
+        "code": "VISHNUINFR",
+        "name": "Vishnusurya Pro."
+      },
+      {
+        "code": "VIVIDEL",
+        "name": "Vivid Electromech"
+      },
+      {
+        "code": "539337",
+        "name": "Waaree Tech."
+      },
+      {
+        "code": "WANBURY",
+        "name": "Wanbury"
+      },
+      {
+        "code": "ZAGGLE",
+        "name": "Zaggle Prepaid"
+      },
+      {
+        "code": "ZEEL",
+        "name": "Zee Entertainmen"
+      },
+      {
+        "code": "ZODIAC",
+        "name": "Zodiac Energy"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_Quarterly Turnaround_P",
+    "screenUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenWeight": 1.0,
+    "totalStockCount": 223,
+    "uniqueStockCount": 90,
+    "uniqueStocks": [
+      {
+        "code": "AMCL",
+        "name": "ANB Metal"
+      },
+      {
+        "code": "ASKAUTOLTD",
+        "name": "ASK Automotive"
+      },
+      {
+        "code": "AVTNPL",
+        "name": "AVT Natural Prod"
+      },
+      {
+        "code": "ACCENTMIC",
+        "name": "Accent Microcell"
+      },
+      {
+        "code": "CPPLUS",
+        "name": "Aditya Infotech"
+      },
+      {
+        "code": "AEROFLEX",
+        "name": "Aeroflex"
+      },
+      {
+        "code": "506979",
+        "name": "Apt Packaging"
+      },
+      {
+        "code": "ARFIN",
+        "name": "Arfin India"
+      },
+      {
+        "code": "BLSPOLY",
+        "name": "BLS Polymers"
+      },
+      {
+        "code": "BMWVENTLTD",
+        "name": "BMW Ventures"
+      },
+      {
+        "code": "BAFNAPH",
+        "name": "Bafna Pharma."
+      },
+      {
+        "code": "513502",
+        "name": "Baroda Extrusion"
+      },
+      {
+        "code": "BIKEWO",
+        "name": "Bikewo Green"
+      },
+      {
+        "code": "CENTURYPLY",
+        "name": "Century Plyboard"
+      },
+      {
+        "code": "CLSEL",
+        "name": "Chamanlal Setia"
+      },
+      {
+        "code": "DIACABS",
+        "name": "Diamond Power"
+      },
+      {
+        "code": "DIFFNKG",
+        "name": "Diffusion Eng"
+      },
+      {
+        "code": "FASCINATE",
+        "name": "Fascinate Textiles"
+      },
+      {
+        "code": "544504",
+        "name": "Goel Construct."
+      },
+      {
+        "code": "513507",
+        "name": "Guj. Containers"
+      },
+      {
+        "code": "HDFIRE",
+        "name": "HD Fire Protect"
+      },
+      {
+        "code": "HALDYNGL",
+        "name": "Haldyn Glass"
+      },
+      {
+        "code": "ICELCO",
+        "name": "IC Electricals"
+      },
+      {
+        "code": "INTEGRITY",
+        "name": "Integrity Infra."
+      },
+      {
+        "code": "IGIL",
+        "name": "International Gemological"
+      },
+      {
+        "code": "INVPRECQ",
+        "name": "Inv.& Prec.Cast."
+      },
+      {
+        "code": "534796",
+        "name": "JUJHAR LOGISTICS"
+      },
+      {
+        "code": "KRMAYURVED",
+        "name": "KRM Ayurveda"
+      },
+      {
+        "code": "KKJEWELS",
+        "name": "Kabra Jewels"
+      },
+      {
+        "code": "KANOHAR",
+        "name": "Kanohar Elect."
+      },
+      {
+        "code": "KARAMTARA",
+        "name": "Karamtara Engg."
+      },
+      {
+        "code": "KUSUMGAR",
+        "name": "Kusumgar"
+      },
+      {
+        "code": "LRRPL",
+        "name": "Lead Reclaim"
+      },
+      {
+        "code": "MKJEWELS",
+        "name": "M. K. Sons Fine"
+      },
+      {
+        "code": "MACPOWER",
+        "name": "Macpower CNC"
+      },
+      {
+        "code": "MADHUSUDAN",
+        "name": "Madhusudan Masa"
+      },
+      {
+        "code": "543874",
+        "name": "Maiden Forgings"
+      },
+      {
+        "code": "MASTER",
+        "name": "Master Component"
+      },
+      {
+        "code": "MEGAFLEX",
+        "name": "Mega Flex Plast."
+      },
+      {
+        "code": "MENONBE",
+        "name": "Menon Bearings"
+      },
+      {
+        "code": "METALIC",
+        "name": "Metalic Technoforge"
+      },
+      {
+        "code": "515008",
+        "name": "Modern Insulator"
+      },
+      {
+        "code": "MSUMI",
+        "name": "Motherson Wiring"
+      },
+      {
+        "code": "NGLFINE",
+        "name": "NGL Fine Chem"
+      },
+      {
+        "code": "NELCAST",
+        "name": "Nelcast"
+      },
+      {
+        "code": "NEOCHEM",
+        "name": "Neochem Bio"
+      },
+      {
+        "code": "NITINSPIN",
+        "name": "Nitin Spinners"
+      },
+      {
+        "code": "NITTAGELA",
+        "name": "Nitta Gelatin"
+      },
+      {
+        "code": "POLICYBZR",
+        "name": "PB Fintech."
+      },
+      {
+        "code": "PARIN",
+        "name": "Parin Enterpris."
+      },
+      {
+        "code": "PGIL",
+        "name": "Pearl Global Ind"
+      },
+      {
+        "code": "PCCL",
+        "name": "Petro Carbon"
+      },
+      {
+        "code": "PRASOLCHEM",
+        "name": "Prasol Chemicals"
+      },
+      {
+        "code": "QPOWER",
+        "name": "Quality Power El"
+      },
+      {
+        "code": "544932",
+        "name": "Quanto Agroworld"
+      },
+      {
+        "code": "RSL",
+        "name": "Rajputana Stain."
+      },
+      {
+        "code": "523289",
+        "name": "Rama Vision"
+      },
+      {
+        "code": "RAVITA",
+        "name": "Ravita Engineering"
+      },
+      {
+        "code": "SBC",
+        "name": "SBC Exports"
+      },
+      {
+        "code": "SSRETAIL",
+        "name": "SS Retail"
+      },
+      {
+        "code": "SAHANA",
+        "name": "Sahana Systems"
+      },
+      {
+        "code": "SANGAMIND",
+        "name": "Sangam India"
+      },
+      {
+        "code": "SANGANI",
+        "name": "Sangani Hospital"
+      },
+      {
+        "code": "544933",
+        "name": "Shakti Polytarp"
+      },
+      {
+        "code": "SHIVAUM",
+        "name": "Shiv Aum Steels"
+      },
+      {
+        "code": "SIMCA",
+        "name": "Simca Advertis."
+      },
+      {
+        "code": "SKYWAYS",
+        "name": "Skyways Air Ser."
+      },
+      {
+        "code": "SPORTKING",
+        "name": "Sportking India"
+      },
+      {
+        "code": "SSWL",
+        "name": "Steel Str. Wheel"
+      },
+      {
+        "code": "SUPREMEIND",
+        "name": "Supreme Inds."
+      },
+      {
+        "code": "SPLPETRO",
+        "name": "Supreme Petroch."
+      },
+      {
+        "code": "TCPLPACK",
+        "name": "TCPL Packaging"
+      },
+      {
+        "code": "544740",
+        "name": "TIPCO Engineering"
+      },
+      {
+        "code": "TVSMOTOR",
+        "name": "TVS Motor Co."
+      },
+      {
+        "code": "TALBROAUTO",
+        "name": "Talbros Auto."
+      },
+      {
+        "code": "TASTYBITE",
+        "name": "Tasty Bite Eat."
+      },
+      {
+        "code": "TECHD",
+        "name": "TechD Cybersec."
+      },
+      {
+        "code": "TIIL",
+        "name": "Technocraf.Inds."
+      },
+      {
+        "code": "TINNARUBR",
+        "name": "Tinna Rubber"
+      },
+      {
+        "code": "524717",
+        "name": "Titan Biotech"
+      },
+      {
+        "code": "TRITONV",
+        "name": "Triton Valves"
+      },
+      {
+        "code": "544464",
+        "name": "Umiya Mobile"
+      },
+      {
+        "code": "VADILALIND",
+        "name": "Vadilal Inds."
+      },
+      {
+        "code": "VSSL",
+        "name": "Vardhman Special"
+      },
+      {
+        "code": "544765",
+        "name": "Vegorama Punjabi"
+      },
+      {
+        "code": "VINCOFE",
+        "name": "Vintage Coffee"
+      },
+      {
+        "code": "VINYAS",
+        "name": "Vinyas Innovativ"
+      },
+      {
+        "code": "530627",
+        "name": "Vipul Organics"
+      },
+      {
+        "code": "WHEELS",
+        "name": "Wheels India"
+      },
+      {
+        "code": "XTRANET",
+        "name": "Xtranet Techno."
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_fii_intrest_p",
+    "screenUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenWeight": 1.0,
+    "totalStockCount": 133,
+    "uniqueStockCount": 83,
+    "uniqueStocks": [
+      {
+        "code": "AEGISLOG",
+        "name": "Aegis Logistics"
+      },
+      {
+        "code": "AKUMS",
+        "name": "Akums Drugs"
+      },
+      {
+        "code": "ABDL",
+        "name": "Allied Blenders"
+      },
+      {
+        "code": "APOLLOHOSP",
+        "name": "Apollo Hospitals"
+      },
+      {
+        "code": "AUROPHARMA",
+        "name": "Aurobindo Pharma"
+      },
+      {
+        "code": "AXITA",
+        "name": "Axita Cotton"
+      },
+      {
+        "code": "BLSE",
+        "name": "BLS E-Services"
+      },
+      {
+        "code": "BELRISE",
+        "name": "Belrise Industri"
+      },
+      {
+        "code": "BMLL",
+        "name": "Bio Medica Lab"
+      },
+      {
+        "code": "BODALCHEM",
+        "name": "Bodal Chemicals"
+      },
+      {
+        "code": "CLASSICEIL",
+        "name": "Classic Electrod"
+      },
+      {
+        "code": "COMMITTED",
+        "name": "Committed Cargo"
+      },
+      {
+        "code": "CONFIPET",
+        "name": "Confidence Petro"
+      },
+      {
+        "code": "CYIENTDLM",
+        "name": "Cyient DLM"
+      },
+      {
+        "code": "DEEDEV",
+        "name": "DEE Development"
+      },
+      {
+        "code": "DHAMPURSUG",
+        "name": "Dhampur Sugar"
+      },
+      {
+        "code": "DIXON",
+        "name": "Dixon Technolog."
+      },
+      {
+        "code": "LALPATHLAB",
+        "name": "Dr Lal Pathlabs"
+      },
+      {
+        "code": "EMAMILTD",
+        "name": "Emami"
+      },
+      {
+        "code": "ENTERO",
+        "name": "Entero Healthcar"
+      },
+      {
+        "code": "ETERNAL",
+        "name": "Eternal"
+      },
+      {
+        "code": "GAIL",
+        "name": "GAIL (India)"
+      },
+      {
+        "code": "GNA",
+        "name": "GNA Axles"
+      },
+      {
+        "code": "GRANULES",
+        "name": "Granules India"
+      },
+      {
+        "code": "532070",
+        "name": "Gujjubhai Industries"
+      },
+      {
+        "code": "HFCL",
+        "name": "HFCL"
+      },
+      {
+        "code": "539697",
+        "name": "Hiliks Technolog"
+      },
+      {
+        "code": "HONASA",
+        "name": "Honasa Consumer"
+      },
+      {
+        "code": "HUHTAMAKI",
+        "name": "Huhtamaki India"
+      },
+      {
+        "code": "IOLCP",
+        "name": "IOL Chemicals"
+      },
+      {
+        "code": "INDGN",
+        "name": "Indegene"
+      },
+      {
+        "code": "JTLIND",
+        "name": "JTL Industries"
+      },
+      {
+        "code": "JKIPL",
+        "name": "Jinkushal Indus."
+      },
+      {
+        "code": "JYOTHYLAB",
+        "name": "Jyothy Labs"
+      },
+      {
+        "code": "LAURUSLABS",
+        "name": "Laurus Labs"
+      },
+      {
+        "code": "LENSKART",
+        "name": "Lenskart Solut."
+      },
+      {
+        "code": "MICEL",
+        "name": "MIC Electronics"
+      },
+      {
+        "code": "MAHLOG",
+        "name": "Mahindra Logis."
+      },
+      {
+        "code": "MANAKCOAT",
+        "name": "Manaksia Coated"
+      },
+      {
+        "code": "544073",
+        "name": "Manoj Ceramic"
+      },
+      {
+        "code": "544400",
+        "name": "Manoj Jewellers"
+      },
+      {
+        "code": "MEDICAMEQ",
+        "name": "Medicamen Biotec"
+      },
+      {
+        "code": "544751",
+        "name": "Mehul Telecom"
+      },
+      {
+        "code": "MODIS",
+        "name": "Modi's Navnirman"
+      },
+      {
+        "code": "MOREPENLAB",
+        "name": "Morepen Labs."
+      },
+      {
+        "code": "NESTLEIND",
+        "name": "Nestle India"
+      },
+      {
+        "code": "OBSCP",
+        "name": "OBSC Perfection"
+      },
+      {
+        "code": "KISSHT",
+        "name": "Onemi Technology"
+      },
+      {
+        "code": "OFSS",
+        "name": "Oracle Fin.Serv."
+      },
+      {
+        "code": "PNGJL",
+        "name": "P N Gadgil Jewe."
+      },
+      {
+        "code": "544383",
+        "name": "Paradeep Pari."
+      },
+      {
+        "code": "PARACABLES",
+        "name": "Paramount Comm."
+      },
+      {
+        "code": "QUESS",
+        "name": "Quess Corp"
+      },
+      {
+        "code": "RADICO",
+        "name": "Radico Khaitan"
+      },
+      {
+        "code": "RATEGAIN",
+        "name": "Rategain Travel"
+      },
+      {
+        "code": "REDINGTON",
+        "name": "Redington"
+      },
+      {
+        "code": "RISHABH",
+        "name": "Rishabh Instrum."
+      },
+      {
+        "code": "ROLEXRINGS",
+        "name": "Rolex Rings"
+      },
+      {
+        "code": "RULKA",
+        "name": "Rulka"
+      },
+      {
+        "code": "SGMART",
+        "name": "SG Mart"
+      },
+      {
+        "code": "SKFINDUS",
+        "name": "SKF India Indus."
+      },
+      {
+        "code": "SMLMAH",
+        "name": "SML Mahindra"
+      },
+      {
+        "code": "SANSERA",
+        "name": "Sansera Enginee."
+      },
+      {
+        "code": "SHEETAL",
+        "name": "Sheetal Univer."
+      },
+      {
+        "code": "513472",
+        "name": "Simplex Castings"
+      },
+      {
+        "code": "SKYGOLD",
+        "name": "Sky Gold & Diam."
+      },
+      {
+        "code": "SOMANYCERA",
+        "name": "Somany Ceramics"
+      },
+      {
+        "code": "SUDEEPPHRM",
+        "name": "Sudeep Pharma"
+      },
+      {
+        "code": "SYNCOMF",
+        "name": "Syncom Formul."
+      },
+      {
+        "code": "TECHM",
+        "name": "Tech Mahindra"
+      },
+      {
+        "code": "TEXRAIL",
+        "name": "Texmaco Rail"
+      },
+      {
+        "code": "TRANSPEK",
+        "name": "Transpek Inds."
+      },
+      {
+        "code": "UNICHEMLAB",
+        "name": "Unichem Labs."
+      },
+      {
+        "code": "UNIPARTS",
+        "name": "Uniparts India"
+      },
+      {
+        "code": "VALUE360",
+        "name": "Value 360 Commu."
+      },
+      {
+        "code": "VENUSPIPES",
+        "name": "Venus Pipes"
+      },
+      {
+        "code": "VILAS",
+        "name": "Vilas Transcore"
+      },
+      {
+        "code": "VINSYS",
+        "name": "Vinsys IT Serv."
+      },
+      {
+        "code": "WELCORP",
+        "name": "Welspun Corp"
+      },
+      {
+        "code": "WELENT",
+        "name": "Welspun Enterp"
+      },
+      {
+        "code": "WELSPUNLIV",
+        "name": "Welspun Living"
+      },
+      {
+        "code": "YATHARTH",
+        "name": "Yatharth Hospit."
+      },
+      {
+        "code": "536846",
+        "name": "Yuranus Infrast."
+      }
+    ]
+  },
+  {
+    "screenTitle": "Magic Formula",
+    "screenUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenWeight": 1.5,
+    "totalStockCount": 133,
+    "uniqueStockCount": 73,
+    "uniqueStocks": [
+      {
+        "code": "AMJLAND",
+        "name": "AMJ Land Holdin."
+      },
+      {
+        "code": "AVPINFRA",
+        "name": "AVP Infracon"
+      },
+      {
+        "code": "544435",
+        "name": "Adcounty Media."
+      },
+      {
+        "code": "544800",
+        "name": "Anubhav Plast"
+      },
+      {
+        "code": "ASHOKA",
+        "name": "Ashoka Buildcon"
+      },
+      {
+        "code": "544505",
+        "name": "Austere Sys."
+      },
+      {
+        "code": "APS",
+        "name": "Australian Prem"
+      },
+      {
+        "code": "544928",
+        "name": "Century Business"
+      },
+      {
+        "code": "CMRSL",
+        "name": "Cyber Media Res."
+      },
+      {
+        "code": "544568",
+        "name": "DSM Fresh"
+      },
+      {
+        "code": "544387",
+        "name": "Desco Infra."
+      },
+      {
+        "code": "544884",
+        "name": "Dhanwel Hybrid"
+      },
+      {
+        "code": "DVL",
+        "name": "Dhunseri Vent."
+      },
+      {
+        "code": "DIGIDRIVE",
+        "name": "Digidrive Dist."
+      },
+      {
+        "code": "DIGIKORE",
+        "name": "Digikore Studios"
+      },
+      {
+        "code": "DOLATALGO",
+        "name": "Dolat Algotech"
+      },
+      {
+        "code": "543518",
+        "name": "Eighty Jewellers"
+      },
+      {
+        "code": "544859",
+        "name": "G V Electricals"
+      },
+      {
+        "code": "GPECO",
+        "name": "GP Eco Solutions"
+      },
+      {
+        "code": "GSMFOILS",
+        "name": "GSM Foils"
+      },
+      {
+        "code": "GENXAI",
+        "name": "GenXAI Analytics"
+      },
+      {
+        "code": "544759",
+        "name": "Goldline Pharmaceutical"
+      },
+      {
+        "code": "544834",
+        "name": "Gulf Lloyds (India)"
+      },
+      {
+        "code": "526717",
+        "name": "HCP Plastene"
+      },
+      {
+        "code": "ISTLTD",
+        "name": "IST"
+      },
+      {
+        "code": "INTLCONV",
+        "name": "Intl. Conveyors"
+      },
+      {
+        "code": "JPOLYINVST",
+        "name": "Jindal Poly Inve"
+      },
+      {
+        "code": "540756",
+        "name": "Kaarya Facilit."
+      },
+      {
+        "code": "KERNEX",
+        "name": "Kernex Microsys."
+      },
+      {
+        "code": "544796",
+        "name": "Liotech Ind."
+      },
+      {
+        "code": "544946",
+        "name": "Liqvd Digital"
+      },
+      {
+        "code": "MSTCLTD",
+        "name": "MSTC"
+      },
+      {
+        "code": "MPEL",
+        "name": "Manas Polymers"
+      },
+      {
+        "code": "MAYASHEEL",
+        "name": "Mayasheel Vent."
+      },
+      {
+        "code": "544883",
+        "name": "Mopshop Distribution"
+      },
+      {
+        "code": "NAHARCAP",
+        "name": "Nahar Capital"
+      },
+      {
+        "code": "NEAGI",
+        "name": "Neelamalai Agro"
+      },
+      {
+        "code": "544296",
+        "name": "Nisus Finance"
+      },
+      {
+        "code": "542628",
+        "name": "Northern Spirits"
+      },
+      {
+        "code": "OMPOWER",
+        "name": "Om Power Transmission"
+      },
+      {
+        "code": "544926",
+        "name": "Panchatv Bharat"
+      },
+      {
+        "code": "539143",
+        "name": "Panth Infinity"
+      },
+      {
+        "code": "539401",
+        "name": "Patdiam Jeweller"
+      },
+      {
+        "code": "539273",
+        "name": "Pecos Hotels"
+      },
+      {
+        "code": "544902",
+        "name": "Phychem Technologies"
+      },
+      {
+        "code": "530589",
+        "name": "Prima Plastics"
+      },
+      {
+        "code": "544872",
+        "name": "Q&T Foods"
+      },
+      {
+        "code": "500069",
+        "name": "Quest Capital"
+      },
+      {
+        "code": "544291",
+        "name": "Rajesh Power"
+      },
+      {
+        "code": "544771",
+        "name": "Rajnandini Fashion"
+      },
+      {
+        "code": "512115",
+        "name": "Rose Merc."
+      },
+      {
+        "code": "512047",
+        "name": "Royal India Corp"
+      },
+      {
+        "code": "SJLOGISTIC",
+        "name": "S J Logistics (I"
+      },
+      {
+        "code": "SPIC",
+        "name": "S P I C"
+      },
+      {
+        "code": "544947",
+        "name": "S. K. Offset"
+      },
+      {
+        "code": "SRM",
+        "name": "SRM Contractors"
+      },
+      {
+        "code": "530821",
+        "name": "SSPDL Ltd"
+      },
+      {
+        "code": "SAHAJSOLAR",
+        "name": "Sahaj Solar"
+      },
+      {
+        "code": "SSEGL",
+        "name": "Sathlokhar Sys."
+      },
+      {
+        "code": "SAVY",
+        "name": "Savy Infra"
+      },
+      {
+        "code": "SENCO",
+        "name": "Senco Gold"
+      },
+      {
+        "code": "544869",
+        "name": "Sham Foam"
+      },
+      {
+        "code": "543244",
+        "name": "Shine Fashions"
+      },
+      {
+        "code": "543924",
+        "name": "Sonalis Consumer"
+      },
+      {
+        "code": "543991",
+        "name": "Techknowgreen"
+      },
+      {
+        "code": "541358",
+        "name": "Unifinz Capital"
+      },
+      {
+        "code": "544778",
+        "name": "Vahh Chemicals"
+      },
+      {
+        "code": "544931",
+        "name": "Vama Wovenfab"
+      },
+      {
+        "code": "VARDHACRLC",
+        "name": "Vardhman Acrylic"
+      },
+      {
+        "code": "VHL",
+        "name": "Vardhman Hold."
+      },
+      {
+        "code": "VEDL",
+        "name": "Vedanta"
+      },
+      {
+        "code": "VMOBILE",
+        "name": "Vinit Mobile"
+      },
+      {
+        "code": "ZEAL",
+        "name": "Zeal Global Serv"
+      }
+    ]
+  },
+  {
+    "screenTitle": "Moving_average_L1",
+    "screenUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "screenWeight": 1.6,
+    "totalStockCount": 57,
+    "uniqueStockCount": 38,
+    "uniqueStocks": [
+      {
+        "code": "544981",
+        "name": "Acme India"
+      },
+      {
+        "code": "544213",
+        "name": "Aelea Commoditi."
+      },
+      {
+        "code": "ALPINETEX",
+        "name": "Alpine Texworld"
+      },
+      {
+        "code": "ANNAPURNA",
+        "name": "Annapurna Swadi."
+      },
+      {
+        "code": "APRAMEYA",
+        "name": "Aprameya Enginee"
+      },
+      {
+        "code": "ARDEE",
+        "name": "Ardee Industries"
+      },
+      {
+        "code": "ASALCBR",
+        "name": "Assoc.Alcohols"
+      },
+      {
+        "code": "BNAGROCHEM",
+        "name": "BN Agrochem"
+      },
+      {
+        "code": "514440",
+        "name": "Blue Pearl Agri"
+      },
+      {
+        "code": "CSSL",
+        "name": "Clear Secured"
+      },
+      {
+        "code": "542679",
+        "name": "Dhanashree Elect"
+      },
+      {
+        "code": "DHARIWAL",
+        "name": "Dhariwalcorp"
+      },
+      {
+        "code": "DCAL",
+        "name": "Dishman Carbogen"
+      },
+      {
+        "code": "EMPOWER",
+        "name": "Empower India"
+      },
+      {
+        "code": "544979",
+        "name": "EverestIMS Tech."
+      },
+      {
+        "code": "HAZOOR",
+        "name": "Haz.Multi Proj."
+      },
+      {
+        "code": "HIMALAYAN",
+        "name": "Himalayan Solar"
+      },
+      {
+        "code": "KPEL",
+        "name": "K.P. Energy"
+      },
+      {
+        "code": "KEC",
+        "name": "KEC International"
+      },
+      {
+        "code": "544150",
+        "name": "KP Green Engg."
+      },
+      {
+        "code": "530215",
+        "name": "Kings Infra"
+      },
+      {
+        "code": "KRITI",
+        "name": "Kriti Industries"
+      },
+      {
+        "code": "544895",
+        "name": "Kwick Forensic"
+      },
+      {
+        "code": "532344",
+        "name": "Madala Holdings"
+      },
+      {
+        "code": "531537",
+        "name": "Mizzen Ventures"
+      },
+      {
+        "code": "MONEYBOXX",
+        "name": "Moneyboxx Fin."
+      },
+      {
+        "code": "POEL",
+        "name": "POCL Enterprises"
+      },
+      {
+        "code": "PRAMARA",
+        "name": "Pramara Promotio"
+      },
+      {
+        "code": "RHETAN",
+        "name": "Rhetan TMT Ltd"
+      },
+      {
+        "code": "SPELS",
+        "name": "Spel Semiconduct"
+      },
+      {
+        "code": "TAC",
+        "name": "TAC Infosec"
+      },
+      {
+        "code": "TAKE",
+        "name": "Take"
+      },
+      {
+        "code": "TECHERA",
+        "name": "Techera Enginee."
+      },
+      {
+        "code": "TEJA",
+        "name": "Teja Engineering"
+      },
+      {
+        "code": "TECHLABS",
+        "name": "Trident Techlabs"
+      },
+      {
+        "code": "TURTLEMINT",
+        "name": "Turtlemint Fintech"
+      },
+      {
+        "code": "VNL",
+        "name": "Vishal Nirmiti"
+      },
+      {
+        "code": "YAAP",
+        "name": "Yaap Digital"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_High Margin Moat Businesses_F",
+    "screenUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 70,
+    "uniqueStockCount": 32,
+    "uniqueStocks": [
+      {
+        "code": "ACUTAAS",
+        "name": "Acutaas Chemical"
+      },
+      {
+        "code": "ALGOQUANT",
+        "name": "Algoquant Fin"
+      },
+      {
+        "code": "ANANDRATHI",
+        "name": "Anand Rathi Wea."
+      },
+      {
+        "code": "538716",
+        "name": "Aryaman Capital"
+      },
+      {
+        "code": "ASTRAMICRO",
+        "name": "Astra Microwave"
+      },
+      {
+        "code": "543543",
+        "name": "B-Right Real"
+      },
+      {
+        "code": "BAJAJHLDNG",
+        "name": "Bajaj Holdings"
+      },
+      {
+        "code": "BEL",
+        "name": "Bharat Electron"
+      },
+      {
+        "code": "BHARTIARTL",
+        "name": "Bharti Airtel"
+      },
+      {
+        "code": "BHARTIHEXA",
+        "name": "Bharti Hexacom"
+      },
+      {
+        "code": "CHALET",
+        "name": "Chalet Hotels"
+      },
+      {
+        "code": "DATAPATTNS",
+        "name": "Data Pattern"
+      },
+      {
+        "code": "DIVISLAB",
+        "name": "Divi's Lab."
+      },
+      {
+        "code": "DRAGARWQ",
+        "name": "Dr Agarwal's Eye"
+      },
+      {
+        "code": "EDELALTS",
+        "name": "EAAA India"
+      },
+      {
+        "code": "INDOMIM",
+        "name": "Indo-MIM"
+      },
+      {
+        "code": "JINDRILL",
+        "name": "Jindal Drilling"
+      },
+      {
+        "code": "LEMONTREE",
+        "name": "Lemon Tree Hotel"
+      },
+      {
+        "code": "MAXHEALTH",
+        "name": "Max Healthcare"
+      },
+      {
+        "code": "MCX",
+        "name": "Multi Comm. Exc."
+      },
+      {
+        "code": "NAVINFLUOR",
+        "name": "Navin Fluo.Intl."
+      },
+      {
+        "code": "PARAS",
+        "name": "Paras Defence"
+      },
+      {
+        "code": "PHOENIXLTD",
+        "name": "Phoenix Mills"
+      },
+      {
+        "code": "RENTOMOJO",
+        "name": "Rentomojo"
+      },
+      {
+        "code": "SBIFUNDS",
+        "name": "SBI Funds Management"
+      },
+      {
+        "code": "SAGILITY",
+        "name": "Sagility"
+      },
+      {
+        "code": "SAILIFE",
+        "name": "Sai Life"
+      },
+      {
+        "code": "SARDAEN",
+        "name": "Sarda Energy"
+      },
+      {
+        "code": "SHILPAMED",
+        "name": "Shilpa Medicare"
+      },
+      {
+        "code": "SYMBIOTEC",
+        "name": "Symbiotec Pharma"
+      },
+      {
+        "code": "VELJAN",
+        "name": "Veljan Denison"
+      },
+      {
+        "code": "VERTIS",
+        "name": "Vertis Infra."
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_Quality Compounders_roe_p",
+    "screenUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenWeight": 1.0,
+    "totalStockCount": 96,
+    "uniqueStockCount": 31,
+    "uniqueStocks": [
+      {
+        "code": "543937",
+        "name": "Alphalogic Indu"
+      },
+      {
+        "code": "ALUFLUOR",
+        "name": "Alufluoride"
+      },
+      {
+        "code": "AMAL",
+        "name": "Amal"
+      },
+      {
+        "code": "ATLANTAELE",
+        "name": "Atlanta Electric"
+      },
+      {
+        "code": "AUGMONT",
+        "name": "Augmont Enterpri"
+      },
+      {
+        "code": "BANCOINDIA",
+        "name": "Banco Products"
+      },
+      {
+        "code": "504646",
+        "name": "Bhagwati Auto"
+      },
+      {
+        "code": "CAMS",
+        "name": "Cams Services"
+      },
+      {
+        "code": "CAPLIPOINT",
+        "name": "Caplin Point Lab"
+      },
+      {
+        "code": "ECORECO",
+        "name": "Eco Recyc."
+      },
+      {
+        "code": "ESABINDIA",
+        "name": "Esab India"
+      },
+      {
+        "code": "FORCEMOT",
+        "name": "Force Motors"
+      },
+      {
+        "code": "GANDHITUBE",
+        "name": "Gandhi Spl. Tube"
+      },
+      {
+        "code": "544741",
+        "name": "Highness Microelectronics"
+      },
+      {
+        "code": "ICICIAMC",
+        "name": "ICICI AMC"
+      },
+      {
+        "code": "KRONOX",
+        "name": "Kronox Lab"
+      },
+      {
+        "code": "LALITHAA",
+        "name": "Lalithaa Jewel"
+      },
+      {
+        "code": "LUPIN",
+        "name": "Lupin"
+      },
+      {
+        "code": "MPSLTD",
+        "name": "MPS"
+      },
+      {
+        "code": "543351",
+        "name": "Naapbooks"
+      },
+      {
+        "code": "NAM-INDIA",
+        "name": "Nippon Life Ind."
+      },
+      {
+        "code": "PREMIERPOL",
+        "name": "Premier Polyfilm"
+      },
+      {
+        "code": "SKMEGGPROD",
+        "name": "SKM Egg Prod."
+      },
+      {
+        "code": "SCHAEFFLER",
+        "name": "Schaeffler India"
+      },
+      {
+        "code": "SIDDHIKA",
+        "name": "Siddhika Coatins"
+      },
+      {
+        "code": "SIGMA",
+        "name": "Sigma Solve"
+      },
+      {
+        "code": "STEELCAS",
+        "name": "Steelcast"
+      },
+      {
+        "code": "TIPSMUSIC",
+        "name": "Tips Music"
+      },
+      {
+        "code": "UNIHEALTH",
+        "name": "Unihealth Hosp"
+      },
+      {
+        "code": "530477",
+        "name": "Vikram Thermo"
+      },
+      {
+        "code": "VGINFOTECH",
+        "name": "Virtual Galaxy"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_Free Cash Flow Machines_f",
+    "screenUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 59,
+    "uniqueStockCount": 26,
+    "uniqueStocks": [
+      {
+        "code": "AFSL",
+        "name": "Abans Financial"
+      },
+      {
+        "code": "ATL",
+        "name": "Allcargo Termi"
+      },
+      {
+        "code": "532230",
+        "name": "Bengal Tea & Fab"
+      },
+      {
+        "code": "521216",
+        "name": "Dhanalaxmi Roto"
+      },
+      {
+        "code": "EXCELSOFT",
+        "name": "Excelsoft Tech."
+      },
+      {
+        "code": "EXPLEOSOL",
+        "name": "Expleo Solutions"
+      },
+      {
+        "code": "GATEWAY",
+        "name": "Gateway Distri"
+      },
+      {
+        "code": "INDTONER",
+        "name": "Indian Toners"
+      },
+      {
+        "code": "INSPIRISYS",
+        "name": "Inspirisys Sol."
+      },
+      {
+        "code": "JINDALSAW",
+        "name": "Jindal Saw"
+      },
+      {
+        "code": "KAMAHOLD",
+        "name": "Kama Holdings"
+      },
+      {
+        "code": "533289",
+        "name": "Kesar Terminals"
+      },
+      {
+        "code": "KRITINUT",
+        "name": "Kriti Nutrients"
+      },
+      {
+        "code": "LADDERUP",
+        "name": "Ladderup Finance"
+      },
+      {
+        "code": "LAMBODHARA",
+        "name": "Lambodhara Text."
+      },
+      {
+        "code": "MASTERTR",
+        "name": "Master Trust"
+      },
+      {
+        "code": "NAVA",
+        "name": "Nava"
+      },
+      {
+        "code": "539121",
+        "name": "Palco Metals Ltd"
+      },
+      {
+        "code": "PAR",
+        "name": "Par Drugs & Che."
+      },
+      {
+        "code": "PATINTLOG",
+        "name": "Patel Integrated"
+      },
+      {
+        "code": "530077",
+        "name": "Puretrop Fruits"
+      },
+      {
+        "code": "RILINFRA",
+        "name": "Rachana Infra."
+      },
+      {
+        "code": "540590",
+        "name": "Riddhi Corporate"
+      },
+      {
+        "code": "516108",
+        "name": "S I Paper Mills"
+      },
+      {
+        "code": "518075",
+        "name": "Suraj Products"
+      },
+      {
+        "code": "504605",
+        "name": "Uni Abex Alloy"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_cheaper than usual and going ok_f",
+    "screenUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 119,
+    "uniqueStockCount": 24,
+    "uniqueStocks": [
+      {
+        "code": "ALMONDZ",
+        "name": "Almondz Global"
+      },
+      {
+        "code": "AMEYA",
+        "name": "Ameya Precision"
+      },
+      {
+        "code": "542669",
+        "name": "BMW Industries"
+      },
+      {
+        "code": "519295",
+        "name": "Bambino Agro Ind"
+      },
+      {
+        "code": "BEACON",
+        "name": "Beacon Trust."
+      },
+      {
+        "code": "BEARDSELL",
+        "name": "Beardsell"
+      },
+      {
+        "code": "512477",
+        "name": "Betex India"
+      },
+      {
+        "code": "CHANDAN",
+        "name": "Chandan Healthca"
+      },
+      {
+        "code": "DATAMATICS",
+        "name": "Datamatics Glob."
+      },
+      {
+        "code": "DEEPINDS",
+        "name": "Deep Industries"
+      },
+      {
+        "code": "EPACKPEB",
+        "name": "EPack PrefabTech"
+      },
+      {
+        "code": "FDC",
+        "name": "FDC"
+      },
+      {
+        "code": "GMBREW",
+        "name": "G M Breweries"
+      },
+      {
+        "code": "539522",
+        "name": "Grovy India"
+      },
+      {
+        "code": "IBULLSLTD",
+        "name": "Indiabulls"
+      },
+      {
+        "code": "JENBURPH",
+        "name": "Jenburkt Pharma"
+      },
+      {
+        "code": "543939",
+        "name": "Kaka Industries"
+      },
+      {
+        "code": "LINCOLN",
+        "name": "Lincoln Pharma."
+      },
+      {
+        "code": "MSL",
+        "name": "MANGALAM SEEDS"
+      },
+      {
+        "code": "NILKAMAL",
+        "name": "Nilkamal Ltd"
+      },
+      {
+        "code": "RPPL",
+        "name": "Rajshree Polypac"
+      },
+      {
+        "code": "REMSONSIND",
+        "name": "Remsons Ind"
+      },
+      {
+        "code": "544458",
+        "name": "Shree Refrigerat"
+      },
+      {
+        "code": "SOTAC",
+        "name": "Sotac Pharma."
+      }
+    ]
+  },
+  {
+    "screenTitle": "Quaterly_pic_prem",
+    "screenUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenWeight": 1.0,
+    "totalStockCount": 31,
+    "uniqueStockCount": 23,
+    "uniqueStocks": [
+      {
+        "code": "526331",
+        "name": "Advance Multi."
+      },
+      {
+        "code": "ATHERENERG",
+        "name": "Ather Energy"
+      },
+      {
+        "code": "BPLPHARMA",
+        "name": "Bharat Parenter."
+      },
+      {
+        "code": "BROOKS",
+        "name": "Brooks Lab."
+      },
+      {
+        "code": "CLEDUCATE",
+        "name": "CL Educate"
+      },
+      {
+        "code": "517236",
+        "name": "Calcom Vision"
+      },
+      {
+        "code": "CRSL",
+        "name": "Cressanda Railwa"
+      },
+      {
+        "code": "531137",
+        "name": "Gemstone Invest."
+      },
+      {
+        "code": "HINDALUMI",
+        "name": "Hind Aluminium"
+      },
+      {
+        "code": "JISLJALEQS",
+        "name": "Jain Irrigation"
+      },
+      {
+        "code": "517063",
+        "name": "Jetking Infotrai"
+      },
+      {
+        "code": "511577",
+        "name": "Mantra Capital"
+      },
+      {
+        "code": "ORIENTTECH",
+        "name": "Orient Tech."
+      },
+      {
+        "code": "531647",
+        "name": "Prabhatam Infra Venture Venture"
+      },
+      {
+        "code": "SAB",
+        "name": "SAB Industries"
+      },
+      {
+        "code": "SADHNANIQ",
+        "name": "Sadhana Nitro"
+      },
+      {
+        "code": "540786",
+        "name": "Sharika Enterpr."
+      },
+      {
+        "code": "SHIVAMILLS",
+        "name": "Shiva Mills"
+      },
+      {
+        "code": "SOLARA",
+        "name": "Solara Active"
+      },
+      {
+        "code": "STLTECH",
+        "name": "Sterlite Tech."
+      },
+      {
+        "code": "TRANSWORLD",
+        "name": "Transworld Shipp"
+      },
+      {
+        "code": "542803",
+        "name": "Vaxfab Enterp."
+      },
+      {
+        "code": "519457",
+        "name": "Virat Crane Inds"
+      }
+    ]
+  },
+  {
+    "screenTitle": "RSI_L1",
+    "screenUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "screenWeight": 1.5,
+    "totalStockCount": 24,
+    "uniqueStockCount": 23,
+    "uniqueStocks": [
+      {
+        "code": "524723",
+        "name": "Arvaya Healthcare"
+      },
+      {
+        "code": "ASIANTILES",
+        "name": "Asian Granito"
+      },
+      {
+        "code": "511634",
+        "name": "Axentra Corp"
+      },
+      {
+        "code": "542866",
+        "name": "Colab Platforms"
+      },
+      {
+        "code": "CRYSTALCP",
+        "name": "Crystal Crop"
+      },
+      {
+        "code": "EXXARO",
+        "name": "Exxaro Tiles"
+      },
+      {
+        "code": "FWSTC",
+        "name": "Flywings Simula."
+      },
+      {
+        "code": "GODAVARIB",
+        "name": "Godavari Bioref."
+      },
+      {
+        "code": "HIRECT",
+        "name": "Hirect"
+      },
+      {
+        "code": "PSRAJ",
+        "name": "P S Raj Steels"
+      },
+      {
+        "code": "PICCADIL",
+        "name": "Piccadily Agro"
+      },
+      {
+        "code": "530929",
+        "name": "RRP Defense"
+      },
+      {
+        "code": "504346",
+        "name": "RRPSemiconductor"
+      },
+      {
+        "code": "RITCO",
+        "name": "Ritco Logistics"
+      },
+      {
+        "code": "SEPC",
+        "name": "SEPC"
+      },
+      {
+        "code": "544506",
+        "name": "Sharvaya Metals"
+      },
+      {
+        "code": "513496",
+        "name": "Sizemasters Tech"
+      },
+      {
+        "code": "526071",
+        "name": "Stellant Secu."
+      },
+      {
+        "code": "SWANDEF",
+        "name": "Swan Defence"
+      },
+      {
+        "code": "TRUALT",
+        "name": "TruAlt Bioenergy"
+      },
+      {
+        "code": "512229",
+        "name": "Veritas (India)"
+      },
+      {
+        "code": "VIKASECO",
+        "name": "Vikas Ecotech"
+      },
+      {
+        "code": "524622",
+        "name": "iStreet Network"
+      }
+    ]
+  },
+  {
+    "screenTitle": "3)Unique factors",
+    "screenUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenWeight": 0.6,
+    "totalStockCount": 73,
+    "uniqueStockCount": 22,
+    "uniqueStocks": [
+      {
+        "code": "BPCL",
+        "name": "B P C L"
+      },
+      {
+        "code": "BANKINDIA",
+        "name": "Bank of India"
+      },
+      {
+        "code": "530959",
+        "name": "Diana Tea Co"
+      },
+      {
+        "code": "ENGINERSIN",
+        "name": "Engineers India"
+      },
+      {
+        "code": "500142",
+        "name": "FGP"
+      },
+      {
+        "code": "505250",
+        "name": "G G Dandekar"
+      },
+      {
+        "code": "538788",
+        "name": "Gilada Finance"
+      },
+      {
+        "code": "GLAXO",
+        "name": "Glaxosmi. Pharma"
+      },
+      {
+        "code": "532145",
+        "name": "H. S. India"
+      },
+      {
+        "code": "532001",
+        "name": "Inducto Steel"
+      },
+      {
+        "code": "526871",
+        "name": "Intec Capital"
+      },
+      {
+        "code": "JAYBARMARU",
+        "name": "Jay Bharat Maru."
+      },
+      {
+        "code": "KHAITANLTD",
+        "name": "Khaitan (India)"
+      },
+      {
+        "code": "ONGC",
+        "name": "O N G C"
+      },
+      {
+        "code": "503092",
+        "name": "Pasupati Spinng."
+      },
+      {
+        "code": "511185",
+        "name": "Rajvi Logitrade"
+      },
+      {
+        "code": "REDTAPE",
+        "name": "Redtape"
+      },
+      {
+        "code": "SAIL",
+        "name": "S A I L"
+      },
+      {
+        "code": "534535",
+        "name": "String Metaverse"
+      },
+      {
+        "code": "524408",
+        "name": "Universal Starch"
+      },
+      {
+        "code": "USHAFIN",
+        "name": "Usha Financial"
+      },
+      {
+        "code": "VERA",
+        "name": "Vera Synthetic"
+      }
+    ]
+  },
+  {
+    "screenTitle": "aNUNAY NEW",
+    "screenUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenWeight": 1.0,
+    "totalStockCount": 54,
+    "uniqueStockCount": 13,
+    "uniqueStocks": [
+      {
+        "code": "543346",
+        "name": "Aashka Hospitals"
+      },
+      {
+        "code": "APEX",
+        "name": "Apex Frozen Food"
+      },
+      {
+        "code": "BHEL",
+        "name": "B H E L"
+      },
+      {
+        "code": "FUSIONCX",
+        "name": "Fusion CX Ltd"
+      },
+      {
+        "code": "GINNIFILA",
+        "name": "Ginni Filaments"
+      },
+      {
+        "code": "JSWSTEEL",
+        "name": "JSW Steel"
+      },
+      {
+        "code": "514238",
+        "name": "MKVentures Cap."
+      },
+      {
+        "code": "PVRINOX",
+        "name": "PVR Inox"
+      },
+      {
+        "code": "PARASHLTH",
+        "name": "Paras Healthcare"
+      },
+      {
+        "code": "PRIORITY",
+        "name": "Priority Jewels"
+      },
+      {
+        "code": "PRIVISCL",
+        "name": "Privi Speci."
+      },
+      {
+        "code": "SRF",
+        "name": "SRF"
+      },
+      {
+        "code": "VARMORA",
+        "name": "Varmora Granito"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_GARP - Growh_trajectory_f",
+    "screenUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenWeight": 1.0,
+    "totalStockCount": 48,
+    "uniqueStockCount": 8,
+    "uniqueStocks": [
+      {
+        "code": "CCL",
+        "name": "CCL Products"
+      },
+      {
+        "code": "CEMPRO",
+        "name": "Cemindia Project"
+      },
+      {
+        "code": "531923",
+        "name": "Dhampur.Spl.Sug."
+      },
+      {
+        "code": "KAPSTON",
+        "name": "Kapston Services"
+      },
+      {
+        "code": "MGEL",
+        "name": "Mangalam Global"
+      },
+      {
+        "code": "PRICOLLTD",
+        "name": "Pricol Ltd"
+      },
+      {
+        "code": "TITAN",
+        "name": "Titan Company"
+      },
+      {
+        "code": "TRENT",
+        "name": "Trent"
+      }
+    ]
+  },
+  {
+    "screenTitle": "s1_good going_f",
+    "screenUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenWeight": 0.6,
+    "totalStockCount": 34,
+    "uniqueStockCount": 3,
+    "uniqueStocks": [
+      {
+        "code": "DYCL",
+        "name": "Dynamic Cables"
+      },
+      {
+        "code": "MWL",
+        "name": "Mangalam World."
+      },
+      {
+        "code": "WEWIN",
+        "name": "We Win Ltd"
+      }
+    ]
+  },
+  {
+    "screenTitle": "promoter_holding_prem",
+    "screenUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenWeight": 1.0,
+    "totalStockCount": 11,
+    "uniqueStockCount": 3,
+    "uniqueStocks": [
+      {
+        "code": "540359",
+        "name": "Parmax Pharma"
+      },
+      {
+        "code": "539669",
+        "name": "R G F Capital"
+      },
+      {
+        "code": "526075",
+        "name": "Rekvina Labs"
+      }
+    ]
+  },
+  {
+    "screenTitle": "1)Undervalued stocks",
+    "screenUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenWeight": 1.0,
+    "totalStockCount": 16,
+    "uniqueStockCount": 2,
+    "uniqueStocks": [
+      {
+        "code": "FLYSBS",
+        "name": "FlySBS Aviation"
+      },
+      {
+        "code": "KEN",
+        "name": "Ken Enter."
+      }
+    ]
+  },
+  {
+    "screenTitle": "high book value",
+    "screenUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenWeight": 1.0,
+    "totalStockCount": 1,
+    "uniqueStockCount": 1,
+    "uniqueStocks": [
+      {
+        "code": "IEML",
+        "name": "Indian Emuls"
+      }
+    ]
+  },
+  {
+    "screenTitle": "FCF yield",
+    "screenUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenWeight": 1.0,
+    "totalStockCount": 2,
+    "uniqueStockCount": 0,
+    "uniqueStocks": []
+  },
+  {
+    "screenTitle": "Low on 10 year average earnings",
+    "screenUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenWeight": 1.0,
+    "totalStockCount": 8,
+    "uniqueStockCount": 0,
+    "uniqueStocks": []
+  },
+  {
+    "screenTitle": "cheaper_than_usual_prem",
+    "screenUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenWeight": 1.0,
+    "totalStockCount": 20,
+    "uniqueStockCount": 0,
+    "uniqueStocks": []
+  },
+  {
+    "screenTitle": "Quaterly_results_prem",
+    "screenUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "screenWeight": 1.0,
+    "totalStockCount": 32,
+    "uniqueStockCount": 0,
+    "uniqueStocks": []
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "screenUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+  "screenTitle": "1)Undervalued stocks",
+  "totalPages": 1,
+  "stockCount": 16,
+  "stocks": [
+    {
+      "name": "Univastu India",
+      "code": "UNIVASTU",
+      "url": "https://www.screener.in/company/UNIVASTU/consolidated/"
+    },
+    {
+      "name": "Positron Energy",
+      "code": "POSITRON",
+      "url": "https://www.screener.in/company/POSITRON/"
+    },
+    {
+      "name": "Parmeshwar Metal",
+      "code": "544330",
+      "url": "https://www.screener.in/company/544330/"
+    },
+    {
+      "name": "Adisoft Technol.",
+      "code": "ADISOFT",
+      "url": "https://www.screener.in/company/ADISOFT/consolidated/"
+    },
+    {
+      "name": "Sandur Manganese",
+      "code": "SANDUMA",
+      "url": "https://www.screener.in/company/SANDUMA/consolidated/"
+    },
+    {
+      "name": "Websol Energy",
+      "code": "WEBELSOLAR",
+      "url": "https://www.screener.in/company/WEBELSOLAR/"
+    },
+    {
+      "name": "Ken Enter.",
+      "code": "KEN",
+      "url": "https://www.screener.in/company/KEN/consolidated/"
+    },
+    {
+      "name": "Party Cruisers",
+      "code": "PARTYCRUS",
+      "url": "https://www.screener.in/company/PARTYCRUS/"
+    },
+    {
+      "name": "Shankara Buildpro",
+      "code": "BUILDPRO",
+      "url": "https://www.screener.in/company/BUILDPRO/consolidated/"
+    },
+    {
+      "name": "FlySBS Aviation",
+      "code": "FLYSBS",
+      "url": "https://www.screener.in/company/FLYSBS/"
+    },
+    {
+      "name": "Apex Ecotech",
+      "code": "APEXECO",
+      "url": "https://www.screener.in/company/APEXECO/"
+    },
+    {
+      "name": "Gokul Agro",
+      "code": "GOKULAGRO",
+      "url": "https://www.screener.in/company/GOKULAGRO/consolidated/"
+    },
+    {
+      "name": "Amba Enterprises",
+      "code": "539196",
+      "url": "https://www.screener.in/company/539196/"
+    },
+    {
+      "name": "Transrail Light",
+      "code": "TRANSRAILL",
+      "url": "https://www.screener.in/company/TRANSRAILL/consolidated/"
+    },
+    {
+      "name": "Oriana Power Ltd",
+      "code": "ORIANA",
+      "url": "https://www.screener.in/company/ORIANA/consolidated/"
+    },
+    {
+      "name": "PNGS Gargi FJ",
+      "code": "543709",
+      "url": "https://www.screener.in/company/543709/"
+    }
+  ]
+}

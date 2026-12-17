@@ -1,0 +1,8 @@
+ipykernel 
+requests
+beautifulsoup4 
+lxml 
+python-dotenv
+pandas
+openpyxl
+openai

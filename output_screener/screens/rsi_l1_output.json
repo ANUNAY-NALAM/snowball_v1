@@ -1,0 +1,128 @@
+{
+  "screenUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+  "screenTitle": "RSI_L1",
+  "totalPages": 1,
+  "stockCount": 24,
+  "stocks": [
+    {
+      "name": "Stellant Secu.",
+      "code": "526071",
+      "url": "https://www.screener.in/company/526071/"
+    },
+    {
+      "name": "Sharvaya Metals",
+      "code": "544506",
+      "url": "https://www.screener.in/company/544506/"
+    },
+    {
+      "name": "Sizemasters Tech",
+      "code": "513496",
+      "url": "https://www.screener.in/company/513496/consolidated/"
+    },
+    {
+      "name": "iStreet Network",
+      "code": "524622",
+      "url": "https://www.screener.in/company/524622/"
+    },
+    {
+      "name": "Colab Platforms",
+      "code": "542866",
+      "url": "https://www.screener.in/company/542866/consolidated/"
+    },
+    {
+      "name": "Flywings Simula.",
+      "code": "FWSTC",
+      "url": "https://www.screener.in/company/FWSTC/"
+    },
+    {
+      "name": "Hirect",
+      "code": "HIRECT",
+      "url": "https://www.screener.in/company/HIRECT/consolidated/"
+    },
+    {
+      "name": "Piccadily Agro",
+      "code": "PICCADIL",
+      "url": "https://www.screener.in/company/PICCADIL/consolidated/"
+    },
+    {
+      "name": "P S Raj Steels",
+      "code": "PSRAJ",
+      "url": "https://www.screener.in/company/PSRAJ/"
+    },
+    {
+      "name": "Crystal Crop",
+      "code": "CRYSTALCP",
+      "url": "https://www.screener.in/company/CRYSTALCP/consolidated/"
+    },
+    {
+      "name": "TruAlt Bioenergy",
+      "code": "TRUALT",
+      "url": "https://www.screener.in/company/TRUALT/consolidated/"
+    },
+    {
+      "name": "Ritco Logistics",
+      "code": "RITCO",
+      "url": "https://www.screener.in/company/RITCO/consolidated/"
+    },
+    {
+      "name": "Godavari Bioref.",
+      "code": "GODAVARIB",
+      "url": "https://www.screener.in/company/GODAVARIB/consolidated/"
+    },
+    {
+      "name": "SEPC",
+      "code": "SEPC",
+      "url": "https://www.screener.in/company/SEPC/consolidated/"
+    },
+    {
+      "name": "Exxaro Tiles",
+      "code": "EXXARO",
+      "url": "https://www.screener.in/company/EXXARO/consolidated/"
+    },
+    {
+      "name": "Asian Granito",
+      "code": "ASIANTILES",
+      "url": "https://www.screener.in/company/ASIANTILES/consolidated/"
+    },
+    {
+      "name": "Arvaya Healthcare",
+      "code": "524723",
+      "url": "https://www.screener.in/company/524723/consolidated/"
+    },
+    {
+      "name": "Vikas Ecotech",
+      "code": "VIKASECO",
+      "url": "https://www.screener.in/company/VIKASECO/consolidated/"
+    },
+    {
+      "name": "Rajesh Exports",
+      "code": "RAJESHEXPO",
+      "url": "https://www.screener.in/company/RAJESHEXPO/consolidated/"
+    },
+    {
+      "name": "Veritas (India)",
+      "code": "512229",
+      "url": "https://www.screener.in/company/512229/consolidated/"
+    },
+    {
+      "name": "Swan Defence",
+      "code": "SWANDEF",
+      "url": "https://www.screener.in/company/SWANDEF/consolidated/"
+    },
+    {
+      "name": "RRP Defense",
+      "code": "530929",
+      "url": "https://www.screener.in/company/530929/"
+    },
+    {
+      "name": "RRPSemiconductor",
+      "code": "504346",
+      "url": "https://www.screener.in/company/504346/"
+    },
+    {
+      "name": "Axentra Corp",
+      "code": "511634",
+      "url": "https://www.screener.in/company/511634/consolidated/"
+    }
+  ]
+}

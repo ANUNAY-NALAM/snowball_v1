@@ -1,0 +1,3183 @@
+{
+  "totalStocksAnalyzed": 1628,
+  "matchedStockCount": 1563,
+  "unmatchedStockCount": 65,
+  "unmatchedStocks": [
+    {
+      "name": "Dove Soft",
+      "code": "544975",
+      "score": 17.73
+    },
+    {
+      "name": "Paluck Technol.",
+      "code": "544897",
+      "score": 14.54
+    },
+    {
+      "name": "Qualiance International",
+      "code": "QUALIANCE",
+      "score": 10.99
+    },
+    {
+      "name": "Raksan Transformers",
+      "code": "544924",
+      "score": 10.99
+    },
+    {
+      "name": "Manika Plastech",
+      "code": "MANIKA",
+      "score": 9.22
+    },
+    {
+      "name": "Fly-Hi Maritime",
+      "code": "544904",
+      "score": 8.87
+    },
+    {
+      "name": "Adroit Industries",
+      "code": "ADROITIND",
+      "score": 8.51
+    },
+    {
+      "name": "GSPL Transmission",
+      "code": "GSPLTRANS",
+      "score": 8.51
+    },
+    {
+      "name": "SRIT India",
+      "code": "SRIT",
+      "score": 8.51
+    },
+    {
+      "name": "Apana Logistics",
+      "code": "544910",
+      "score": 7.45
+    },
+    {
+      "name": "ABC Industries India",
+      "code": "ABCIND",
+      "score": 7.09
+    },
+    {
+      "name": "ESDS Software",
+      "code": "ESDS",
+      "score": 7.09
+    },
+    {
+      "name": "Sahaj Digital",
+      "code": "507968",
+      "score": 7.09
+    },
+    {
+      "name": "Acme India",
+      "code": "544981",
+      "score": 5.67
+    },
+    {
+      "name": "EverestIMS Tech.",
+      "code": "544979",
+      "score": 5.67
+    },
+    {
+      "name": "Himalayan Solar",
+      "code": "HIMALAYAN",
+      "score": 5.67
+    },
+    {
+      "name": "Kwick Forensic",
+      "code": "544895",
+      "score": 5.67
+    },
+    {
+      "name": "Vishal Nirmiti",
+      "code": "VNL",
+      "score": 5.67
+    },
+    {
+      "name": "Century Business",
+      "code": "544928",
+      "score": 5.32
+    },
+    {
+      "name": "Crystal Crop",
+      "code": "CRYSTALCP",
+      "score": 5.32
+    },
+    {
+      "name": "GenXAI Analytics",
+      "code": "GENXAI",
+      "score": 5.32
+    },
+    {
+      "name": "Liqvd Digital",
+      "code": "544946",
+      "score": 5.32
+    },
+    {
+      "name": "Panchatv Bharat",
+      "code": "544926",
+      "score": 5.32
+    },
+    {
+      "name": "Pecos Hotels",
+      "code": "539273",
+      "score": 5.32
+    },
+    {
+      "name": "Phychem Technologies",
+      "code": "544902",
+      "score": 5.32
+    },
+    {
+      "name": "S. K. Offset",
+      "code": "544947",
+      "score": 5.32
+    },
+    {
+      "name": "Vama Wovenfab",
+      "code": "544931",
+      "score": 5.32
+    },
+    {
+      "name": "LCC Projects",
+      "code": "LCCPROJECT",
+      "score": 4.96
+    },
+    {
+      "name": "Robokidz Eduventures",
+      "code": "544940",
+      "score": 4.96
+    },
+    {
+      "name": "AceVector",
+      "code": "ACEVECTOR",
+      "score": 3.55
+    },
+    {
+      "name": "Advance Multi.",
+      "code": "526331",
+      "score": 3.55
+    },
+    {
+      "name": "Agastya Energy",
+      "code": "AGASTYAEN",
+      "score": 3.55
+    },
+    {
+      "name": "BLS Polymers",
+      "code": "BLSPOLY",
+      "score": 3.55
+    },
+    {
+      "name": "Bajaj Nivesh",
+      "code": "BAJAJNIV",
+      "score": 3.55
+    },
+    {
+      "name": "Diksat Transworl",
+      "code": "540151",
+      "score": 3.55
+    },
+    {
+      "name": "EAAA India",
+      "code": "EDELALTS",
+      "score": 3.55
+    },
+    {
+      "name": "Evonile Pharma",
+      "code": "EVONILE",
+      "score": 3.55
+    },
+    {
+      "name": "Fusion CX Ltd",
+      "code": "FUSIONCX",
+      "score": 3.55
+    },
+    {
+      "name": "HD Fire Protect",
+      "code": "HDFIRE",
+      "score": 3.55
+    },
+    {
+      "name": "HEG Advanced Materials",
+      "code": "HEGAM",
+      "score": 3.55
+    },
+    {
+      "name": "ICICI Life Insurance",
+      "code": "ICICILIFE",
+      "score": 3.55
+    },
+    {
+      "name": "International Gemological",
+      "code": "IGIL",
+      "score": 3.55
+    },
+    {
+      "name": "J.K. Shah Commerce Education",
+      "code": "JKSHAH",
+      "score": 3.55
+    },
+    {
+      "name": "Kanohar Elect.",
+      "code": "KANOHAR",
+      "score": 3.55
+    },
+    {
+      "name": "Karamtara Engg.",
+      "code": "KARAMTARA",
+      "score": 3.55
+    },
+    {
+      "name": "Lumino Inds",
+      "code": "LUMINO",
+      "score": 3.55
+    },
+    {
+      "name": "M. K. Sons Fine",
+      "code": "MKJEWELS",
+      "score": 3.55
+    },
+    {
+      "name": "MRO-TEK Networks",
+      "code": "MROTEK",
+      "score": 3.55
+    },
+    {
+      "name": "P. B. Films",
+      "code": "539352",
+      "score": 3.55
+    },
+    {
+      "name": "PNC Media",
+      "code": "PNC",
+      "score": 3.55
+    },
+    {
+      "name": "Paras Healthcare",
+      "code": "PARASHLTH",
+      "score": 3.55
+    },
+    {
+      "name": "Prasol Chemicals",
+      "code": "PRASOLCHEM",
+      "score": 3.55
+    },
+    {
+      "name": "Priority Jewels",
+      "code": "PRIORITY",
+      "score": 3.55
+    },
+    {
+      "name": "Quanto Agroworld",
+      "code": "544932",
+      "score": 3.55
+    },
+    {
+      "name": "Ravita Engineering",
+      "code": "RAVITA",
+      "score": 3.55
+    },
+    {
+      "name": "Rentomojo",
+      "code": "RENTOMOJO",
+      "score": 3.55
+    },
+    {
+      "name": "SBI Funds Management",
+      "code": "SBIFUNDS",
+      "score": 3.55
+    },
+    {
+      "name": "SS Retail",
+      "code": "SSRETAIL",
+      "score": 3.55
+    },
+    {
+      "name": "Shakti Polytarp",
+      "code": "544933",
+      "score": 3.55
+    },
+    {
+      "name": "Shree Marutinandan Industries",
+      "code": "544083",
+      "score": 3.55
+    },
+    {
+      "name": "Shukra Medtech",
+      "code": "SHUKRAMED",
+      "score": 3.55
+    },
+    {
+      "name": "Signature Green",
+      "code": "507663",
+      "score": 3.55
+    },
+    {
+      "name": "Vaibhav Vyapaar",
+      "code": "LOANFRONT",
+      "score": 3.55
+    },
+    {
+      "name": "Varmora Granito",
+      "code": "VARMORA",
+      "score": 3.55
+    },
+    {
+      "name": "Vinod Texworld",
+      "code": "VINOD",
+      "score": 3.55
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Industrial Products",
+      "universeSize": 508,
+      "coveredCount": 160,
+      "coveragePercent": 31.5,
+      "topStocks": [
+        {
+          "name": "Parmeshwar Metal",
+          "code": "544330",
+          "score": 30.14
+        },
+        {
+          "name": "Borosil Renew.",
+          "code": "BORORENEW",
+          "score": 26.24
+        },
+        {
+          "name": "Hariom Pipe",
+          "code": "HARIOMPIPE",
+          "score": 18.44
+        },
+        {
+          "name": "V-Marc India",
+          "code": "VMARCIND",
+          "score": 14.89
+        },
+        {
+          "name": "Shetron",
+          "code": "526137",
+          "score": 14.18
+        },
+        {
+          "name": "B&B Triplewall",
+          "code": "BBTCL",
+          "score": 12.77
+        },
+        {
+          "name": "Rajputana Indu.",
+          "code": "RAJINDLTD",
+          "score": 12.77
+        },
+        {
+          "name": "Taparia Tools",
+          "code": "505685",
+          "score": 12.41
+        },
+        {
+          "name": "Mallcom (India)",
+          "code": "MALLCOM",
+          "score": 12.06
+        },
+        {
+          "name": "Advance Techno.",
+          "code": "544843",
+          "score": 10.64
+        }
+      ]
+    },
+    {
+      "sector": "Finance",
+      "universeSize": 517,
+      "coveredCount": 115,
+      "coveragePercent": 22.24,
+      "topStocks": [
+        {
+          "name": "BF Investment",
+          "code": "BFINVEST",
+          "score": 12.41
+        },
+        {
+          "name": "SIL Investments",
+          "code": "SILINV",
+          "score": 12.41
+        },
+        {
+          "name": "Sera Investments",
+          "code": "512399",
+          "score": 10.64
+        },
+        {
+          "name": "Indl. Inv. Trust",
+          "code": "IITL",
+          "score": 9.22
+        },
+        {
+          "name": "Last Mile Enter.",
+          "code": "526961",
+          "score": 9.22
+        },
+        {
+          "name": "BLB",
+          "code": "BLBLIMITED",
+          "score": 8.87
+        },
+        {
+          "name": "Nexome Cap. Mkt.",
+          "code": "508905",
+          "score": 8.87
+        },
+        {
+          "name": "SHRI NIWAS L& F.",
+          "code": "538897",
+          "score": 8.87
+        },
+        {
+          "name": "Naperol Invest.",
+          "code": "500298",
+          "score": 8.51
+        },
+        {
+          "name": "Oswal Green Tech",
+          "code": "OSWALGREEN",
+          "score": 8.51
+        }
+      ]
+    },
+    {
+      "sector": "Textiles & Apparels",
+      "universeSize": 343,
+      "coveredCount": 87,
+      "coveragePercent": 25.36,
+      "topStocks": [
+        {
+          "name": "Gravity (India)",
+          "code": "532015",
+          "score": 21.63
+        },
+        {
+          "name": "Harikanta Overseas",
+          "code": "544769",
+          "score": 19.5
+        },
+        {
+          "name": "Bizotic Commer.",
+          "code": "543926",
+          "score": 16.31
+        },
+        {
+          "name": "R&B Denims",
+          "code": "RNBDENIMS",
+          "score": 16.31
+        },
+        {
+          "name": "Dollar Industrie",
+          "code": "DOLLAR",
+          "score": 10.64
+        },
+        {
+          "name": "Page Industries",
+          "code": "PAGEIND",
+          "score": 10.64
+        },
+        {
+          "name": "Rajapalayam Mill",
+          "code": "RAJPALAYAM",
+          "score": 10.64
+        },
+        {
+          "name": "Voith Paper",
+          "code": "VOITHPAPR",
+          "score": 10.64
+        },
+        {
+          "name": "Sri Ramakr. Mill",
+          "code": "521178",
+          "score": 9.57
+        },
+        {
+          "name": "Active Clothing",
+          "code": "541144",
+          "score": 9.22
+        }
+      ]
+    },
+    {
+      "sector": "Consumer Durables",
+      "universeSize": 285,
+      "coveredCount": 86,
+      "coveragePercent": 30.18,
+      "topStocks": [
+        {
+          "name": "Greenply Industr",
+          "code": "GREENPLY",
+          "score": 12.77
+        },
+        {
+          "name": "Kajaria Ceramics",
+          "code": "KAJARIACER",
+          "score": 10.64
+        },
+        {
+          "name": "Kalyan Jewellers",
+          "code": "KALYANKJIL",
+          "score": 10.64
+        },
+        {
+          "name": "SMR Jewels",
+          "code": "544774",
+          "score": 10.28
+        },
+        {
+          "name": "Rajesh Exports",
+          "code": "RAJESHEXPO",
+          "score": 8.87
+        },
+        {
+          "name": "Vaibhav Global",
+          "code": "VAIBHAVGBL",
+          "score": 8.51
+        },
+        {
+          "name": "Airo Lam",
+          "code": "AIROLAM",
+          "score": 7.09
+        },
+        {
+          "name": "Carysil",
+          "code": "CARYSIL",
+          "score": 7.09
+        },
+        {
+          "name": "Clay Craft India",
+          "code": "CLAYCRAFT",
+          "score": 7.09
+        },
+        {
+          "name": "Mayur Uniquoters",
+          "code": "MAYURUNIQ",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Commercial Services & Supplies",
+      "universeSize": 384,
+      "coveredCount": 78,
+      "coveragePercent": 20.31,
+      "topStocks": [
+        {
+          "name": "Team Lease Serv.",
+          "code": "TEAMLEASE",
+          "score": 19.15
+        },
+        {
+          "name": "Dynamic Services",
+          "code": "DYNAMIC",
+          "score": 15.96
+        },
+        {
+          "name": "Esaar (India)",
+          "code": "531502",
+          "score": 15.96
+        },
+        {
+          "name": "Alldigi Tech",
+          "code": "ALLDIGI",
+          "score": 14.18
+        },
+        {
+          "name": "Coral India Fin.",
+          "code": "CORALFINAC",
+          "score": 13.83
+        },
+        {
+          "name": "Positron Energy",
+          "code": "POSITRON",
+          "score": 12.77
+        },
+        {
+          "name": "Anlon Tech",
+          "code": "ANLON",
+          "score": 10.64
+        },
+        {
+          "name": "Service Care Ltd",
+          "code": "SERVICE",
+          "score": 10.64
+        },
+        {
+          "name": "Signet Industrie",
+          "code": "SIGIND",
+          "score": 10.64
+        },
+        {
+          "name": "Lords Mark Industries",
+          "code": "501261",
+          "score": 9.22
+        }
+      ]
+    },
+    {
+      "sector": "Chemicals & Petrochemicals",
+      "universeSize": 269,
+      "coveredCount": 77,
+      "coveragePercent": 28.62,
+      "topStocks": [
+        {
+          "name": "Dynemic Products",
+          "code": "DYNPRO",
+          "score": 14.18
+        },
+        {
+          "name": "Atul",
+          "code": "ATUL",
+          "score": 10.64
+        },
+        {
+          "name": "Jyoti Resins",
+          "code": "JYOTIRES",
+          "score": 10.64
+        },
+        {
+          "name": "Manali Petrochem",
+          "code": "MANALIPETC",
+          "score": 10.64
+        },
+        {
+          "name": "Resonance Speci.",
+          "code": "524218",
+          "score": 10.64
+        },
+        {
+          "name": "A-1",
+          "code": "542012",
+          "score": 9.22
+        },
+        {
+          "name": "Genus Prime",
+          "code": "532425",
+          "score": 9.22
+        },
+        {
+          "name": "Sh. Hari Chem.",
+          "code": "524336",
+          "score": 8.87
+        },
+        {
+          "name": "Narmada Gelatine",
+          "code": "526739",
+          "score": 7.45
+        },
+        {
+          "name": "Galaxy Surfact.",
+          "code": "GALAXYSURF",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Auto Components",
+      "universeSize": 175,
+      "coveredCount": 70,
+      "coveragePercent": 40.0,
+      "topStocks": [
+        {
+          "name": "Omax Autos",
+          "code": "OMAXAUTO",
+          "score": 21.99
+        },
+        {
+          "name": "Auto.Corp.of Goa",
+          "code": "ACGL",
+          "score": 14.89
+        },
+        {
+          "name": "Frontier Springs",
+          "code": "FRONTSP",
+          "score": 10.64
+        },
+        {
+          "name": "Hindustan Hardy",
+          "code": "505893",
+          "score": 10.64
+        },
+        {
+          "name": "Jamna Auto Inds.",
+          "code": "JAMNAAUTO",
+          "score": 10.64
+        },
+        {
+          "name": "Jay Ushin",
+          "code": "513252",
+          "score": 10.64
+        },
+        {
+          "name": "Automotive Stamp",
+          "code": "ASAL",
+          "score": 9.22
+        },
+        {
+          "name": "Fiem Industries",
+          "code": "FIEMIND",
+          "score": 7.8
+        },
+        {
+          "name": "Craftsman Auto",
+          "code": "CRAFTSMAN",
+          "score": 7.09
+        },
+        {
+          "name": "Divgi Torq",
+          "code": "DIVGIITTS",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Pharmaceuticals & Biotechnology",
+      "universeSize": 224,
+      "coveredCount": 68,
+      "coveragePercent": 30.36,
+      "topStocks": [
+        {
+          "name": "Syschem (India)",
+          "code": "531173",
+          "score": 15.6
+        },
+        {
+          "name": "Advanced Enzyme",
+          "code": "ADVENZYMES",
+          "score": 10.64
+        },
+        {
+          "name": "Amrutanjan Healt",
+          "code": "AMRUTANJAN",
+          "score": 10.64
+        },
+        {
+          "name": "Kwality Pharma",
+          "code": "KPL",
+          "score": 10.64
+        },
+        {
+          "name": "Marksans Pharma",
+          "code": "MARKSANS",
+          "score": 9.22
+        },
+        {
+          "name": "SPARC",
+          "code": "SPARC",
+          "score": 8.87
+        },
+        {
+          "name": "Ajanta Pharma",
+          "code": "AJANTPHARM",
+          "score": 7.09
+        },
+        {
+          "name": "Alembic Pharma",
+          "code": "APLLTD",
+          "score": 7.09
+        },
+        {
+          "name": "Anthem Bioscienc",
+          "code": "ANTHEM",
+          "score": 7.09
+        },
+        {
+          "name": "Bliss GVS Pharma",
+          "code": "BLISSGVS",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "IT - Software",
+      "universeSize": 165,
+      "coveredCount": 54,
+      "coveragePercent": 32.73,
+      "topStocks": [
+        {
+          "name": "Systango Tech",
+          "code": "SYSTANGO",
+          "score": 13.83
+        },
+        {
+          "name": "LTM",
+          "code": "LTM",
+          "score": 10.64
+        },
+        {
+          "name": "Mastek",
+          "code": "MASTEK",
+          "score": 10.64
+        },
+        {
+          "name": "DRC Systems",
+          "code": "DRCSYSTEMS",
+          "score": 10.28
+        },
+        {
+          "name": "InfoBeans Tech.",
+          "code": "INFOBEAN",
+          "score": 9.22
+        },
+        {
+          "name": "Latent View",
+          "code": "LATENTVIEW",
+          "score": 9.22
+        },
+        {
+          "name": "B2B Soft.Tech.",
+          "code": "531268",
+          "score": 8.87
+        },
+        {
+          "name": "Methodhub Software",
+          "code": "544637",
+          "score": 8.87
+        },
+        {
+          "name": "Ceinsys Tech",
+          "code": "CEINSYS",
+          "score": 8.51
+        },
+        {
+          "name": "Mindteck (India)",
+          "code": "MINDTECK",
+          "score": 8.51
+        }
+      ]
+    },
+    {
+      "sector": "Agricultural Food & other Products",
+      "universeSize": 191,
+      "coveredCount": 51,
+      "coveragePercent": 26.7,
+      "topStocks": [
+        {
+          "name": "Gulshan Polyols",
+          "code": "GULPOLY",
+          "score": 21.99
+        },
+        {
+          "name": "Gokul Agro",
+          "code": "GOKULAGRO",
+          "score": 18.44
+        },
+        {
+          "name": "Modi Naturals",
+          "code": "MODINATUR",
+          "score": 16.31
+        },
+        {
+          "name": "CIAN Agro",
+          "code": "519477",
+          "score": 12.06
+        },
+        {
+          "name": "Indian Sucrose",
+          "code": "500319",
+          "score": 10.64
+        },
+        {
+          "name": "Shri Venkatesh",
+          "code": "543373",
+          "score": 10.64
+        },
+        {
+          "name": "Ambar Protein",
+          "code": "519471",
+          "score": 7.09
+        },
+        {
+          "name": "Ponni Sug.Erode",
+          "code": "PONNIERODE",
+          "score": 7.09
+        },
+        {
+          "name": "Shreeji Global",
+          "code": "SHETHJI",
+          "score": 7.09
+        },
+        {
+          "name": "Upsurge Seeds",
+          "code": "USASEEDS",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Construction",
+      "universeSize": 178,
+      "coveredCount": 48,
+      "coveragePercent": 26.97,
+      "topStocks": [
+        {
+          "name": "Garuda Cons",
+          "code": "GARUDA",
+          "score": 23.05
+        },
+        {
+          "name": "Univastu India",
+          "code": "UNIVASTU",
+          "score": 14.18
+        },
+        {
+          "name": "B.R.Goyal Infra.",
+          "code": "544335",
+          "score": 12.77
+        },
+        {
+          "name": "PNC Infratech",
+          "code": "PNCINFRA",
+          "score": 12.77
+        },
+        {
+          "name": "Brahmaputra Inf.",
+          "code": "BRAHMINFRA",
+          "score": 12.41
+        },
+        {
+          "name": "HEC Infra Proj.",
+          "code": "HECPROJECT",
+          "score": 12.41
+        },
+        {
+          "name": "GK Energy",
+          "code": "GKENERGY",
+          "score": 10.28
+        },
+        {
+          "name": "Safety Controls",
+          "code": "544746",
+          "score": 8.87
+        },
+        {
+          "name": "KCL Infra",
+          "code": "531784",
+          "score": 7.09
+        },
+        {
+          "name": "Haz.Multi Proj.",
+          "code": "HAZOOR",
+          "score": 5.67
+        }
+      ]
+    },
+    {
+      "sector": "Electrical Equipment",
+      "universeSize": 128,
+      "coveredCount": 47,
+      "coveragePercent": 36.72,
+      "topStocks": [
+        {
+          "name": "Websol Energy",
+          "code": "WEBELSOLAR",
+          "score": 33.69
+        },
+        {
+          "name": "Oriana Power Ltd",
+          "code": "ORIANA",
+          "score": 21.63
+        },
+        {
+          "name": "Transrail Light",
+          "code": "TRANSRAILL",
+          "score": 15.96
+        },
+        {
+          "name": "Ganesh Green",
+          "code": "GGBL",
+          "score": 14.54
+        },
+        {
+          "name": "Emmvee Photovol.",
+          "code": "EMMVEE",
+          "score": 14.18
+        },
+        {
+          "name": "Indo Tech.Trans.",
+          "code": "INDOTECH",
+          "score": 14.18
+        },
+        {
+          "name": "Amba Enterprises",
+          "code": "539196",
+          "score": 10.64
+        },
+        {
+          "name": "Indosolar",
+          "code": "WAAREEINDO",
+          "score": 10.28
+        },
+        {
+          "name": "Apar Inds.",
+          "code": "APARINDS",
+          "score": 7.09
+        },
+        {
+          "name": "Avalon Tech",
+          "code": "AVALON",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Industrial Manufacturing",
+      "universeSize": 191,
+      "coveredCount": 47,
+      "coveragePercent": 24.61,
+      "topStocks": [
+        {
+          "name": "Rapicut Carbides",
+          "code": "500360",
+          "score": 14.18
+        },
+        {
+          "name": "Harish Textile",
+          "code": "542682",
+          "score": 10.99
+        },
+        {
+          "name": "Adisoft Technol.",
+          "code": "ADISOFT",
+          "score": 10.64
+        },
+        {
+          "name": "Gabion Technol.",
+          "code": "544675",
+          "score": 10.64
+        },
+        {
+          "name": "Global Pet Indus",
+          "code": "GLOBALPET",
+          "score": 10.64
+        },
+        {
+          "name": "Spectrum Electr.",
+          "code": "SPECTRUM",
+          "score": 10.64
+        },
+        {
+          "name": "Hariyana Ship",
+          "code": "HRYNSHP",
+          "score": 8.87
+        },
+        {
+          "name": "ATV Projects",
+          "code": "500028",
+          "score": 8.51
+        },
+        {
+          "name": "Aaron Industries",
+          "code": "AARON",
+          "score": 7.09
+        },
+        {
+          "name": "Danlaw Tech.",
+          "code": "532329",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Realty",
+      "universeSize": 186,
+      "coveredCount": 44,
+      "coveragePercent": 23.66,
+      "topStocks": [
+        {
+          "name": "Nila Infrastruct",
+          "code": "NILAINFRA",
+          "score": 19.5
+        },
+        {
+          "name": "Prime Property",
+          "code": "530695",
+          "score": 12.41
+        },
+        {
+          "name": "Atal Realtech",
+          "code": "ATALREAL",
+          "score": 9.22
+        },
+        {
+          "name": "Generic Engineer",
+          "code": "GENCON",
+          "score": 9.22
+        },
+        {
+          "name": "Garnet Construct",
+          "code": "526727",
+          "score": 8.87
+        },
+        {
+          "name": "Tatia Global",
+          "code": "521228",
+          "score": 8.87
+        },
+        {
+          "name": "Vivid Mercantile",
+          "code": "542046",
+          "score": 8.87
+        },
+        {
+          "name": "Ajmera Realty",
+          "code": "AJMERA",
+          "score": 7.09
+        },
+        {
+          "name": "Crane Infra",
+          "code": "538770",
+          "score": 7.09
+        },
+        {
+          "name": "Elpro Internatio",
+          "code": "ELPROINTL",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Food Products",
+      "universeSize": 134,
+      "coveredCount": 37,
+      "coveragePercent": 27.61,
+      "topStocks": [
+        {
+          "name": "The Bombay Burmah",
+          "code": "BBTC",
+          "score": 15.96
+        },
+        {
+          "name": "Manorama Indust.",
+          "code": "MANORAMA",
+          "score": 14.18
+        },
+        {
+          "name": "Adon Agro",
+          "code": "544809",
+          "score": 12.41
+        },
+        {
+          "name": "Ovobel Foods",
+          "code": "530741",
+          "score": 8.87
+        },
+        {
+          "name": "Palash Securi.",
+          "code": "PALASHSECU",
+          "score": 8.87
+        },
+        {
+          "name": "KSE",
+          "code": "KSE",
+          "score": 7.09
+        },
+        {
+          "name": "Milky Mist Dairy",
+          "code": "MILKYMIST",
+          "score": 7.09
+        },
+        {
+          "name": "Sampre Nutrition",
+          "code": "530617",
+          "score": 7.09
+        },
+        {
+          "name": "Shah Foods",
+          "code": "519031",
+          "score": 7.09
+        },
+        {
+          "name": "Vistar Amar",
+          "code": "538565",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Transport Services",
+      "universeSize": 117,
+      "coveredCount": 37,
+      "coveragePercent": 31.62,
+      "topStocks": [
+        {
+          "name": "VRL Logistics",
+          "code": "VRLLOG",
+          "score": 14.18
+        },
+        {
+          "name": "Ecos (India)",
+          "code": "ECOSMOBLTY",
+          "score": 12.06
+        },
+        {
+          "name": "Afcom Holdings",
+          "code": "544224",
+          "score": 10.64
+        },
+        {
+          "name": "Jet Freight",
+          "code": "JETFREIGHT",
+          "score": 7.09
+        },
+        {
+          "name": "Rapid Fleet",
+          "code": "RAPIDFLEET",
+          "score": 7.09
+        },
+        {
+          "name": "Sampark India",
+          "code": "544810",
+          "score": 7.09
+        },
+        {
+          "name": "Sanco Trans",
+          "code": "523116",
+          "score": 7.09
+        },
+        {
+          "name": "Shadowfax Technologies",
+          "code": "SHADOWFAX",
+          "score": 7.09
+        },
+        {
+          "name": "Total Transport",
+          "code": "TOTAL",
+          "score": 7.09
+        },
+        {
+          "name": "Transport Corp.",
+          "code": "TCI",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "IT - Services",
+      "universeSize": 106,
+      "coveredCount": 33,
+      "coveragePercent": 31.13,
+      "topStocks": [
+        {
+          "name": "Affle 3i",
+          "code": "AFFLE",
+          "score": 7.09
+        },
+        {
+          "name": "Avio Smart Market",
+          "code": "ASMS",
+          "score": 7.09
+        },
+        {
+          "name": "Brightcom Group",
+          "code": "BCG",
+          "score": 7.09
+        },
+        {
+          "name": "FCS Software",
+          "code": "FCSSOFT",
+          "score": 7.09
+        },
+        {
+          "name": "Inventurus Knowl",
+          "code": "IKS",
+          "score": 7.09
+        },
+        {
+          "name": "iStreet Network",
+          "code": "524622",
+          "score": 5.32
+        },
+        {
+          "name": "KS Smart Technlogies",
+          "code": "516038",
+          "score": 4.96
+        },
+        {
+          "name": "Vakrangee",
+          "code": "VAKRANGEE",
+          "score": 4.96
+        },
+        {
+          "name": "Zaggle Prepaid",
+          "code": "ZAGGLE",
+          "score": 4.96
+        },
+        {
+          "name": "Airan",
+          "code": "AIRAN",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Retailing",
+      "universeSize": 84,
+      "coveredCount": 33,
+      "coveragePercent": 39.29,
+      "topStocks": [
+        {
+          "name": "Fonebox Retail",
+          "code": "FONEBOX",
+          "score": 17.73
+        },
+        {
+          "name": "Crizac",
+          "code": "CRIZAC",
+          "score": 12.06
+        },
+        {
+          "name": "Shankara Buildpro",
+          "code": "BUILDPRO",
+          "score": 12.06
+        },
+        {
+          "name": "City Pulse Multi",
+          "code": "542727",
+          "score": 9.22
+        },
+        {
+          "name": "Arvind Fashions.",
+          "code": "ARVINDFASN",
+          "score": 8.51
+        },
+        {
+          "name": "V2 Retail",
+          "code": "V2RETAIL",
+          "score": 8.51
+        },
+        {
+          "name": "Aditya Vision",
+          "code": "AVL",
+          "score": 7.09
+        },
+        {
+          "name": "FSN E-Commerce",
+          "code": "NYKAA",
+          "score": 7.09
+        },
+        {
+          "name": "Jay Jalaram Tech",
+          "code": "KORE",
+          "score": 7.09
+        },
+        {
+          "name": "Logica Infoway",
+          "code": "543746",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Healthcare Services",
+      "universeSize": 86,
+      "coveredCount": 27,
+      "coveragePercent": 31.4,
+      "topStocks": [
+        {
+          "name": "KMC Speciality",
+          "code": "KMCSHIL",
+          "score": 16.31
+        },
+        {
+          "name": "Asarfi Hospital",
+          "code": "543943",
+          "score": 12.77
+        },
+        {
+          "name": "Aster DM Quality",
+          "code": "ASTERDM",
+          "score": 10.64
+        },
+        {
+          "name": "Kovai Medical",
+          "code": "KOVAI",
+          "score": 7.09
+        },
+        {
+          "name": "Krsnaa Diagnost.",
+          "code": "KRSNAA",
+          "score": 7.09
+        },
+        {
+          "name": "Nephrocare Health Services",
+          "code": "NEPHROPLUS",
+          "score": 7.09
+        },
+        {
+          "name": "Thyrocare Tech.",
+          "code": "THYROCARE",
+          "score": 7.09
+        },
+        {
+          "name": "Hannah Joseph",
+          "code": "544687",
+          "score": 5.67
+        },
+        {
+          "name": "Take",
+          "code": "TAKE",
+          "score": 5.67
+        },
+        {
+          "name": "Abate As Indust",
+          "code": "531658",
+          "score": 4.96
+        }
+      ]
+    },
+    {
+      "sector": "Leisure Services",
+      "universeSize": 120,
+      "coveredCount": 26,
+      "coveragePercent": 21.67,
+      "topStocks": [
+        {
+          "name": "BLS Internat.",
+          "code": "BLS",
+          "score": 17.73
+        },
+        {
+          "name": "Jeena Sikho",
+          "code": "JSLL",
+          "score": 14.89
+        },
+        {
+          "name": "Travel Food",
+          "code": "TRAVELFOOD",
+          "score": 10.64
+        },
+        {
+          "name": "Robust Hotels",
+          "code": "RHL",
+          "score": 9.22
+        },
+        {
+          "name": "Gourmet Gateway",
+          "code": "506134",
+          "score": 8.51
+        },
+        {
+          "name": "Sanghvi Brands",
+          "code": "540782",
+          "score": 7.45
+        },
+        {
+          "name": "I R C T C",
+          "code": "IRCTC",
+          "score": 7.09
+        },
+        {
+          "name": "Restaurant Brand",
+          "code": "RBA",
+          "score": 7.09
+        },
+        {
+          "name": "Speciality Rest.",
+          "code": "SPECIALITY",
+          "score": 5.67
+        },
+        {
+          "name": "Advent Hotels",
+          "code": "ADVENTHTL",
+          "score": 4.96
+        }
+      ]
+    },
+    {
+      "sector": "Fertilizers & Agrochemicals",
+      "universeSize": 60,
+      "coveredCount": 22,
+      "coveragePercent": 36.67,
+      "topStocks": [
+        {
+          "name": "Chambal Fert.",
+          "code": "CHAMBLFERT",
+          "score": 10.64
+        },
+        {
+          "name": "Punjab Chemicals",
+          "code": "PUNJABCHEM",
+          "score": 10.64
+        },
+        {
+          "name": "Sharda Cropchem",
+          "code": "SHARDACROP",
+          "score": 10.64
+        },
+        {
+          "name": "G S F C",
+          "code": "GSFC",
+          "score": 7.09
+        },
+        {
+          "name": "Zuari Agro Chem.",
+          "code": "ZUARI",
+          "score": 7.09
+        },
+        {
+          "name": "S P I C",
+          "code": "SPIC",
+          "score": 5.32
+        },
+        {
+          "name": "Best Agrolife",
+          "code": "BESTAGRO",
+          "score": 4.96
+        },
+        {
+          "name": "NACL Industries",
+          "code": "NACLIND",
+          "score": 4.96
+        },
+        {
+          "name": "Sumitomo Chemi.",
+          "code": "SUMICHEM",
+          "score": 4.96
+        },
+        {
+          "name": "Anya Polytech &",
+          "code": "ANYA",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Capital Markets",
+      "universeSize": 72,
+      "coveredCount": 18,
+      "coveragePercent": 25.0,
+      "topStocks": [
+        {
+          "name": "Anand Rathi Shar",
+          "code": "ARSSBL",
+          "score": 7.09
+        },
+        {
+          "name": "Indbank Merchant",
+          "code": "INDBANK",
+          "score": 7.09
+        },
+        {
+          "name": "Interactive Fin",
+          "code": "539692",
+          "score": 7.09
+        },
+        {
+          "name": "Dolat Algotech",
+          "code": "DOLATALGO",
+          "score": 5.32
+        },
+        {
+          "name": "Quest Capital",
+          "code": "500069",
+          "score": 5.32
+        },
+        {
+          "name": "Almondz Global",
+          "code": "ALMONDZ",
+          "score": 3.55
+        },
+        {
+          "name": "Anand Rathi Wea.",
+          "code": "ANANDRATHI",
+          "score": 3.55
+        },
+        {
+          "name": "Arihant Capital",
+          "code": "ARIHANTCAP",
+          "score": 3.55
+        },
+        {
+          "name": "Beacon Trust.",
+          "code": "BEACON",
+          "score": 3.55
+        },
+        {
+          "name": "Cams Services",
+          "code": "CAMS",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Cement & Cement Products",
+      "universeSize": 42,
+      "coveredCount": 17,
+      "coveragePercent": 40.48,
+      "topStocks": [
+        {
+          "name": "Birla Corpn.",
+          "code": "BIRLACORPN",
+          "score": 9.22
+        },
+        {
+          "name": "Visaka Industrie",
+          "code": "VISAKAIND",
+          "score": 9.22
+        },
+        {
+          "name": "Heidelberg Cem.",
+          "code": "HEIDELBERG",
+          "score": 7.09
+        },
+        {
+          "name": "Anjani Portland",
+          "code": "APCL",
+          "score": 4.96
+        },
+        {
+          "name": "Saurashtra Cem.",
+          "code": "SAURASHCEM",
+          "score": 4.96
+        },
+        {
+          "name": "Shiva Cement",
+          "code": "SHIVACEM",
+          "score": 4.96
+        },
+        {
+          "name": "Shri Keshav",
+          "code": "SKCIL",
+          "score": 4.96
+        },
+        {
+          "name": "ACC",
+          "code": "ACC",
+          "score": 3.55
+        },
+        {
+          "name": "Andhra Cements",
+          "code": "ACL",
+          "score": 3.55
+        },
+        {
+          "name": "Dalmia BharatLtd",
+          "code": "DALBHARAT",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Power",
+      "universeSize": 49,
+      "coveredCount": 16,
+      "coveragePercent": 32.65,
+      "topStocks": [
+        {
+          "name": "Orient Green",
+          "code": "GREENPOWER",
+          "score": 7.09
+        },
+        {
+          "name": "PTC India",
+          "code": "PTC",
+          "score": 7.09
+        },
+        {
+          "name": "K.P. Energy",
+          "code": "KPEL",
+          "score": 5.67
+        },
+        {
+          "name": "GVK Power Infra.",
+          "code": "GVKPIL",
+          "score": 4.96
+        },
+        {
+          "name": "Waaree Tech.",
+          "code": "539337",
+          "score": 4.96
+        },
+        {
+          "name": "Adani Green",
+          "code": "ADANIGREEN",
+          "score": 3.55
+        },
+        {
+          "name": "CESC",
+          "code": "CESC",
+          "score": 3.55
+        },
+        {
+          "name": "Indowind Energy",
+          "code": "INDOWIND",
+          "score": 3.55
+        },
+        {
+          "name": "JP Power Ven.",
+          "code": "JPPOWER",
+          "score": 3.55
+        },
+        {
+          "name": "NLC India",
+          "code": "NLCINDIA",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Entertainment",
+      "universeSize": 79,
+      "coveredCount": 15,
+      "coveragePercent": 18.99,
+      "topStocks": [
+        {
+          "name": "Ent.Network",
+          "code": "ENIL",
+          "score": 8.51
+        },
+        {
+          "name": "Gretex Industrie",
+          "code": "GRETEX",
+          "score": 7.09
+        },
+        {
+          "name": "UFO Moviez",
+          "code": "UFO",
+          "score": 7.09
+        },
+        {
+          "name": "Digikore Studios",
+          "code": "DIGIKORE",
+          "score": 5.32
+        },
+        {
+          "name": "Zee Entertainmen",
+          "code": "ZEEL",
+          "score": 4.96
+        },
+        {
+          "name": "Alan Scott Ente.",
+          "code": "539115",
+          "score": 3.55
+        },
+        {
+          "name": "BGIL Films & Tec",
+          "code": "511664",
+          "score": 3.55
+        },
+        {
+          "name": "Den Networks",
+          "code": "DEN",
+          "score": 3.55
+        },
+        {
+          "name": "Hathway Cable",
+          "code": "HATHWAY",
+          "score": 3.55
+        },
+        {
+          "name": "Media Matrix",
+          "code": "MMWL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Non - Ferrous Metals",
+      "universeSize": 31,
+      "coveredCount": 15,
+      "coveragePercent": 48.39,
+      "topStocks": [
+        {
+          "name": "Hindustan Copper",
+          "code": "HINDCOPPER",
+          "score": 19.86
+        },
+        {
+          "name": "Hindustan Zinc",
+          "code": "HINDZINC",
+          "score": 16.31
+        },
+        {
+          "name": "Natl. Aluminium",
+          "code": "NATIONALUM",
+          "score": 14.54
+        },
+        {
+          "name": "Msafe Equipments",
+          "code": "544695",
+          "score": 10.64
+        },
+        {
+          "name": "Jivial Industrie",
+          "code": "544805",
+          "score": 8.87
+        },
+        {
+          "name": "Bhagyanagar Ind",
+          "code": "BHAGYANGR",
+          "score": 7.09
+        },
+        {
+          "name": "Sizemasters Tech",
+          "code": "513496",
+          "score": 5.32
+        },
+        {
+          "name": "Arfin India",
+          "code": "ARFIN",
+          "score": 3.55
+        },
+        {
+          "name": "Augmont Enterpri",
+          "code": "AUGMONT",
+          "score": 3.55
+        },
+        {
+          "name": "Hind Aluminium",
+          "code": "HINDALUMI",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Other Consumer Services",
+      "universeSize": 50,
+      "coveredCount": 15,
+      "coveragePercent": 30.0,
+      "topStocks": [
+        {
+          "name": "Party Cruisers",
+          "code": "PARTYCRUS",
+          "score": 26.6
+        },
+        {
+          "name": "Veranda Learning",
+          "code": "VERANDA",
+          "score": 12.77
+        },
+        {
+          "name": "NIS Management",
+          "code": "544495",
+          "score": 7.09
+        },
+        {
+          "name": "SIS",
+          "code": "SIS",
+          "score": 7.09
+        },
+        {
+          "name": "Flywings Simula.",
+          "code": "FWSTC",
+          "score": 5.32
+        },
+        {
+          "name": "Mopshop Distribution",
+          "code": "544883",
+          "score": 5.32
+        },
+        {
+          "name": "Aptech",
+          "code": "APTECHT",
+          "score": 3.55
+        },
+        {
+          "name": "Asian Warehous.",
+          "code": "543927",
+          "score": 3.55
+        },
+        {
+          "name": "CL Educate",
+          "code": "CLEDUCATE",
+          "score": 3.55
+        },
+        {
+          "name": "Golden Crest",
+          "code": "540062",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Media",
+      "universeSize": 41,
+      "coveredCount": 14,
+      "coveragePercent": 34.15,
+      "topStocks": [
+        {
+          "name": "Cash UR Drive",
+          "code": "CUDML",
+          "score": 10.28
+        },
+        {
+          "name": "Jagran Prakashan",
+          "code": "JAGRAN",
+          "score": 7.09
+        },
+        {
+          "name": "Pramara Promotio",
+          "code": "PRAMARA",
+          "score": 5.67
+        },
+        {
+          "name": "Yaap Digital",
+          "code": "YAAP",
+          "score": 5.67
+        },
+        {
+          "name": "Adcounty Media.",
+          "code": "544435",
+          "score": 5.32
+        },
+        {
+          "name": "Cyber Media Res.",
+          "code": "CMRSL",
+          "score": 5.32
+        },
+        {
+          "name": "D B Corp",
+          "code": "DBCORP",
+          "score": 4.96
+        },
+        {
+          "name": "Digicontent",
+          "code": "DGCONTENT",
+          "score": 4.96
+        },
+        {
+          "name": "R K Swamy",
+          "code": "RKSWAMY",
+          "score": 4.96
+        },
+        {
+          "name": "H T Media",
+          "code": "HTMEDIA",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Automobiles",
+      "universeSize": 28,
+      "coveredCount": 12,
+      "coveragePercent": 42.86,
+      "topStocks": [
+        {
+          "name": "Hero Motocorp",
+          "code": "HEROMOTOCO",
+          "score": 12.77
+        },
+        {
+          "name": "Ebix",
+          "code": "EBIX",
+          "score": 4.96
+        },
+        {
+          "name": "Ather Energy",
+          "code": "ATHERENERG",
+          "score": 3.55
+        },
+        {
+          "name": "Bajaj Auto",
+          "code": "BAJAJ-AUTO",
+          "score": 3.55
+        },
+        {
+          "name": "Bikewo Green",
+          "code": "BIKEWO",
+          "score": 3.55
+        },
+        {
+          "name": "Force Motors",
+          "code": "FORCEMOT",
+          "score": 3.55
+        },
+        {
+          "name": "Hindustan Motors",
+          "code": "500500",
+          "score": 3.55
+        },
+        {
+          "name": "Maruti Suzuki",
+          "code": "MARUTI",
+          "score": 3.55
+        },
+        {
+          "name": "Olectra Greentec",
+          "code": "OLECTRA",
+          "score": 3.55
+        },
+        {
+          "name": "Popular Vehicles",
+          "code": "PVSL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Other Utilities",
+      "universeSize": 27,
+      "coveredCount": 12,
+      "coveragePercent": 44.44,
+      "topStocks": [
+        {
+          "name": "Apex Ecotech",
+          "code": "APEXECO",
+          "score": 17.73
+        },
+        {
+          "name": "Effwa Infra",
+          "code": "EFFWA",
+          "score": 9.22
+        },
+        {
+          "name": "JITF Infra Logis",
+          "code": "JITFINFRA",
+          "score": 8.51
+        },
+        {
+          "name": "Urban Enviro",
+          "code": "URBAN",
+          "score": 8.51
+        },
+        {
+          "name": "Technocraft Ven.",
+          "code": "TECHNOCRAF",
+          "score": 7.09
+        },
+        {
+          "name": "Rajesh Power",
+          "code": "544291",
+          "score": 5.32
+        },
+        {
+          "name": "Antony Waste han",
+          "code": "AWHCL",
+          "score": 4.96
+        },
+        {
+          "name": "Refex Industries",
+          "code": "REFEX",
+          "score": 4.96
+        },
+        {
+          "name": "Eco Recyc.",
+          "code": "ECORECO",
+          "score": 3.55
+        },
+        {
+          "name": "Hi-Green Carbon",
+          "code": "HIGREEN",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Paper, Forest & Jute Products",
+      "universeSize": 62,
+      "coveredCount": 12,
+      "coveragePercent": 19.35,
+      "topStocks": [
+        {
+          "name": "Genus Paper & Bo",
+          "code": "GENUSPAPER",
+          "score": 7.09
+        },
+        {
+          "name": "T N Newsprint",
+          "code": "TNPL",
+          "score": 7.09
+        },
+        {
+          "name": "Emami Paper",
+          "code": "EMAMIPAP",
+          "score": 5.67
+        },
+        {
+          "name": "Orient Paper",
+          "code": "ORIENTPPR",
+          "score": 4.96
+        },
+        {
+          "name": "Shreyans Inds.",
+          "code": "SHREYANIND",
+          "score": 4.96
+        },
+        {
+          "name": "Cheviot Company",
+          "code": "CHEVIOT",
+          "score": 3.55
+        },
+        {
+          "name": "Nath Industries",
+          "code": "502587",
+          "score": 3.55
+        },
+        {
+          "name": "Prabhatam Infra Venture Venture",
+          "code": "531647",
+          "score": 3.55
+        },
+        {
+          "name": "S I Paper Mills",
+          "code": "516108",
+          "score": 3.55
+        },
+        {
+          "name": "Satia Industries",
+          "code": "SATIA",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Banks",
+      "universeSize": 41,
+      "coveredCount": 11,
+      "coveragePercent": 26.83,
+      "topStocks": [
+        {
+          "name": "Suryoday Small",
+          "code": "SURYODAY",
+          "score": 7.09
+        },
+        {
+          "name": "CSB Bank",
+          "code": "CSBBANK",
+          "score": 3.55
+        },
+        {
+          "name": "Central Bank",
+          "code": "CENTRALBK",
+          "score": 3.55
+        },
+        {
+          "name": "HDFC Bank",
+          "code": "HDFCBANK",
+          "score": 3.55
+        },
+        {
+          "name": "I O B",
+          "code": "IOB",
+          "score": 3.55
+        },
+        {
+          "name": "Pun. & Sind Bank",
+          "code": "PSB",
+          "score": 3.55
+        },
+        {
+          "name": "T N Merc. Bank",
+          "code": "TMB",
+          "score": 3.55
+        },
+        {
+          "name": "Ujjivan Small",
+          "code": "UJJIVANSFB",
+          "score": 3.55
+        },
+        {
+          "name": "Utkarsh Small F.",
+          "code": "UTKARSHBNK",
+          "score": 3.55
+        },
+        {
+          "name": "Yes Bank",
+          "code": "YESBANK",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Beverages",
+      "universeSize": 33,
+      "coveredCount": 11,
+      "coveragePercent": 33.33,
+      "topStocks": [
+        {
+          "name": "Shri Gang Indus",
+          "code": "523309",
+          "score": 10.64
+        },
+        {
+          "name": "Globus Spirits",
+          "code": "GLOBUSSPR",
+          "score": 7.09
+        },
+        {
+          "name": "Assoc.Alcohols",
+          "code": "ASALCBR",
+          "score": 5.67
+        },
+        {
+          "name": "Piccadily Agro",
+          "code": "PICCADIL",
+          "score": 5.32
+        },
+        {
+          "name": "Allied Blenders",
+          "code": "ABDL",
+          "score": 3.55
+        },
+        {
+          "name": "BCL Industries",
+          "code": "BCLIND",
+          "score": 3.55
+        },
+        {
+          "name": "Comfort Intech",
+          "code": "COMFINTE",
+          "score": 3.55
+        },
+        {
+          "name": "Cupid Breweries",
+          "code": "512361",
+          "score": 3.55
+        },
+        {
+          "name": "G M Breweries",
+          "code": "GMBREW",
+          "score": 3.55
+        },
+        {
+          "name": "Radico Khaitan",
+          "code": "RADICO",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Ferrous Metals",
+      "universeSize": 36,
+      "coveredCount": 11,
+      "coveragePercent": 30.56,
+      "topStocks": [
+        {
+          "name": "Sandur Manganese",
+          "code": "SANDUMA",
+          "score": 10.64
+        },
+        {
+          "name": "Manaksia Steels",
+          "code": "MANAKSTEEL",
+          "score": 5.67
+        },
+        {
+          "name": "Prakash Industri",
+          "code": "PRAKASH",
+          "score": 4.96
+        },
+        {
+          "name": "Chaman Metallics",
+          "code": "CMNL",
+          "score": 3.55
+        },
+        {
+          "name": "Indsil Hydro",
+          "code": "522165",
+          "score": 3.55
+        },
+        {
+          "name": "JSW Steel",
+          "code": "JSWSTEEL",
+          "score": 3.55
+        },
+        {
+          "name": "Jindal Stain.",
+          "code": "JSL",
+          "score": 3.55
+        },
+        {
+          "name": "NMDC Steel",
+          "code": "NSLNISP",
+          "score": 3.55
+        },
+        {
+          "name": "Sarda Energy",
+          "code": "SARDAEN",
+          "score": 3.55
+        },
+        {
+          "name": "Scan Steels",
+          "code": "SCANSTL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Personal Products",
+      "universeSize": 22,
+      "coveredCount": 10,
+      "coveragePercent": 45.45,
+      "topStocks": [
+        {
+          "name": "Gillette India",
+          "code": "GILLETTE",
+          "score": 10.64
+        },
+        {
+          "name": "H. R. Hygiene",
+          "code": "544848",
+          "score": 10.64
+        },
+        {
+          "name": "Bajaj Consumer",
+          "code": "BAJAJCON",
+          "score": 8.51
+        },
+        {
+          "name": "Dabur India",
+          "code": "DABUR",
+          "score": 7.09
+        },
+        {
+          "name": "P & G Hygiene",
+          "code": "PGHH",
+          "score": 4.96
+        },
+        {
+          "name": "Colgate-Palmoliv",
+          "code": "COLPAL",
+          "score": 3.55
+        },
+        {
+          "name": "Cupid",
+          "code": "CUPID",
+          "score": 3.55
+        },
+        {
+          "name": "Emami",
+          "code": "EMAMILTD",
+          "score": 3.55
+        },
+        {
+          "name": "Honasa Consumer",
+          "code": "HONASA",
+          "score": 3.55
+        },
+        {
+          "name": "Radix Industries",
+          "code": "531412",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Telecom - Services",
+      "universeSize": 28,
+      "coveredCount": 10,
+      "coveragePercent": 35.71,
+      "topStocks": [
+        {
+          "name": "Route Mobile",
+          "code": "ROUTE",
+          "score": 10.64
+        },
+        {
+          "name": "Sar Televenture",
+          "code": "SARTELE",
+          "score": 9.22
+        },
+        {
+          "name": "Suyog Telematics",
+          "code": "SUYOG",
+          "score": 7.09
+        },
+        {
+          "name": "Tata Tele. Mah.",
+          "code": "TTML",
+          "score": 4.96
+        },
+        {
+          "name": "Bharti Airtel",
+          "code": "BHARTIARTL",
+          "score": 3.55
+        },
+        {
+          "name": "Bharti Hexacom",
+          "code": "BHARTIHEXA",
+          "score": 3.55
+        },
+        {
+          "name": "Bondada Engineer",
+          "code": "BONDADA",
+          "score": 3.55
+        },
+        {
+          "name": "HFCL",
+          "code": "HFCL",
+          "score": 3.55
+        },
+        {
+          "name": "Kore Digital",
+          "code": "KDL",
+          "score": 3.55
+        },
+        {
+          "name": "Railtel Corpn.",
+          "code": "RAILTEL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Aerospace & Defense",
+      "universeSize": 33,
+      "coveredCount": 9,
+      "coveragePercent": 27.27,
+      "topStocks": [
+        {
+          "name": "Krishna Defence",
+          "code": "KRISHNADEF",
+          "score": 14.18
+        },
+        {
+          "name": "Techera Enginee.",
+          "code": "TECHERA",
+          "score": 5.67
+        },
+        {
+          "name": "Astra Microwave",
+          "code": "ASTRAMICRO",
+          "score": 3.55
+        },
+        {
+          "name": "Bharat Electron",
+          "code": "BEL",
+          "score": 3.55
+        },
+        {
+          "name": "Cyient DLM",
+          "code": "CYIENTDLM",
+          "score": 3.55
+        },
+        {
+          "name": "Data Pattern",
+          "code": "DATAPATTNS",
+          "score": 3.55
+        },
+        {
+          "name": "Jaykay Enter.",
+          "code": "JAYKAY",
+          "score": 3.55
+        },
+        {
+          "name": "Paras Defence",
+          "code": "PARAS",
+          "score": 3.55
+        },
+        {
+          "name": "Shree Refrigerat",
+          "code": "544458",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Healthcare Equipment & Supplies",
+      "universeSize": 25,
+      "coveredCount": 9,
+      "coveragePercent": 36.0,
+      "topStocks": [
+        {
+          "name": "Fischer Medical",
+          "code": "FISCHER",
+          "score": 12.77
+        },
+        {
+          "name": "GKB Ophthalmics",
+          "code": "GKB",
+          "score": 7.09
+        },
+        {
+          "name": "Prevest Denpro",
+          "code": "543363",
+          "score": 7.09
+        },
+        {
+          "name": "Aprameya Enginee",
+          "code": "APRAMEYA",
+          "score": 5.67
+        },
+        {
+          "name": "Avience Biomedi.",
+          "code": "AVIENCE",
+          "score": 4.96
+        },
+        {
+          "name": "Nureca",
+          "code": "NURECA",
+          "score": 3.55
+        },
+        {
+          "name": "Q-Line Biotech",
+          "code": "QLINE",
+          "score": 3.55
+        },
+        {
+          "name": "QMS Medical",
+          "code": "QMSMEDI",
+          "score": 3.55
+        },
+        {
+          "name": "Tarsons Products",
+          "code": "TARSONS",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Petroleum Products",
+      "universeSize": 23,
+      "coveredCount": 9,
+      "coveragePercent": 39.13,
+      "topStocks": [
+        {
+          "name": "C P C L",
+          "code": "CHENNPETRO",
+          "score": 14.54
+        },
+        {
+          "name": "Gandhar Oil Ref.",
+          "code": "GANDHAR",
+          "score": 14.18
+        },
+        {
+          "name": "Castrol India",
+          "code": "CASTROLIND",
+          "score": 10.64
+        },
+        {
+          "name": "I O C L",
+          "code": "IOC",
+          "score": 7.45
+        },
+        {
+          "name": "Savita Oil Tech",
+          "code": "SOTL",
+          "score": 7.09
+        },
+        {
+          "name": "M R P L",
+          "code": "MRPL",
+          "score": 3.55
+        },
+        {
+          "name": "Reliance Industries",
+          "code": "RELIANCE",
+          "score": 3.55
+        },
+        {
+          "name": "Veedol Corporat",
+          "code": "VEEDOL",
+          "score": 3.55
+        },
+        {
+          "name": "B P C L",
+          "code": "BPCL",
+          "score": 2.13
+        }
+      ]
+    },
+    {
+      "sector": "Metals & Minerals Trading",
+      "universeSize": 14,
+      "coveredCount": 7,
+      "coveragePercent": 50.0,
+      "topStocks": [
+        {
+          "name": "La Tim Metal & I",
+          "code": "505693",
+          "score": 14.18
+        },
+        {
+          "name": "Adani Enterp.",
+          "code": "ADANIENT",
+          "score": 3.55
+        },
+        {
+          "name": "BMW Ventures",
+          "code": "BMWVENTLTD",
+          "score": 3.55
+        },
+        {
+          "name": "Lloyds Enterpris",
+          "code": "LLOYDSENT",
+          "score": 3.55
+        },
+        {
+          "name": "SG Mart",
+          "code": "SGMART",
+          "score": 3.55
+        },
+        {
+          "name": "Starlineps Enter",
+          "code": "540492",
+          "score": 3.55
+        },
+        {
+          "name": "Mangalam World.",
+          "code": "MWL",
+          "score": 2.13
+        }
+      ]
+    },
+    {
+      "sector": "Minerals & Mining",
+      "universeSize": 15,
+      "coveredCount": 7,
+      "coveragePercent": 46.67,
+      "topStocks": [
+        {
+          "name": "NMDC",
+          "code": "NMDC",
+          "score": 8.87
+        },
+        {
+          "name": "Ashapura Minech.",
+          "code": "ASHAPURMIN",
+          "score": 8.51
+        },
+        {
+          "name": "NILE",
+          "code": "NILE",
+          "score": 4.96
+        },
+        {
+          "name": "G M D C",
+          "code": "GMDCLTD",
+          "score": 3.55
+        },
+        {
+          "name": "Goa Carbon",
+          "code": "GOACARBON",
+          "score": 3.55
+        },
+        {
+          "name": "Orissa Minerals",
+          "code": "ORISSAMINE",
+          "score": 3.55
+        },
+        {
+          "name": "Petro Carbon",
+          "code": "PCCL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Oil",
+      "universeSize": 21,
+      "coveredCount": 7,
+      "coveragePercent": 33.33,
+      "topStocks": [
+        {
+          "name": "Teja Engineering",
+          "code": "TEJA",
+          "score": 5.67
+        },
+        {
+          "name": "Antelopus Selan",
+          "code": "ANTELOPUS",
+          "score": 3.55
+        },
+        {
+          "name": "Asian Energy",
+          "code": "ASIANENE",
+          "score": 3.55
+        },
+        {
+          "name": "Deep Industries",
+          "code": "DEEPINDS",
+          "score": 3.55
+        },
+        {
+          "name": "Dolphin Offshore",
+          "code": "DOLPHIN",
+          "score": 3.55
+        },
+        {
+          "name": "Jindal Drilling",
+          "code": "JINDRILL",
+          "score": 3.55
+        },
+        {
+          "name": "O N G C",
+          "code": "ONGC",
+          "score": 2.13
+        }
+      ]
+    },
+    {
+      "sector": "Other Construction Materials",
+      "universeSize": 25,
+      "coveredCount": 7,
+      "coveragePercent": 28.0,
+      "topStocks": [
+        {
+          "name": "Sahyadri Industr",
+          "code": "SAHYADRI",
+          "score": 9.22
+        },
+        {
+          "name": "Arisinfra Solu.",
+          "code": "ARIS",
+          "score": 7.09
+        },
+        {
+          "name": "Nidhi Granites",
+          "code": "512103",
+          "score": 7.09
+        },
+        {
+          "name": "Teamtech Formwork",
+          "code": "TEAMTECH",
+          "score": 7.09
+        },
+        {
+          "name": "Vishnusurya Pro.",
+          "code": "VISHNUINFR",
+          "score": 4.96
+        },
+        {
+          "name": "Ramco Inds.",
+          "code": "RAMCOIND",
+          "score": 3.55
+        },
+        {
+          "name": "Solid Stone Co",
+          "code": "513699",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Transport Infrastructure",
+      "universeSize": 24,
+      "coveredCount": 7,
+      "coveragePercent": 29.17,
+      "topStocks": [
+        {
+          "name": "Guj Pipavav Port",
+          "code": "GPPL",
+          "score": 9.22
+        },
+        {
+          "name": "Dreamfolks Servi",
+          "code": "DREAMFOLKS",
+          "score": 4.96
+        },
+        {
+          "name": "Allcargo Termi",
+          "code": "ATL",
+          "score": 3.55
+        },
+        {
+          "name": "BF Utilities",
+          "code": "BFUTILITIE",
+          "score": 3.55
+        },
+        {
+          "name": "GMR Airports",
+          "code": "GMRAIRPORT",
+          "score": 3.55
+        },
+        {
+          "name": "Noida Tollbridg.",
+          "code": "NOIDATOLL",
+          "score": 3.55
+        },
+        {
+          "name": "Vertis Infra.",
+          "code": "VERTIS",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "IT - Hardware",
+      "universeSize": 28,
+      "coveredCount": 6,
+      "coveragePercent": 21.43,
+      "topStocks": [
+        {
+          "name": "Marushika Tech.",
+          "code": "MARUSHIKA",
+          "score": 12.41
+        },
+        {
+          "name": "Rashi Peripheral",
+          "code": "RPTECH",
+          "score": 10.64
+        },
+        {
+          "name": "B C C Fuba India",
+          "code": "517246",
+          "score": 7.09
+        },
+        {
+          "name": "Bharat Global",
+          "code": "521238",
+          "score": 3.55
+        },
+        {
+          "name": "Control Print",
+          "code": "CONTROLPR",
+          "score": 3.55
+        },
+        {
+          "name": "GNG Electronics",
+          "code": "EBGNG",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Agricultural, Commercial & Construction Vehicles",
+      "universeSize": 16,
+      "coveredCount": 5,
+      "coveragePercent": 31.25,
+      "topStocks": [
+        {
+          "name": "VST Till. Tract.",
+          "code": "VSTTILLERS",
+          "score": 7.09
+        },
+        {
+          "name": "Escorts Kubota",
+          "code": "ESCORTS",
+          "score": 3.55
+        },
+        {
+          "name": "Indo Farm Equip.",
+          "code": "INDOFARM",
+          "score": 3.55
+        },
+        {
+          "name": "Jinkushal Indus.",
+          "code": "JKIPL",
+          "score": 3.55
+        },
+        {
+          "name": "SML Mahindra",
+          "code": "SMLMAH",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Cigarettes & Tobacco Products",
+      "universeSize": 7,
+      "coveredCount": 5,
+      "coveragePercent": 71.43,
+      "topStocks": [
+        {
+          "name": "Godfrey Phillips",
+          "code": "GODFRYPHLP",
+          "score": 7.09
+        },
+        {
+          "name": "VST Industries",
+          "code": "VSTIND",
+          "score": 7.09
+        },
+        {
+          "name": "Elitecon Inter.",
+          "code": "ELITECON",
+          "score": 3.55
+        },
+        {
+          "name": "Raghunath Intl.",
+          "code": "526813",
+          "score": 3.55
+        },
+        {
+          "name": "Shanthala FMCG",
+          "code": "SHANTHALA",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Diversified",
+      "universeSize": 14,
+      "coveredCount": 5,
+      "coveragePercent": 35.71,
+      "topStocks": [
+        {
+          "name": "Swasti Vin. Art",
+          "code": "512257",
+          "score": 10.99
+        },
+        {
+          "name": "Empire Inds.",
+          "code": "EMPIND",
+          "score": 7.09
+        },
+        {
+          "name": "Panth Infinity",
+          "code": "539143",
+          "score": 5.32
+        },
+        {
+          "name": "Balmer Lawrie",
+          "code": "BALMLAWRIE",
+          "score": 3.55
+        },
+        {
+          "name": "Maheshwari Logi.",
+          "code": "MAHESHWARI",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Financial Technology (Fintech)",
+      "universeSize": 13,
+      "coveredCount": 5,
+      "coveragePercent": 38.46,
+      "topStocks": [
+        {
+          "name": "AvenuesAI",
+          "code": "CCAVENUE",
+          "score": 7.09
+        },
+        {
+          "name": "WSFX Global",
+          "code": "511147",
+          "score": 7.09
+        },
+        {
+          "name": "Turtlemint Fintech",
+          "code": "TURTLEMINT",
+          "score": 5.67
+        },
+        {
+          "name": "PB Fintech.",
+          "code": "POLICYBZR",
+          "score": 3.55
+        },
+        {
+          "name": "Seshaasai Tech.",
+          "code": "STYL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Gas",
+      "universeSize": 11,
+      "coveredCount": 5,
+      "coveragePercent": 45.45,
+      "topStocks": [
+        {
+          "name": "Gujarat Energy",
+          "code": "GUJENERGY",
+          "score": 10.64
+        },
+        {
+          "name": "Adani Total Gas",
+          "code": "ATGL",
+          "score": 3.55
+        },
+        {
+          "name": "Aegis Logistics",
+          "code": "AEGISLOG",
+          "score": 3.55
+        },
+        {
+          "name": "Confidence Petro",
+          "code": "CONFIPET",
+          "score": 3.55
+        },
+        {
+          "name": "GAIL (India)",
+          "code": "GAIL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Household Products",
+      "universeSize": 19,
+      "coveredCount": 5,
+      "coveragePercent": 26.32,
+      "topStocks": [
+        {
+          "name": "Pee Cee Cosma",
+          "code": "524136",
+          "score": 10.64
+        },
+        {
+          "name": "Kokuyo Camlin",
+          "code": "KOKUYOCMLN",
+          "score": 7.09
+        },
+        {
+          "name": "Jyothy Labs",
+          "code": "JYOTHYLAB",
+          "score": 3.55
+        },
+        {
+          "name": "Linc",
+          "code": "LINC",
+          "score": 3.55
+        },
+        {
+          "name": "Panasonic Energy",
+          "code": "504093",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Printing & Publication",
+      "universeSize": 10,
+      "coveredCount": 4,
+      "coveragePercent": 40.0,
+      "topStocks": [
+        {
+          "name": "Repro India",
+          "code": "REPRO",
+          "score": 7.09
+        },
+        {
+          "name": "S Chand & Compan",
+          "code": "SCHAND",
+          "score": 7.09
+        },
+        {
+          "name": "MPS",
+          "code": "MPSLTD",
+          "score": 3.55
+        },
+        {
+          "name": "Shakti Press",
+          "code": "526841",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Diversified FMCG",
+      "universeSize": 5,
+      "coveredCount": 3,
+      "coveragePercent": 60.0,
+      "topStocks": [
+        {
+          "name": "Godavari Bioref.",
+          "code": "GODAVARIB",
+          "score": 5.32
+        },
+        {
+          "name": "Hind. Unilever",
+          "code": "HINDUNILVR",
+          "score": 3.55
+        },
+        {
+          "name": "Hindustan Foods",
+          "code": "HNDFDS",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Diversified Metals",
+      "universeSize": 6,
+      "coveredCount": 3,
+      "coveragePercent": 50.0,
+      "topStocks": [
+        {
+          "name": "Ardee Industries",
+          "code": "ARDEE",
+          "score": 5.67
+        },
+        {
+          "name": "Vedanta",
+          "code": "VEDL",
+          "score": 5.32
+        },
+        {
+          "name": "Pondy Oxides",
+          "code": "POCL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Insurance",
+      "universeSize": 13,
+      "coveredCount": 3,
+      "coveragePercent": 23.08,
+      "topStocks": [
+        {
+          "name": "ICICI Lombard",
+          "code": "ICICIGI",
+          "score": 3.55
+        },
+        {
+          "name": "Medi Assist Ser.",
+          "code": "MEDIASSIST",
+          "score": 3.55
+        },
+        {
+          "name": "New India Assura",
+          "code": "NIACL",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Telecom - Equipment & Accessories",
+      "universeSize": 14,
+      "coveredCount": 3,
+      "coveragePercent": 21.43,
+      "topStocks": [
+        {
+          "name": "Valiant Commun.",
+          "code": "526775",
+          "score": 10.64
+        },
+        {
+          "name": "Sterlite Tech.",
+          "code": "STLTECH",
+          "score": 3.55
+        },
+        {
+          "name": "Telogica",
+          "code": "532975",
+          "score": 3.55
+        }
+      ]
+    },
+    {
+      "sector": "Consumable Fuels",
+      "universeSize": 7,
+      "coveredCount": 2,
+      "coveragePercent": 28.57,
+      "topStocks": [
+        {
+          "name": "Anmol India",
+          "code": "ANMOL",
+          "score": 9.22
+        },
+        {
+          "name": "Coal India",
+          "code": "COALINDIA",
+          "score": 7.09
+        }
+      ]
+    },
+    {
+      "sector": "Engineering Services",
+      "universeSize": 2,
+      "coveredCount": 1,
+      "coveragePercent": 50.0,
+      "topStocks": [
+        {
+          "name": "Dredging Corpn.",
+          "code": "DREDGECORP",
+          "score": 4.96
+        }
+      ]
+    }
+  ]
+}

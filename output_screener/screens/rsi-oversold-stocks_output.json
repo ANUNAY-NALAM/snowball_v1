@@ -1,0 +1,283 @@
+{
+  "screenUrl": "https://www.screener.in/screens/985942/rsi-oversold-stocks/",
+  "screenTitle": "RSI - Oversold Stocks",
+  "totalPages": 2,
+  "stockCount": 55,
+  "stocks": [
+    {
+      "name": "Jeena Sikho",
+      "code": "JSLL",
+      "url": "https://www.screener.in/company/JSLL/"
+    },
+    {
+      "name": "3M India",
+      "code": "3MINDIA",
+      "url": "https://www.screener.in/company/3MINDIA/"
+    },
+    {
+      "name": "Netweb Technol.",
+      "code": "NETWEB",
+      "url": "https://www.screener.in/company/NETWEB/"
+    },
+    {
+      "name": "TD Power Systems",
+      "code": "TDPOWERSYS",
+      "url": "https://www.screener.in/company/TDPOWERSYS/consolidated/"
+    },
+    {
+      "name": "Apsis Aerocom",
+      "code": "APSISAERO",
+      "url": "https://www.screener.in/company/APSISAERO/"
+    },
+    {
+      "name": "R R Kabel",
+      "code": "RRKABEL",
+      "url": "https://www.screener.in/company/RRKABEL/consolidated/"
+    },
+    {
+      "name": "Supriya Lifesci.",
+      "code": "SUPRIYA",
+      "url": "https://www.screener.in/company/SUPRIYA/"
+    },
+    {
+      "name": "KSB",
+      "code": "KSB",
+      "url": "https://www.screener.in/company/KSB/consolidated/"
+    },
+    {
+      "name": "Schneider APW",
+      "code": "544786",
+      "url": "https://www.screener.in/company/544786/"
+    },
+    {
+      "name": "Shakti Pumps",
+      "code": "SHAKTIPUMP",
+      "url": "https://www.screener.in/company/SHAKTIPUMP/consolidated/"
+    },
+    {
+      "name": "Sumitomo Chemi.",
+      "code": "SUMICHEM",
+      "url": "https://www.screener.in/company/SUMICHEM/"
+    },
+    {
+      "name": "Prem. Explosives",
+      "code": "PREMEXPLN",
+      "url": "https://www.screener.in/company/PREMEXPLN/consolidated/"
+    },
+    {
+      "name": "Colab Platforms",
+      "code": "542866",
+      "url": "https://www.screener.in/company/542866/consolidated/"
+    },
+    {
+      "name": "Jaro Institute",
+      "code": "JARO",
+      "url": "https://www.screener.in/company/JARO/"
+    },
+    {
+      "name": "EPack PrefabTech",
+      "code": "EPACKPEB",
+      "url": "https://www.screener.in/company/EPACKPEB/consolidated/"
+    },
+    {
+      "name": "AIA Engineering",
+      "code": "AIAENG",
+      "url": "https://www.screener.in/company/AIAENG/consolidated/"
+    },
+    {
+      "name": "Vidya Wires",
+      "code": "VIDYAWIRES",
+      "url": "https://www.screener.in/company/VIDYAWIRES/consolidated/"
+    },
+    {
+      "name": "Apcotex Industri",
+      "code": "APCOTEXIND",
+      "url": "https://www.screener.in/company/APCOTEXIND/"
+    },
+    {
+      "name": "Vaibhav Global",
+      "code": "VAIBHAVGBL",
+      "url": "https://www.screener.in/company/VAIBHAVGBL/consolidated/"
+    },
+    {
+      "name": "KRN Heat Exchan",
+      "code": "KRN",
+      "url": "https://www.screener.in/company/KRN/consolidated/"
+    },
+    {
+      "name": "Aptus Value Hou.",
+      "code": "APTUS",
+      "url": "https://www.screener.in/company/APTUS/consolidated/"
+    },
+    {
+      "name": "MTAR Technologie",
+      "code": "MTARTECH",
+      "url": "https://www.screener.in/company/MTARTECH/"
+    },
+    {
+      "name": "P I Industries",
+      "code": "PIIND",
+      "url": "https://www.screener.in/company/PIIND/consolidated/"
+    },
+    {
+      "name": "Kirloskar Oil",
+      "code": "KIRLOSENG",
+      "url": "https://www.screener.in/company/KIRLOSENG/consolidated/"
+    },
+    {
+      "name": "ION Exchange",
+      "code": "IONEXCHANG",
+      "url": "https://www.screener.in/company/IONEXCHANG/consolidated/"
+    },
+    {
+      "name": "Thermax",
+      "code": "THERMAX",
+      "url": "https://www.screener.in/company/THERMAX/consolidated/"
+    },
+    {
+      "name": "Kirl. Ferrous",
+      "code": "KIRLFER",
+      "url": "https://www.screener.in/company/KIRLFER/"
+    },
+    {
+      "name": "Sharat Industrie",
+      "code": "SHINDL",
+      "url": "https://www.screener.in/company/SHINDL/"
+    },
+    {
+      "name": "Krsnaa Diagnost.",
+      "code": "KRSNAA",
+      "url": "https://www.screener.in/company/KRSNAA/"
+    },
+    {
+      "name": "Mamata Machinery",
+      "code": "MAMATA",
+      "url": "https://www.screener.in/company/MAMATA/consolidated/"
+    },
+    {
+      "name": "Anant Raj",
+      "code": "ANANTRAJ",
+      "url": "https://www.screener.in/company/ANANTRAJ/consolidated/"
+    },
+    {
+      "name": "G N F C",
+      "code": "GNFC",
+      "url": "https://www.screener.in/company/GNFC/consolidated/"
+    },
+    {
+      "name": "Universal Cables",
+      "code": "UNIVCABLES",
+      "url": "https://www.screener.in/company/UNIVCABLES/consolidated/"
+    },
+    {
+      "name": "TruAlt Bioenergy",
+      "code": "TRUALT",
+      "url": "https://www.screener.in/company/TRUALT/consolidated/"
+    },
+    {
+      "name": "Digitide Solutio",
+      "code": "DIGITIDE",
+      "url": "https://www.screener.in/company/DIGITIDE/consolidated/"
+    },
+    {
+      "name": "Runwal Enterpri.",
+      "code": "RUNWALENTR",
+      "url": "https://www.screener.in/company/RUNWALENTR/consolidated/"
+    },
+    {
+      "name": "Canara HSBC",
+      "code": "CANHLIFE",
+      "url": "https://www.screener.in/company/CANHLIFE/"
+    },
+    {
+      "name": "Century Enka",
+      "code": "CENTENKA",
+      "url": "https://www.screener.in/company/CENTENKA/"
+    },
+    {
+      "name": "Archean Chemical",
+      "code": "ACI",
+      "url": "https://www.screener.in/company/ACI/consolidated/"
+    },
+    {
+      "name": "Equitas Sma. Fin",
+      "code": "EQUITASBNK",
+      "url": "https://www.screener.in/company/EQUITASBNK/"
+    },
+    {
+      "name": "Energy InfrTrust",
+      "code": "542543",
+      "url": "https://www.screener.in/company/542543/consolidated/"
+    },
+    {
+      "name": "NOCIL",
+      "code": "NOCIL",
+      "url": "https://www.screener.in/company/NOCIL/consolidated/"
+    },
+    {
+      "name": "Sar Auto Prod.",
+      "code": "538992",
+      "url": "https://www.screener.in/company/538992/"
+    },
+    {
+      "name": "Rajesh Exports",
+      "code": "RAJESHEXPO",
+      "url": "https://www.screener.in/company/RAJESHEXPO/consolidated/"
+    },
+    {
+      "name": "Polyplex Corpn",
+      "code": "POLYPLEX",
+      "url": "https://www.screener.in/company/POLYPLEX/consolidated/"
+    },
+    {
+      "name": "JTL Defence",
+      "code": "537254",
+      "url": "https://www.screener.in/company/537254/consolidated/"
+    },
+    {
+      "name": "Dhenu Buildcon",
+      "code": "501945",
+      "url": "https://www.screener.in/company/501945/"
+    },
+    {
+      "name": "Triveni Power Transmission",
+      "code": "TRIVENIPT",
+      "url": "https://www.screener.in/company/TRIVENIPT/consolidated/"
+    },
+    {
+      "name": "RRP Defense",
+      "code": "530929",
+      "url": "https://www.screener.in/company/530929/"
+    },
+    {
+      "name": "V I P Inds.",
+      "code": "VIPIND",
+      "url": "https://www.screener.in/company/VIPIND/consolidated/"
+    },
+    {
+      "name": "Jaybharat Text",
+      "code": "512233",
+      "url": "https://www.screener.in/company/512233/"
+    },
+    {
+      "name": "RRPSemiconductor",
+      "code": "504346",
+      "url": "https://www.screener.in/company/504346/"
+    },
+    {
+      "name": "IDream Film",
+      "code": "504375",
+      "url": "https://www.screener.in/company/504375/consolidated/"
+    },
+    {
+      "name": "McNally Bharat",
+      "code": "MBECL",
+      "url": "https://www.screener.in/company/MBECL/consolidated/"
+    },
+    {
+      "name": "Axentra Corp",
+      "code": "511634",
+      "url": "https://www.screener.in/company/511634/consolidated/"
+    }
+  ]
+}

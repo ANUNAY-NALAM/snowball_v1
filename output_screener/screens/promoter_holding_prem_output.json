@@ -1,0 +1,63 @@
+{
+  "screenUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+  "screenTitle": "promoter_holding_prem",
+  "totalPages": 1,
+  "stockCount": 11,
+  "stocks": [
+    {
+      "name": "Citizen Solar",
+      "code": "538786",
+      "url": "https://www.screener.in/company/538786/"
+    },
+    {
+      "name": "Esaar (India)",
+      "code": "531502",
+      "url": "https://www.screener.in/company/531502/"
+    },
+    {
+      "name": "Bliss GVS Pharma",
+      "code": "BLISSGVS",
+      "url": "https://www.screener.in/company/BLISSGVS/consolidated/"
+    },
+    {
+      "name": "Aster DM Quality",
+      "code": "ASTERDM",
+      "url": "https://www.screener.in/company/ASTERDM/consolidated/"
+    },
+    {
+      "name": "Elpro Internatio",
+      "code": "ELPROINTL",
+      "url": "https://www.screener.in/company/ELPROINTL/consolidated/"
+    },
+    {
+      "name": "R G F Capital",
+      "code": "539669",
+      "url": "https://www.screener.in/company/539669/"
+    },
+    {
+      "name": "Sahaj Digital",
+      "code": "507968",
+      "url": "https://www.screener.in/company/507968/"
+    },
+    {
+      "name": "Restaurant Brand",
+      "code": "RBA",
+      "url": "https://www.screener.in/company/RBA/consolidated/"
+    },
+    {
+      "name": "Parmax Pharma",
+      "code": "540359",
+      "url": "https://www.screener.in/company/540359/"
+    },
+    {
+      "name": "Shah Foods",
+      "code": "519031",
+      "url": "https://www.screener.in/company/519031/consolidated/"
+    },
+    {
+      "name": "Rekvina Labs",
+      "code": "526075",
+      "url": "https://www.screener.in/company/526075/consolidated/"
+    }
+  ]
+}

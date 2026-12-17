@@ -1,0 +1,1848 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T23:15:57",
+  "totalWeight": 28.2,
+  "screens": [
+    {
+      "id": "468181",
+      "title": "s1_good going_f",
+      "url": "https://www.screener.in/screens/468181/good-going/",
+      "weight": 0.6,
+      "stockCount": 33,
+      "status": "ok"
+    },
+    {
+      "id": "484988",
+      "title": "1)Undervalued stocks",
+      "url": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+      "weight": 1.0,
+      "stockCount": 16,
+      "status": "ok"
+    },
+    {
+      "id": "485001",
+      "title": "3)Unique factors",
+      "url": "https://www.screener.in/screens/485001/3unique-factors/",
+      "weight": 0.6,
+      "stockCount": 75,
+      "status": "ok"
+    },
+    {
+      "id": "2464255",
+      "title": "aNUNAY NEW",
+      "url": "https://www.screener.in/screens/2464255/anunay-new/",
+      "weight": 1.0,
+      "stockCount": 55,
+      "status": "ok"
+    },
+    {
+      "id": "59",
+      "title": "Magic Formula",
+      "url": "https://www.screener.in/screens/59/magic-formula/",
+      "weight": 1.5,
+      "stockCount": 131,
+      "status": "ok"
+    },
+    {
+      "id": "5772",
+      "title": "FCF yield",
+      "url": "https://www.screener.in/screens/5772/fcf-yield/",
+      "weight": 1.0,
+      "stockCount": 2,
+      "status": "ok"
+    },
+    {
+      "id": "6994",
+      "title": "Low on 10 year average earnings",
+      "url": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+      "weight": 1.0,
+      "stockCount": 9,
+      "status": "ok"
+    },
+    {
+      "id": "3936911",
+      "title": "Quaterly_pic_prem",
+      "url": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+      "weight": 1.0,
+      "stockCount": 32,
+      "status": "ok"
+    },
+    {
+      "id": "4080104",
+      "title": "cheaper_than_usual_prem",
+      "url": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+      "weight": 1.0,
+      "stockCount": 19,
+      "status": "ok"
+    },
+    {
+      "id": "3936758",
+      "title": "s1_book_value_f",
+      "url": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+      "weight": 1.0,
+      "stockCount": 188,
+      "status": "ok"
+    },
+    {
+      "id": "3936741",
+      "title": "s1_Underated_f",
+      "url": "https://www.screener.in/screens/3936741/s1_underated_f/",
+      "weight": 1.0,
+      "stockCount": 181,
+      "status": "ok"
+    },
+    {
+      "id": "3936438",
+      "title": "s1_High Margin Moat Businesses_F",
+      "url": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+      "weight": 1.0,
+      "stockCount": 70,
+      "status": "ok"
+    },
+    {
+      "id": "3936433",
+      "title": "s1_fii_intrest_p",
+      "url": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+      "weight": 1.0,
+      "stockCount": 133,
+      "status": "ok"
+    },
+    {
+      "id": "3936429",
+      "title": "s1_Promoter Conviction_f",
+      "url": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+      "weight": 1.0,
+      "stockCount": 184,
+      "status": "ok"
+    },
+    {
+      "id": "4080132",
+      "title": "promoter_holding_prem",
+      "url": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+      "weight": 1.0,
+      "stockCount": 11,
+      "status": "ok"
+    },
+    {
+      "id": "3936427",
+      "title": "s1_Free Cash Flow Machines_f",
+      "url": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+      "weight": 1.0,
+      "stockCount": 57,
+      "status": "ok"
+    },
+    {
+      "id": "3936423",
+      "title": "s1_GARP - Growh_trajectory_f",
+      "url": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+      "weight": 1.0,
+      "stockCount": 49,
+      "status": "ok"
+    },
+    {
+      "id": "3934654",
+      "title": "s1_Quarterly Turnaround_P",
+      "url": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+      "weight": 1.0,
+      "stockCount": 223,
+      "status": "ok"
+    },
+    {
+      "id": "3934648",
+      "title": "s1_cheaper than usual and going ok_f",
+      "url": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+      "weight": 1.0,
+      "stockCount": 106,
+      "status": "ok"
+    },
+    {
+      "id": "3934646",
+      "title": "s1_Quality Compounders_roe_p",
+      "url": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+      "weight": 1.0,
+      "stockCount": 93,
+      "status": "ok"
+    },
+    {
+      "id": "460290",
+      "title": "high book value",
+      "url": "https://www.screener.in/screens/460290/high-book-value/",
+      "weight": 1.0,
+      "stockCount": 0,
+      "status": "ok"
+    },
+    {
+      "id": "4076388",
+      "title": "RSI_L1",
+      "url": "https://www.screener.in/screens/4076388/rsi_l1/",
+      "weight": 1.5,
+      "stockCount": 16,
+      "status": "ok"
+    },
+    {
+      "id": "4076382",
+      "title": "RSI_L3",
+      "url": "https://www.screener.in/screens/4076382/rsi_l3/",
+      "weight": 1.0,
+      "stockCount": 81,
+      "status": "ok"
+    },
+    {
+      "id": "3936932",
+      "title": "Moving_average_L1",
+      "url": "https://www.screener.in/screens/3936932/moving_average_l1/",
+      "weight": 1.6,
+      "stockCount": 54,
+      "status": "ok"
+    },
+    {
+      "id": "4076372",
+      "title": "Moving_average_L2",
+      "url": "https://www.screener.in/screens/4076372/moving_average_l2/",
+      "weight": 1.4,
+      "stockCount": 135,
+      "status": "ok"
+    },
+    {
+      "id": "4076376",
+      "title": "Moving_average_L3",
+      "url": "https://www.screener.in/screens/4076376/moving_average_l3/",
+      "weight": 1.0,
+      "stockCount": 166,
+      "status": "ok"
+    },
+    {
+      "id": "4080148",
+      "title": "Quaterly_results_prem",
+      "url": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+      "weight": 1.0,
+      "stockCount": 33,
+      "status": "ok"
+    }
+  ],
+  "stocks": {
+    "WEBELSOLAR": {
+      "name": "Websol Energy",
+      "sector": "Electrical Equipment",
+      "score": 33.69,
+      "screens": [
+        "484988",
+        "59",
+        "4080104",
+        "3936423",
+        "3934654",
+        "3934648",
+        "3934646",
+        "4076376",
+        "4080148"
+      ],
+      "appearances": 9,
+      "weightedAppearances": 9.5
+    },
+    "544330": {
+      "name": "Parmeshwar Metal",
+      "sector": "Industrial Products",
+      "score": 26.6,
+      "screens": [
+        "484988",
+        "59",
+        "3936423",
+        "3934654",
+        "3934648",
+        "3934646",
+        "4080148"
+      ],
+      "appearances": 7,
+      "weightedAppearances": 7.5
+    },
+    "PARTYCRUS": {
+      "name": "Party Cruisers",
+      "sector": "Other Consumer Services",
+      "score": 26.6,
+      "screens": [
+        "484988",
+        "59",
+        "3936423",
+        "3934654",
+        "3934648",
+        "3934646",
+        "4080148"
+      ],
+      "appearances": 7,
+      "weightedAppearances": 7.5
+    },
+    "532015": {
+      "name": "Gravity (India)",
+      "sector": "Textiles & Apparels",
+      "score": 21.63,
+      "screens": [
+        "468181",
+        "59",
+        "3936423",
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 6,
+      "weightedAppearances": 6.1
+    },
+    "ORIANA": {
+      "name": "Oriana Power Ltd",
+      "sector": "Electrical Equipment",
+      "score": 21.63,
+      "screens": [
+        "484988",
+        "59",
+        "4080104",
+        "3934648",
+        "3936932"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 6.1
+    },
+    "OMAXAUTO": {
+      "name": "Omax Autos",
+      "sector": "Auto Components",
+      "score": 19.86,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936427",
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 6,
+      "weightedAppearances": 5.6
+    },
+    "544769": {
+      "name": "Harikanta Overseas",
+      "sector": "Textiles & Apparels",
+      "score": 19.5,
+      "screens": [
+        "59",
+        "3934654",
+        "3934648",
+        "3934646",
+        "4080148"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.5
+    },
+    "NILAINFRA": {
+      "name": "Nila Infrastruct",
+      "sector": "Realty",
+      "score": 19.5,
+      "screens": [
+        "59",
+        "4080104",
+        "3936741",
+        "3936427",
+        "3934648"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.5
+    },
+    "GULPOLY": {
+      "name": "Gulshan Polyols",
+      "sector": "Agricultural Food & other Products",
+      "score": 18.44,
+      "screens": [
+        "468181",
+        "485001",
+        "2464255",
+        "4080104",
+        "3936423",
+        "3934648"
+      ],
+      "appearances": 6,
+      "weightedAppearances": 5.2
+    },
+    "HARIOMPIPE": {
+      "name": "Hariom Pipe",
+      "sector": "Industrial Products",
+      "score": 18.44,
+      "screens": [
+        "468181",
+        "485001",
+        "3936423",
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 6,
+      "weightedAppearances": 5.2
+    },
+    "APEXECO": {
+      "name": "Apex Ecotech",
+      "sector": "Other Utilities",
+      "score": 17.73,
+      "screens": [
+        "484988",
+        "3936423",
+        "3934654",
+        "3934646",
+        "4080148"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.0
+    },
+    "BLS": {
+      "name": "BLS Internat.",
+      "sector": "Leisure Services",
+      "score": 17.73,
+      "screens": [
+        "4080104",
+        "3936438",
+        "3936423",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.0
+    },
+    "BORORENEW": {
+      "name": "Borosil Renew.",
+      "sector": "Industrial Products",
+      "score": 17.73,
+      "screens": [
+        "3936741",
+        "3936438",
+        "3936423",
+        "3934646",
+        "4076376"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.0
+    },
+    "RAJINDLTD": {
+      "name": "Rajputana Indu.",
+      "sector": "Industrial Products",
+      "score": 17.73,
+      "screens": [
+        "485001",
+        "4080104",
+        "3934654",
+        "3934648",
+        "4076372"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.0
+    },
+    "TEAMLEASE": {
+      "name": "Team Lease Serv.",
+      "sector": "Commercial Services & Supplies",
+      "score": 17.73,
+      "screens": [
+        "3936741",
+        "3936433",
+        "3936429",
+        "3936427",
+        "4076376"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 5.0
+    },
+    "HINDCOPPER": {
+      "name": "Hindustan Copper",
+      "sector": "Non - Ferrous Metals",
+      "score": 16.31,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936438",
+        "3936433",
+        "3934646"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 4.6
+    },
+    "HINDZINC": {
+      "name": "Hindustan Zinc",
+      "sector": "Non - Ferrous Metals",
+      "score": 16.31,
+      "screens": [
+        "485001",
+        "2464255",
+        "3934654",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 4.6
+    },
+    "RNBDENIMS": {
+      "name": "R&B Denims",
+      "sector": "Textiles & Apparels",
+      "score": 16.31,
+      "screens": [
+        "4080104",
+        "3934654",
+        "3934648",
+        "3936932"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.6
+    },
+    "BRAHMINFRA": {
+      "name": "Brahmaputra Inf.",
+      "sector": "Construction",
+      "score": 15.96,
+      "screens": [
+        "59",
+        "3936438",
+        "3934648",
+        "4076382"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.5
+    },
+    "DYNAMIC": {
+      "name": "Dynamic Services",
+      "sector": "Commercial Services & Supplies",
+      "score": 15.96,
+      "screens": [
+        "59",
+        "3934654",
+        "4076376",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.5
+    },
+    "531502": {
+      "name": "Esaar (India)",
+      "sector": "Commercial Services & Supplies",
+      "score": 15.96,
+      "screens": [
+        "59",
+        "4080132",
+        "3936427",
+        "3934646"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.5
+    },
+    "543926": {
+      "name": "Bizotic Commer.",
+      "sector": "Textiles & Apparels",
+      "score": 15.6,
+      "screens": [
+        "3936423",
+        "3934654",
+        "3934646",
+        "4076372"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.4
+    },
+    "ACGL": {
+      "name": "Auto.Corp.of Goa",
+      "sector": "Auto Components",
+      "score": 14.89,
+      "screens": [
+        "468181",
+        "485001",
+        "2464255",
+        "3936429",
+        "3934646"
+      ],
+      "appearances": 5,
+      "weightedAppearances": 4.2
+    },
+    "JSLL": {
+      "name": "Jeena Sikho",
+      "sector": "Leisure Services",
+      "score": 14.89,
+      "screens": [
+        "468181",
+        "3936438",
+        "3934646",
+        "3936932"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.2
+    },
+    "GGBL": {
+      "name": "Ganesh Green",
+      "sector": "Electrical Equipment",
+      "score": 14.54,
+      "screens": [
+        "59",
+        "3934646",
+        "3936932"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 4.1
+    },
+    "NATIONALUM": {
+      "name": "Natl. Aluminium",
+      "sector": "Non - Ferrous Metals",
+      "score": 14.54,
+      "screens": [
+        "485001",
+        "59",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.1
+    },
+    "544897": {
+      "name": "Paluck Technol.",
+      "sector": "Unmatched",
+      "score": 14.54,
+      "screens": [
+        "485001",
+        "59",
+        "3936427",
+        "3934654"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.1
+    },
+    "544975": {
+      "name": "Dove Soft",
+      "sector": "Unmatched",
+      "score": 14.18,
+      "screens": [
+        "3934654",
+        "3934648",
+        "3934646",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "DYNPRO": {
+      "name": "Dynemic Products",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 14.18,
+      "screens": [
+        "2464255",
+        "3936427",
+        "3934654",
+        "3934648"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "EMMVEE": {
+      "name": "Emmvee Photovol.",
+      "sector": "Electrical Equipment",
+      "score": 14.18,
+      "screens": [
+        "3936438",
+        "3934654",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "FONEBOX": {
+      "name": "Fonebox Retail",
+      "sector": "Retailing",
+      "score": 14.18,
+      "screens": [
+        "4080104",
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "GANDHAR": {
+      "name": "Gandhar Oil Ref.",
+      "sector": "Petroleum Products",
+      "score": 14.18,
+      "screens": [
+        "3936433",
+        "3936429",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "GARUDA": {
+      "name": "Garuda Cons",
+      "sector": "Construction",
+      "score": 14.18,
+      "screens": [
+        "4080104",
+        "3934654",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "505693": {
+      "name": "La Tim Metal & I",
+      "sector": "Metals & Minerals Trading",
+      "score": 14.18,
+      "screens": [
+        "3936741",
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "MANORAMA": {
+      "name": "Manorama Indust.",
+      "sector": "Food Products",
+      "score": 14.18,
+      "screens": [
+        "3936438",
+        "3936423",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "500360": {
+      "name": "Rapicut Carbides",
+      "sector": "Industrial Manufacturing",
+      "score": 14.18,
+      "screens": [
+        "4080104",
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "526137": {
+      "name": "Shetron",
+      "sector": "Industrial Products",
+      "score": 14.18,
+      "screens": [
+        "3936911",
+        "3936429",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "UNIVASTU": {
+      "name": "Univastu India",
+      "sector": "Construction",
+      "score": 14.18,
+      "screens": [
+        "484988",
+        "3936423",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 4.0
+    },
+    "SYSTANGO": {
+      "name": "Systango Tech",
+      "sector": "IT - Software",
+      "score": 13.83,
+      "screens": [
+        "59",
+        "3934646",
+        "4076372"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.9
+    },
+    "BBTCL": {
+      "name": "B&B Triplewall",
+      "sector": "Industrial Products",
+      "score": 12.77,
+      "screens": [
+        "468181",
+        "2464255",
+        "3936741",
+        "3934654"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.6
+    },
+    "FISCHER": {
+      "name": "Fischer Medical",
+      "sector": "Healthcare Equipment & Supplies",
+      "score": 12.77,
+      "screens": [
+        "3936433",
+        "3936429",
+        "3936932"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.6
+    },
+    "HEROMOTOCO": {
+      "name": "Hero Motocorp",
+      "sector": "Automobiles",
+      "score": 12.77,
+      "screens": [
+        "485001",
+        "3936433",
+        "3934654",
+        "3934648"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.6
+    },
+    "KMCSHIL": {
+      "name": "KMC Speciality",
+      "sector": "Healthcare Services",
+      "score": 12.77,
+      "screens": [
+        "485001",
+        "3936438",
+        "3936423",
+        "3934654"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.6
+    },
+    "MODINATUR": {
+      "name": "Modi Naturals",
+      "sector": "Agricultural Food & other Products",
+      "score": 12.77,
+      "screens": [
+        "468181",
+        "4080104",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.6
+    },
+    "POSITRON": {
+      "name": "Positron Energy",
+      "sector": "Commercial Services & Supplies",
+      "score": 12.77,
+      "screens": [
+        "484988",
+        "485001",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.6
+    },
+    "VERANDA": {
+      "name": "Veranda Learning",
+      "sector": "Other Consumer Services",
+      "score": 12.77,
+      "screens": [
+        "485001",
+        "5772",
+        "3936758",
+        "4076382"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.6
+    },
+    "544809": {
+      "name": "Adon Agro",
+      "sector": "Food Products",
+      "score": 12.41,
+      "screens": [
+        "59",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "BFINVEST": {
+      "name": "BF Investment",
+      "sector": "Finance",
+      "score": 12.41,
+      "screens": [
+        "59",
+        "3936758",
+        "3936741"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "MARUSHIKA": {
+      "name": "Marushika Tech.",
+      "sector": "IT - Hardware",
+      "score": 12.41,
+      "screens": [
+        "59",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "SILINV": {
+      "name": "SIL Investments",
+      "sector": "Finance",
+      "score": 12.41,
+      "screens": [
+        "59",
+        "3936758",
+        "3936741"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "505685": {
+      "name": "Taparia Tools",
+      "sector": "Industrial Products",
+      "score": 12.41,
+      "screens": [
+        "59",
+        "6994",
+        "3936758"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "BBTC": {
+      "name": "The Bombay Burmah",
+      "sector": "Food Products",
+      "score": 12.41,
+      "screens": [
+        "59",
+        "3936741",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "TRANSRAILL": {
+      "name": "Transrail Light",
+      "sector": "Electrical Equipment",
+      "score": 12.41,
+      "screens": [
+        "484988",
+        "59",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.5
+    },
+    "CRIZAC": {
+      "name": "Crizac",
+      "sector": "Retailing",
+      "score": 12.06,
+      "screens": [
+        "3936438",
+        "3934646",
+        "4076372"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.4
+    },
+    "531173": {
+      "name": "Syschem (India)",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 12.06,
+      "screens": [
+        "3936429",
+        "3936423",
+        "4076372"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.4
+    },
+    "GOKULAGRO": {
+      "name": "Gokul Agro",
+      "sector": "Agricultural Food & other Products",
+      "score": 11.35,
+      "screens": [
+        "468181",
+        "484988",
+        "485001",
+        "3936423"
+      ],
+      "appearances": 4,
+      "weightedAppearances": 3.2
+    },
+    "CHENNPETRO": {
+      "name": "C P C L",
+      "sector": "Petroleum Products",
+      "score": 10.99,
+      "screens": [
+        "485001",
+        "59",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.1
+    },
+    "ACCELYA": {
+      "name": "Accelya Solution",
+      "sector": "IT - Software",
+      "score": 10.64,
+      "screens": [
+        "6994",
+        "3934646",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ADISOFT": {
+      "name": "Adisoft Technol.",
+      "sector": "Industrial Manufacturing",
+      "score": 10.64,
+      "screens": [
+        "484988",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "544843": {
+      "name": "Advance Techno.",
+      "sector": "Industrial Products",
+      "score": 10.64,
+      "screens": [
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ADVENZYMES": {
+      "name": "Advanced Enzyme",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936438",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "544224": {
+      "name": "Afcom Holdings",
+      "sector": "Transport Services",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ALLDIGI": {
+      "name": "Alldigi Tech",
+      "sector": "Commercial Services & Supplies",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "AMRUTANJAN": {
+      "name": "Amrutanjan Healt",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936433",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ANLON": {
+      "name": "Anlon Tech",
+      "sector": "Commercial Services & Supplies",
+      "score": 10.64,
+      "screens": [
+        "3936423",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ASTERDM": {
+      "name": "Aster DM Quality",
+      "sector": "Healthcare Services",
+      "score": 10.64,
+      "screens": [
+        "3936433",
+        "3936429",
+        "4080132"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ATUL": {
+      "name": "Atul",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936433",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "CHAMBLFERT": {
+      "name": "Chambal Fert.",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 10.64,
+      "screens": [
+        "6994",
+        "3936429",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "CORDSCABLE": {
+      "name": "Cords Cable",
+      "sector": "Industrial Products",
+      "score": 10.64,
+      "screens": [
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "COSMOFIRST": {
+      "name": "Cosmo First",
+      "sector": "Industrial Products",
+      "score": 10.64,
+      "screens": [
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "DOLLAR": {
+      "name": "Dollar Industrie",
+      "sector": "Textiles & Apparels",
+      "score": 10.64,
+      "screens": [
+        "2464255",
+        "3936741",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ECOSMOBLTY": {
+      "name": "Ecos (India)",
+      "sector": "Transport Services",
+      "score": 10.64,
+      "screens": [
+        "3934648",
+        "3934646",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "FRONTSP": {
+      "name": "Frontier Springs",
+      "sector": "Auto Components",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3936423",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "GILLETTE": {
+      "name": "Gillette India",
+      "sector": "Personal Products",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936438",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "GUJENERGY": {
+      "name": "Gujarat Energy",
+      "sector": "Gas",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936433",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "544848": {
+      "name": "H. R. Hygiene",
+      "sector": "Personal Products",
+      "score": 10.64,
+      "screens": [
+        "3934654",
+        "4076376",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "JAMNAAUTO": {
+      "name": "Jamna Auto Inds.",
+      "sector": "Auto Components",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936433",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "513252": {
+      "name": "Jay Ushin",
+      "sector": "Auto Components",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3934648",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "JYOTIRES": {
+      "name": "Jyoti Resins",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 10.64,
+      "screens": [
+        "3936429",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "KALYANKJIL": {
+      "name": "Kalyan Jewellers",
+      "sector": "Consumer Durables",
+      "score": 10.64,
+      "screens": [
+        "3936433",
+        "3936423",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "KRISHNADEF": {
+      "name": "Krishna Defence",
+      "sector": "Aerospace & Defense",
+      "score": 10.64,
+      "screens": [
+        "3936423",
+        "3934654",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "KPL": {
+      "name": "Kwality Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "LTM": {
+      "name": "LTM",
+      "sector": "IT - Software",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936429",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "MALLCOM": {
+      "name": "Mallcom (India)",
+      "sector": "Industrial Products",
+      "score": 10.64,
+      "screens": [
+        "3936429",
+        "3934648",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "MASTEK": {
+      "name": "Mastek",
+      "sector": "IT - Software",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936427",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "544695": {
+      "name": "Msafe Equipments",
+      "sector": "Non - Ferrous Metals",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "PNCINFRA": {
+      "name": "PNC Infratech",
+      "sector": "Construction",
+      "score": 10.64,
+      "screens": [
+        "3936758",
+        "3936429",
+        "4076382"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "524136": {
+      "name": "Pee Cee Cosma",
+      "sector": "Household Products",
+      "score": 10.64,
+      "screens": [
+        "3936427",
+        "3934654",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "POLYCAB": {
+      "name": "Polycab India",
+      "sector": "Industrial Products",
+      "score": 10.64,
+      "screens": [
+        "3936423",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "543363": {
+      "name": "Prevest Denpro",
+      "sector": "Healthcare Equipment & Supplies",
+      "score": 10.64,
+      "screens": [
+        "3936741",
+        "3936438",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "PUNJABCHEM": {
+      "name": "Punjab Chemicals",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 10.64,
+      "screens": [
+        "2464255",
+        "3936741",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "RAJPALAYAM": {
+      "name": "Rajapalayam Mill",
+      "sector": "Textiles & Apparels",
+      "score": 10.64,
+      "screens": [
+        "3936758",
+        "3936741",
+        "3936429"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "RPTECH": {
+      "name": "Rashi Peripheral",
+      "sector": "IT - Hardware",
+      "score": 10.64,
+      "screens": [
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "524218": {
+      "name": "Resonance Speci.",
+      "sector": "Chemicals & Petrochemicals",
+      "score": 10.64,
+      "screens": [
+        "3934654",
+        "3934648",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "ROUTE": {
+      "name": "Route Mobile",
+      "sector": "Telecom - Services",
+      "score": 10.64,
+      "screens": [
+        "6994",
+        "3936427",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "SANDUMA": {
+      "name": "Sandur Manganese",
+      "sector": "Ferrous Metals",
+      "score": 10.64,
+      "screens": [
+        "484988",
+        "3934654",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "512399": {
+      "name": "Sera Investments",
+      "sector": "Finance",
+      "score": 10.64,
+      "screens": [
+        "4080104",
+        "3936438",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "SERVICE": {
+      "name": "Service Care Ltd",
+      "sector": "Commercial Services & Supplies",
+      "score": 10.64,
+      "screens": [
+        "4080104",
+        "3934654",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "BUILDPRO": {
+      "name": "Shankara Buildpro",
+      "sector": "Retailing",
+      "score": 10.64,
+      "screens": [
+        "484988",
+        "3934654",
+        "4076382"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "SHARDACROP": {
+      "name": "Sharda Cropchem",
+      "sector": "Fertilizers & Agrochemicals",
+      "score": 10.64,
+      "screens": [
+        "3934648",
+        "3934646",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "523309": {
+      "name": "Shri Gang Indus",
+      "sector": "Beverages",
+      "score": 10.64,
+      "screens": [
+        "3936429",
+        "3936427",
+        "4076376"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "TRAVELFOOD": {
+      "name": "Travel Food",
+      "sector": "Leisure Services",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3934648",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "VRLLOG": {
+      "name": "VRL Logistics",
+      "sector": "Transport Services",
+      "score": 10.64,
+      "screens": [
+        "3936433",
+        "3936429",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "526775": {
+      "name": "Valiant Commun.",
+      "sector": "Telecom - Equipment & Accessories",
+      "score": 10.64,
+      "screens": [
+        "3936438",
+        "3936433",
+        "3936423"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "538565": {
+      "name": "Vistar Amar",
+      "sector": "Food Products",
+      "score": 10.64,
+      "screens": [
+        "4080104",
+        "3936423",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "511147": {
+      "name": "WSFX Global",
+      "sector": "Financial Technology (Fintech)",
+      "score": 10.64,
+      "screens": [
+        "4080104",
+        "3936427",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 3.0
+    },
+    "521178": {
+      "name": "Sri Ramakr. Mill",
+      "sector": "Textiles & Apparels",
+      "score": 9.57,
+      "screens": [
+        "468181",
+        "485001",
+        "59"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.7
+    },
+    "ANMOL": {
+      "name": "Anmol India",
+      "sector": "Consumable Fuels",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "3936758",
+        "3936427"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "543943": {
+      "name": "Asarfi Hospital",
+      "sector": "Healthcare Services",
+      "score": 9.22,
+      "screens": [
+        "468181",
+        "3936429",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "BIRLACORPN": {
+      "name": "Birla Corpn.",
+      "sector": "Cement & Cement Products",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936427"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "514030": {
+      "name": "Deepak Spinners",
+      "sector": "Textiles & Apparels",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "3936758",
+        "3936429"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "EFFWA": {
+      "name": "Effwa Infra",
+      "sector": "Other Utilities",
+      "score": 9.22,
+      "screens": [
+        "468181",
+        "3934654",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "GPPL": {
+      "name": "Guj Pipavav Port",
+      "sector": "Transport Infrastructure",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "3936438",
+        "3934648"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "JAYNECOIND": {
+      "name": "Jayaswal Neco",
+      "sector": "Industrial Products",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "3936427",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "LAGNAM": {
+      "name": "Lagnam Spintex",
+      "sector": "Textiles & Apparels",
+      "score": 9.22,
+      "screens": [
+        "468181",
+        "3936423",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "MANAKSTEEL": {
+      "name": "Manaksia Steels",
+      "sector": "Ferrous Metals",
+      "score": 9.22,
+      "screens": [
+        "468181",
+        "3934654",
+        "4080148"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "MANIKA": {
+      "name": "Manika Plastech",
+      "sector": "Unmatched",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "MARKSANS": {
+      "name": "Marksans Pharma",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.22,
+      "screens": [
+        "468181",
+        "3936433",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "NELCAST": {
+      "name": "Nelcast",
+      "sector": "Industrial Products",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "PGHL": {
+      "name": "P & G Health Ltd",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "3936741",
+        "3936438"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "RHL": {
+      "name": "Robust Hotels",
+      "sector": "Leisure Services",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936758"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "SAHYADRI": {
+      "name": "Sahyadri Industr",
+      "sector": "Other Construction Materials",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936427"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "SEDEMAC": {
+      "name": "Sedemac Mechatro",
+      "sector": "Auto Components",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936433"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "VISAKAIND": {
+      "name": "Visaka Industrie",
+      "sector": "Cement & Cement Products",
+      "score": 9.22,
+      "screens": [
+        "485001",
+        "2464255",
+        "3936429"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "ECLERX": {
+      "name": "eClerx Services",
+      "sector": "Commercial Services & Supplies",
+      "score": 9.22,
+      "screens": [
+        "468181",
+        "3936438",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.6
+    },
+    "538546": {
+      "name": "Bansal Roofing",
+      "sector": "Industrial Products",
+      "score": 7.8,
+      "screens": [
+        "468181",
+        "485001",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.2
+    },
+    "FIEMIND": {
+      "name": "Fiem Industries",
+      "sector": "Auto Components",
+      "score": 7.8,
+      "screens": [
+        "468181",
+        "485001",
+        "3934646"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.2
+    },
+    "SAMBHV": {
+      "name": "Sambhv Steel",
+      "sector": "Industrial Products",
+      "score": 7.8,
+      "screens": [
+        "468181",
+        "485001",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.2
+    },
+    "VMARCIND": {
+      "name": "V-Marc India",
+      "sector": "Industrial Products",
+      "score": 7.8,
+      "screens": [
+        "468181",
+        "485001",
+        "3934654"
+      ],
+      "appearances": 3,
+      "weightedAppearances": 2.2
+    }
+  }
+}

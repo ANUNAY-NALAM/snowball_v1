@@ -1,0 +1,673 @@
+{
+  "screenUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+  "screenTitle": "s1_fii_intrest_p",
+  "totalPages": 3,
+  "stockCount": 133,
+  "stocks": [
+    {
+      "name": "Nestle India",
+      "code": "NESTLEIND",
+      "url": "https://www.screener.in/company/NESTLEIND/"
+    },
+    {
+      "name": "Tenneco Clean",
+      "code": "TENNIND",
+      "url": "https://www.screener.in/company/TENNIND/consolidated/"
+    },
+    {
+      "name": "Castrol India",
+      "code": "CASTROLIND",
+      "url": "https://www.screener.in/company/CASTROLIND/"
+    },
+    {
+      "name": "Mehul Telecom",
+      "code": "544751",
+      "url": "https://www.screener.in/company/544751/"
+    },
+    {
+      "name": "Oracle Fin.Serv.",
+      "code": "OFSS",
+      "url": "https://www.screener.in/company/OFSS/consolidated/"
+    },
+    {
+      "name": "Jivial Industrie",
+      "code": "544805",
+      "url": "https://www.screener.in/company/544805/"
+    },
+    {
+      "name": "Hindustan Copper",
+      "code": "HINDCOPPER",
+      "url": "https://www.screener.in/company/HINDCOPPER/"
+    },
+    {
+      "name": "Bio Medica Lab",
+      "code": "BMLL",
+      "url": "https://www.screener.in/company/BMLL/consolidated/"
+    },
+    {
+      "name": "Value 360 Commu.",
+      "code": "VALUE360",
+      "url": "https://www.screener.in/company/VALUE360/consolidated/"
+    },
+    {
+      "name": "Valiant Commun.",
+      "code": "526775",
+      "url": "https://www.screener.in/company/526775/consolidated/"
+    },
+    {
+      "name": "Thyrocare Tech.",
+      "code": "THYROCARE",
+      "url": "https://www.screener.in/company/THYROCARE/consolidated/"
+    },
+    {
+      "name": "Sedemac Mechatro",
+      "code": "SEDEMAC",
+      "url": "https://www.screener.in/company/SEDEMAC/"
+    },
+    {
+      "name": "Hero Motocorp",
+      "code": "HEROMOTOCO",
+      "url": "https://www.screener.in/company/HEROMOTOCO/consolidated/"
+    },
+    {
+      "name": "Apar Inds.",
+      "code": "APARINDS",
+      "url": "https://www.screener.in/company/APARINDS/consolidated/"
+    },
+    {
+      "name": "SML Mahindra",
+      "code": "SMLMAH",
+      "url": "https://www.screener.in/company/SMLMAH/"
+    },
+    {
+      "name": "Anthem Bioscienc",
+      "code": "ANTHEM",
+      "url": "https://www.screener.in/company/ANTHEM/consolidated/"
+    },
+    {
+      "name": "Shaily Engineer.",
+      "code": "SHAILY",
+      "url": "https://www.screener.in/company/SHAILY/"
+    },
+    {
+      "name": "Manoj Jewellers",
+      "code": "544400",
+      "url": "https://www.screener.in/company/544400/"
+    },
+    {
+      "name": "SKF India Indus.",
+      "code": "SKFINDUS",
+      "url": "https://www.screener.in/company/SKFINDUS/"
+    },
+    {
+      "name": "Dixon Technolog.",
+      "code": "DIXON",
+      "url": "https://www.screener.in/company/DIXON/consolidated/"
+    },
+    {
+      "name": "Jyothy Labs",
+      "code": "JYOTHYLAB",
+      "url": "https://www.screener.in/company/JYOTHYLAB/"
+    },
+    {
+      "name": "SJS Enterprises",
+      "code": "SJS",
+      "url": "https://www.screener.in/company/SJS/consolidated/"
+    },
+    {
+      "name": "Yash Highvoltage",
+      "code": "544310",
+      "url": "https://www.screener.in/company/544310/"
+    },
+    {
+      "name": "Rubicon Research",
+      "code": "RUBICON",
+      "url": "https://www.screener.in/company/RUBICON/consolidated/"
+    },
+    {
+      "name": "Sudeep Pharma",
+      "code": "SUDEEPPHRM",
+      "url": "https://www.screener.in/company/SUDEEPPHRM/consolidated/"
+    },
+    {
+      "name": "R R Kabel",
+      "code": "RRKABEL",
+      "url": "https://www.screener.in/company/RRKABEL/consolidated/"
+    },
+    {
+      "name": "Emami",
+      "code": "EMAMILTD",
+      "url": "https://www.screener.in/company/EMAMILTD/consolidated/"
+    },
+    {
+      "name": "Dr Lal Pathlabs",
+      "code": "LALPATHLAB",
+      "url": "https://www.screener.in/company/LALPATHLAB/consolidated/"
+    },
+    {
+      "name": "NMDC",
+      "code": "NMDC",
+      "url": "https://www.screener.in/company/NMDC/consolidated/"
+    },
+    {
+      "name": "Sky Gold & Diam.",
+      "code": "SKYGOLD",
+      "url": "https://www.screener.in/company/SKYGOLD/consolidated/"
+    },
+    {
+      "name": "Shreeji Global",
+      "code": "SHETHJI",
+      "url": "https://www.screener.in/company/SHETHJI/"
+    },
+    {
+      "name": "Shivalik Bimetal",
+      "code": "SBCL",
+      "url": "https://www.screener.in/company/SBCL/consolidated/"
+    },
+    {
+      "name": "Jamna Auto Inds.",
+      "code": "JAMNAAUTO",
+      "url": "https://www.screener.in/company/JAMNAAUTO/consolidated/"
+    },
+    {
+      "name": "Modi's Navnirman",
+      "code": "MODIS",
+      "url": "https://www.screener.in/company/MODIS/consolidated/"
+    },
+    {
+      "name": "Amrutanjan Healt",
+      "code": "AMRUTANJAN",
+      "url": "https://www.screener.in/company/AMRUTANJAN/"
+    },
+    {
+      "name": "Syncom Formul.",
+      "code": "SYNCOMF",
+      "url": "https://www.screener.in/company/SYNCOMF/"
+    },
+    {
+      "name": "Simplex Castings",
+      "code": "513472",
+      "url": "https://www.screener.in/company/513472/"
+    },
+    {
+      "name": "Radico Khaitan",
+      "code": "RADICO",
+      "url": "https://www.screener.in/company/RADICO/consolidated/"
+    },
+    {
+      "name": "Quess Corp",
+      "code": "QUESS",
+      "url": "https://www.screener.in/company/QUESS/consolidated/"
+    },
+    {
+      "name": "Skipper",
+      "code": "SKIPPER",
+      "url": "https://www.screener.in/company/SKIPPER/"
+    },
+    {
+      "name": "Sheetal Univer.",
+      "code": "SHEETAL",
+      "url": "https://www.screener.in/company/SHEETAL/consolidated/"
+    },
+    {
+      "name": "Tech Mahindra",
+      "code": "TECHM",
+      "url": "https://www.screener.in/company/TECHM/consolidated/"
+    },
+    {
+      "name": "Sampark India",
+      "code": "544810",
+      "url": "https://www.screener.in/company/544810/"
+    },
+    {
+      "name": "Welspun Corp",
+      "code": "WELCORP",
+      "url": "https://www.screener.in/company/WELCORP/consolidated/"
+    },
+    {
+      "name": "Onemi Technology",
+      "code": "KISSHT",
+      "url": "https://www.screener.in/company/KISSHT/consolidated/"
+    },
+    {
+      "name": "Paradeep Pari.",
+      "code": "544383",
+      "url": "https://www.screener.in/company/544383/"
+    },
+    {
+      "name": "Uniparts India",
+      "code": "UNIPARTS",
+      "url": "https://www.screener.in/company/UNIPARTS/consolidated/"
+    },
+    {
+      "name": "Vinsys IT Serv.",
+      "code": "VINSYS",
+      "url": "https://www.screener.in/company/VINSYS/consolidated/"
+    },
+    {
+      "name": "Venus Pipes",
+      "code": "VENUSPIPES",
+      "url": "https://www.screener.in/company/VENUSPIPES/"
+    },
+    {
+      "name": "Kalyan Jewellers",
+      "code": "KALYANKJIL",
+      "url": "https://www.screener.in/company/KALYANKJIL/consolidated/"
+    },
+    {
+      "name": "Rolex Rings",
+      "code": "ROLEXRINGS",
+      "url": "https://www.screener.in/company/ROLEXRINGS/"
+    },
+    {
+      "name": "P N Gadgil Jewe.",
+      "code": "PNGJL",
+      "url": "https://www.screener.in/company/PNGJL/consolidated/"
+    },
+    {
+      "name": "OBSC Perfection",
+      "code": "OBSCP",
+      "url": "https://www.screener.in/company/OBSCP/"
+    },
+    {
+      "name": "Avalon Tech",
+      "code": "AVALON",
+      "url": "https://www.screener.in/company/AVALON/consolidated/"
+    },
+    {
+      "name": "Classic Electrod",
+      "code": "CLASSICEIL",
+      "url": "https://www.screener.in/company/CLASSICEIL/"
+    },
+    {
+      "name": "Honasa Consumer",
+      "code": "HONASA",
+      "url": "https://www.screener.in/company/HONASA/consolidated/"
+    },
+    {
+      "name": "Filatex India",
+      "code": "FILATEX",
+      "url": "https://www.screener.in/company/FILATEX/"
+    },
+    {
+      "name": "Committed Cargo",
+      "code": "COMMITTED",
+      "url": "https://www.screener.in/company/COMMITTED/consolidated/"
+    },
+    {
+      "name": "Indegene",
+      "code": "INDGN",
+      "url": "https://www.screener.in/company/INDGN/consolidated/"
+    },
+    {
+      "name": "Marksans Pharma",
+      "code": "MARKSANS",
+      "url": "https://www.screener.in/company/MARKSANS/consolidated/"
+    },
+    {
+      "name": "Redington",
+      "code": "REDINGTON",
+      "url": "https://www.screener.in/company/REDINGTON/consolidated/"
+    },
+    {
+      "name": "V-Guard Industri",
+      "code": "VGUARD",
+      "url": "https://www.screener.in/company/VGUARD/consolidated/"
+    },
+    {
+      "name": "Allied Blenders",
+      "code": "ABDL",
+      "url": "https://www.screener.in/company/ABDL/consolidated/"
+    },
+    {
+      "name": "VRL Logistics",
+      "code": "VRLLOG",
+      "url": "https://www.screener.in/company/VRLLOG/"
+    },
+    {
+      "name": "Manaksia Coated",
+      "code": "MANAKCOAT",
+      "url": "https://www.screener.in/company/MANAKCOAT/consolidated/"
+    },
+    {
+      "name": "EPL Ltd",
+      "code": "EPL",
+      "url": "https://www.screener.in/company/EPL/consolidated/"
+    },
+    {
+      "name": "Laurus Labs",
+      "code": "LAURUSLABS",
+      "url": "https://www.screener.in/company/LAURUSLABS/consolidated/"
+    },
+    {
+      "name": "Apollo Hospitals",
+      "code": "APOLLOHOSP",
+      "url": "https://www.screener.in/company/APOLLOHOSP/consolidated/"
+    },
+    {
+      "name": "FSN E-Commerce",
+      "code": "NYKAA",
+      "url": "https://www.screener.in/company/NYKAA/consolidated/"
+    },
+    {
+      "name": "Aditya Vision",
+      "code": "AVL",
+      "url": "https://www.screener.in/company/AVL/"
+    },
+    {
+      "name": "Syrma SGS Tech.",
+      "code": "SYRMA",
+      "url": "https://www.screener.in/company/SYRMA/consolidated/"
+    },
+    {
+      "name": "Welspun Enterp",
+      "code": "WELENT",
+      "url": "https://www.screener.in/company/WELENT/consolidated/"
+    },
+    {
+      "name": "Gujjubhai Industries",
+      "code": "532070",
+      "url": "https://www.screener.in/company/532070/"
+    },
+    {
+      "name": "BLS E-Services",
+      "code": "BLSE",
+      "url": "https://www.screener.in/company/BLSE/consolidated/"
+    },
+    {
+      "name": "Vilas Transcore",
+      "code": "VILAS",
+      "url": "https://www.screener.in/company/VILAS/"
+    },
+    {
+      "name": "Arisinfra Solu.",
+      "code": "ARIS",
+      "url": "https://www.screener.in/company/ARIS/consolidated/"
+    },
+    {
+      "name": "Granules India",
+      "code": "GRANULES",
+      "url": "https://www.screener.in/company/GRANULES/consolidated/"
+    },
+    {
+      "name": "Nephrocare Health Services",
+      "code": "NEPHROPLUS",
+      "url": "https://www.screener.in/company/NEPHROPLUS/consolidated/"
+    },
+    {
+      "name": "Gland Pharma",
+      "code": "GLAND",
+      "url": "https://www.screener.in/company/GLAND/consolidated/"
+    },
+    {
+      "name": "Commerl. Synbags",
+      "code": "COMSYN",
+      "url": "https://www.screener.in/company/COMSYN/"
+    },
+    {
+      "name": "Akums Drugs",
+      "code": "AKUMS",
+      "url": "https://www.screener.in/company/AKUMS/consolidated/"
+    },
+    {
+      "name": "Atul",
+      "code": "ATUL",
+      "url": "https://www.screener.in/company/ATUL/consolidated/"
+    },
+    {
+      "name": "Team Lease Serv.",
+      "code": "TEAMLEASE",
+      "url": "https://www.screener.in/company/TEAMLEASE/consolidated/"
+    },
+    {
+      "name": "Rishabh Instrum.",
+      "code": "RISHABH",
+      "url": "https://www.screener.in/company/RISHABH/consolidated/"
+    },
+    {
+      "name": "GNA Axles",
+      "code": "GNA",
+      "url": "https://www.screener.in/company/GNA/consolidated/"
+    },
+    {
+      "name": "Rategain Travel",
+      "code": "RATEGAIN",
+      "url": "https://www.screener.in/company/RATEGAIN/consolidated/"
+    },
+    {
+      "name": "Belrise Industri",
+      "code": "BELRISE",
+      "url": "https://www.screener.in/company/BELRISE/"
+    },
+    {
+      "name": "Sansera Enginee.",
+      "code": "SANSERA",
+      "url": "https://www.screener.in/company/SANSERA/"
+    },
+    {
+      "name": "SIS",
+      "code": "SIS",
+      "url": "https://www.screener.in/company/SIS/consolidated/"
+    },
+    {
+      "name": "Lords Mark Industries",
+      "code": "501261",
+      "url": "https://www.screener.in/company/501261/"
+    },
+    {
+      "name": "Aegis Logistics",
+      "code": "AEGISLOG",
+      "url": "https://www.screener.in/company/AEGISLOG/consolidated/"
+    },
+    {
+      "name": "Gandhar Oil Ref.",
+      "code": "GANDHAR",
+      "url": "https://www.screener.in/company/GANDHAR/consolidated/"
+    },
+    {
+      "name": "Global Pet Indus",
+      "code": "GLOBALPET",
+      "url": "https://www.screener.in/company/GLOBALPET/"
+    },
+    {
+      "name": "Yuranus Infrast.",
+      "code": "536846",
+      "url": "https://www.screener.in/company/536846/"
+    },
+    {
+      "name": "Manoj Ceramic",
+      "code": "544073",
+      "url": "https://www.screener.in/company/544073/"
+    },
+    {
+      "name": "Yatharth Hospit.",
+      "code": "YATHARTH",
+      "url": "https://www.screener.in/company/YATHARTH/consolidated/"
+    },
+    {
+      "name": "Aurobindo Pharma",
+      "code": "AUROPHARMA",
+      "url": "https://www.screener.in/company/AUROPHARMA/consolidated/"
+    },
+    {
+      "name": "Somany Ceramics",
+      "code": "SOMANYCERA",
+      "url": "https://www.screener.in/company/SOMANYCERA/consolidated/"
+    },
+    {
+      "name": "Rulka",
+      "code": "RULKA",
+      "url": "https://www.screener.in/company/RULKA/"
+    },
+    {
+      "name": "Paramount Comm.",
+      "code": "PARACABLES",
+      "url": "https://www.screener.in/company/PARACABLES/consolidated/"
+    },
+    {
+      "name": "Huhtamaki India",
+      "code": "HUHTAMAKI",
+      "url": "https://www.screener.in/company/HUHTAMAKI/"
+    },
+    {
+      "name": "Gujarat Energy",
+      "code": "GUJENERGY",
+      "url": "https://www.screener.in/company/GUJENERGY/consolidated/"
+    },
+    {
+      "name": "Aster DM Quality",
+      "code": "ASTERDM",
+      "url": "https://www.screener.in/company/ASTERDM/consolidated/"
+    },
+    {
+      "name": "Fischer Medical",
+      "code": "FISCHER",
+      "url": "https://www.screener.in/company/FISCHER/consolidated/"
+    },
+    {
+      "name": "IOL Chemicals",
+      "code": "IOLCP",
+      "url": "https://www.screener.in/company/IOLCP/"
+    },
+    {
+      "name": "Globus Spirits",
+      "code": "GLOBUSSPR",
+      "url": "https://www.screener.in/company/GLOBUSSPR/consolidated/"
+    },
+    {
+      "name": "Texmaco Rail",
+      "code": "TEXRAIL",
+      "url": "https://www.screener.in/company/TEXRAIL/consolidated/"
+    },
+    {
+      "name": "HFCL",
+      "code": "HFCL",
+      "url": "https://www.screener.in/company/HFCL/consolidated/"
+    },
+    {
+      "name": "DEE Development",
+      "code": "DEEDEV",
+      "url": "https://www.screener.in/company/DEEDEV/consolidated/"
+    },
+    {
+      "name": "Siddhi Cotspin",
+      "code": "SIDDHICOTS",
+      "url": "https://www.screener.in/company/SIDDHICOTS/"
+    },
+    {
+      "name": "Axita Cotton",
+      "code": "AXITA",
+      "url": "https://www.screener.in/company/AXITA/"
+    },
+    {
+      "name": "Entero Healthcar",
+      "code": "ENTERO",
+      "url": "https://www.screener.in/company/ENTERO/consolidated/"
+    },
+    {
+      "name": "Shadowfax Technologies",
+      "code": "SHADOWFAX",
+      "url": "https://www.screener.in/company/SHADOWFAX/"
+    },
+    {
+      "name": "SG Mart",
+      "code": "SGMART",
+      "url": "https://www.screener.in/company/SGMART/consolidated/"
+    },
+    {
+      "name": "Cyient DLM",
+      "code": "CYIENTDLM",
+      "url": "https://www.screener.in/company/CYIENTDLM/consolidated/"
+    },
+    {
+      "name": "Jinkushal Indus.",
+      "code": "JKIPL",
+      "url": "https://www.screener.in/company/JKIPL/consolidated/"
+    },
+    {
+      "name": "GAIL (India)",
+      "code": "GAIL",
+      "url": "https://www.screener.in/company/GAIL/consolidated/"
+    },
+    {
+      "name": "Confidence Petro",
+      "code": "CONFIPET",
+      "url": "https://www.screener.in/company/CONFIPET/consolidated/"
+    },
+    {
+      "name": "JTL Industries",
+      "code": "JTLIND",
+      "url": "https://www.screener.in/company/JTLIND/"
+    },
+    {
+      "name": "MIC Electronics",
+      "code": "MICEL",
+      "url": "https://www.screener.in/company/MICEL/consolidated/"
+    },
+    {
+      "name": "Exide Inds.",
+      "code": "EXIDEIND",
+      "url": "https://www.screener.in/company/EXIDEIND/consolidated/"
+    },
+    {
+      "name": "Transpek Inds.",
+      "code": "TRANSPEK",
+      "url": "https://www.screener.in/company/TRANSPEK/consolidated/"
+    },
+    {
+      "name": "Lenskart Solut.",
+      "code": "LENSKART",
+      "url": "https://www.screener.in/company/LENSKART/consolidated/"
+    },
+    {
+      "name": "Morepen Labs.",
+      "code": "MOREPENLAB",
+      "url": "https://www.screener.in/company/MOREPENLAB/consolidated/"
+    },
+    {
+      "name": "Mahindra Logis.",
+      "code": "MAHLOG",
+      "url": "https://www.screener.in/company/MAHLOG/consolidated/"
+    },
+    {
+      "name": "Dhampur Sugar",
+      "code": "DHAMPURSUG",
+      "url": "https://www.screener.in/company/DHAMPURSUG/consolidated/"
+    },
+    {
+      "name": "Welspun Living",
+      "code": "WELSPUNLIV",
+      "url": "https://www.screener.in/company/WELSPUNLIV/consolidated/"
+    },
+    {
+      "name": "Medicamen Biotec",
+      "code": "MEDICAMEQ",
+      "url": "https://www.screener.in/company/MEDICAMEQ/consolidated/"
+    },
+    {
+      "name": "Bodal Chemicals",
+      "code": "BODALCHEM",
+      "url": "https://www.screener.in/company/BODALCHEM/consolidated/"
+    },
+    {
+      "name": "Hiliks Technolog",
+      "code": "539697",
+      "url": "https://www.screener.in/company/539697/"
+    },
+    {
+      "name": "Unichem Labs.",
+      "code": "UNICHEMLAB",
+      "url": "https://www.screener.in/company/UNICHEMLAB/consolidated/"
+    },
+    {
+      "name": "Gretex Industrie",
+      "code": "GRETEX",
+      "url": "https://www.screener.in/company/GRETEX/consolidated/"
+    },
+    {
+      "name": "Eternal",
+      "code": "ETERNAL",
+      "url": "https://www.screener.in/company/ETERNAL/consolidated/"
+    }
+  ]
+}

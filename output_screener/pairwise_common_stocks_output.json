@@ -1,0 +1,7331 @@
+[
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 37,
+    "commonStocks": [
+      {
+        "code": "500360",
+        "name": "Rapicut Carbides"
+      },
+      {
+        "code": "505693",
+        "name": "La Tim Metal & I"
+      },
+      {
+        "code": "514280",
+        "name": "Sanrhea Tech."
+      },
+      {
+        "code": "524136",
+        "name": "Pee Cee Cosma"
+      },
+      {
+        "code": "524218",
+        "name": "Resonance Speci."
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544074",
+        "name": "Shri Balaji"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544335",
+        "name": "B.R.Goyal Infra."
+      },
+      {
+        "code": "544675",
+        "name": "Gabion Technol."
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544843",
+        "name": "Advance Techno."
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "APLLTD",
+        "name": "Alembic Pharma"
+      },
+      {
+        "code": "CORDSCABLE",
+        "name": "Cords Cable"
+      },
+      {
+        "code": "COSMOFIRST",
+        "name": "Cosmo First"
+      },
+      {
+        "code": "DYNPRO",
+        "name": "Dynemic Products"
+      },
+      {
+        "code": "EMMVEE",
+        "name": "Emmvee Photovol."
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "GALAXYSURF",
+        "name": "Galaxy Surfact."
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "HEROMOTOCO",
+        "name": "Hero Motocorp"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "KANPRPLA",
+        "name": "Kanpur Plastipa."
+      },
+      {
+        "code": "KRISHNADEF",
+        "name": "Krishna Defence"
+      },
+      {
+        "code": "KRYSTAL",
+        "name": "Krystal Integrat"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "ORIENTELEC",
+        "name": "Orient Electric"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "RAJINDLTD",
+        "name": "Rajputana Indu."
+      },
+      {
+        "code": "RNBDENIMS",
+        "name": "R&B Denims"
+      },
+      {
+        "code": "RPTECH",
+        "name": "Rashi Peripheral"
+      },
+      {
+        "code": "SERVICE",
+        "name": "Service Care Ltd"
+      },
+      {
+        "code": "SONAMLTD",
+        "name": "Sonam"
+      },
+      {
+        "code": "VRLLOG",
+        "name": "VRL Logistics"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 32,
+    "commonStocks": [
+      {
+        "code": "500360",
+        "name": "Rapicut Carbides"
+      },
+      {
+        "code": "505693",
+        "name": "La Tim Metal & I"
+      },
+      {
+        "code": "524218",
+        "name": "Resonance Speci."
+      },
+      {
+        "code": "526137",
+        "name": "Shetron"
+      },
+      {
+        "code": "526231",
+        "name": "Standard Surfact"
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544675",
+        "name": "Gabion Technol."
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544809",
+        "name": "Adon Agro"
+      },
+      {
+        "code": "544843",
+        "name": "Advance Techno."
+      },
+      {
+        "code": "544848",
+        "name": "H. R. Hygiene"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "ADISOFT",
+        "name": "Adisoft Technol."
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "CORDSCABLE",
+        "name": "Cords Cable"
+      },
+      {
+        "code": "COSMOFIRST",
+        "name": "Cosmo First"
+      },
+      {
+        "code": "DYNAMIC",
+        "name": "Dynamic Services"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "GANDHAR",
+        "name": "Gandhar Oil Ref."
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "MARUSHIKA",
+        "name": "Marushika Tech."
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "POSITRON",
+        "name": "Positron Energy"
+      },
+      {
+        "code": "PULZ",
+        "name": "Pulz Electronics"
+      },
+      {
+        "code": "RAPIDFLEET",
+        "name": "Rapid Fleet"
+      },
+      {
+        "code": "RPTECH",
+        "name": "Rashi Peripheral"
+      },
+      {
+        "code": "SOTL",
+        "name": "Savita Oil Tech"
+      },
+      {
+        "code": "TOTAL",
+        "name": "Total Transport"
+      },
+      {
+        "code": "UNIVASTU",
+        "name": "Univastu India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 28,
+    "commonStocks": [
+      {
+        "code": "505893",
+        "name": "Hindustan Hardy"
+      },
+      {
+        "code": "512103",
+        "name": "Nidhi Granites"
+      },
+      {
+        "code": "532329",
+        "name": "Danlaw Tech."
+      },
+      {
+        "code": "543926",
+        "name": "Bizotic Commer."
+      },
+      {
+        "code": "544224",
+        "name": "Afcom Holdings"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544518",
+        "name": "L. T. Elevator"
+      },
+      {
+        "code": "544695",
+        "name": "Msafe Equipments"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "AJANTPHARM",
+        "name": "Ajanta Pharma"
+      },
+      {
+        "code": "ANLON",
+        "name": "Anlon Tech"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "EFFWA",
+        "name": "Effwa Infra"
+      },
+      {
+        "code": "EMMVEE",
+        "name": "Emmvee Photovol."
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "IKS",
+        "name": "Inventurus Knowl"
+      },
+      {
+        "code": "KENNAMET",
+        "name": "Kennametal India"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "KNACK",
+        "name": "Knack Packaging"
+      },
+      {
+        "code": "KPL",
+        "name": "Kwality Pharma"
+      },
+      {
+        "code": "KRISHNADEF",
+        "name": "Krishna Defence"
+      },
+      {
+        "code": "MANORAMA",
+        "name": "Manorama Indust."
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "POLYCAB",
+        "name": "Polycab India"
+      },
+      {
+        "code": "TECHNOCRAF",
+        "name": "Technocraft Ven."
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 26,
+    "commonStocks": [
+      {
+        "code": "526433",
+        "name": "ASM Technologies"
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "543373",
+        "name": "Shri Venkatesh"
+      },
+      {
+        "code": "543926",
+        "name": "Bizotic Commer."
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544335",
+        "name": "B.R.Goyal Infra."
+      },
+      {
+        "code": "ANLON",
+        "name": "Anlon Tech"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "COFORGE",
+        "name": "Coforge"
+      },
+      {
+        "code": "CRAFTSMAN",
+        "name": "Craftsman Auto"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "KALYANKJIL",
+        "name": "Kalyan Jewellers"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "KORE",
+        "name": "Jay Jalaram Tech"
+      },
+      {
+        "code": "KRISHNADEF",
+        "name": "Krishna Defence"
+      },
+      {
+        "code": "LAGNAM",
+        "name": "Lagnam Spintex"
+      },
+      {
+        "code": "LUMAXTECH",
+        "name": "Lumax Auto Tech."
+      },
+      {
+        "code": "MANORAMA",
+        "name": "Manorama Indust."
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "POLYCAB",
+        "name": "Polycab India"
+      },
+      {
+        "code": "SEJALLTD",
+        "name": "Sejal Glass"
+      },
+      {
+        "code": "SPECTRUM",
+        "name": "Spectrum Electr."
+      },
+      {
+        "code": "TDPOWERSYS",
+        "name": "TD Power Systems"
+      },
+      {
+        "code": "TIMEX",
+        "name": "Timex Group"
+      },
+      {
+        "code": "UNIVASTU",
+        "name": "Univastu India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 21,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "ALLDIGI",
+        "name": "Alldigi Tech"
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "ECOSMOBLTY",
+        "name": "Ecos (India)"
+      },
+      {
+        "code": "EMMVEE",
+        "name": "Emmvee Photovol."
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "INDOTECH",
+        "name": "Indo Tech.Trans."
+      },
+      {
+        "code": "JYOTIRES",
+        "name": "Jyoti Resins"
+      },
+      {
+        "code": "KOTHARIPET",
+        "name": "Kothari Petroche"
+      },
+      {
+        "code": "KRISHNADEF",
+        "name": "Krishna Defence"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "NATIONALUM",
+        "name": "Natl. Aluminium"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "SHARDACROP",
+        "name": "Sharda Cropchem"
+      },
+      {
+        "code": "SWARAJENG",
+        "name": "Swaraj Engines"
+      },
+      {
+        "code": "TRAVELFOOD",
+        "name": "Travel Food"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 20,
+    "commonStocks": [
+      {
+        "code": "500360",
+        "name": "Rapicut Carbides"
+      },
+      {
+        "code": "511626",
+        "name": "R R Fin. Cons."
+      },
+      {
+        "code": "512399",
+        "name": "Sera Investments"
+      },
+      {
+        "code": "538565",
+        "name": "Vistar Amar"
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "GLOBALPET",
+        "name": "Global Pet Indus"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "RAJINDLTD",
+        "name": "Rajputana Indu."
+      },
+      {
+        "code": "RNBDENIMS",
+        "name": "R&B Denims"
+      },
+      {
+        "code": "SERVICE",
+        "name": "Service Care Ltd"
+      },
+      {
+        "code": "SHRITECH",
+        "name": "Shri Techtex"
+      },
+      {
+        "code": "USASEEDS",
+        "name": "Upsurge Seeds"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      },
+      {
+        "code": "WTICAB",
+        "name": "Wise Travel"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 20,
+    "commonStocks": [
+      {
+        "code": "544310",
+        "name": "Yash Highvoltage"
+      },
+      {
+        "code": "544810",
+        "name": "Sampark India"
+      },
+      {
+        "code": "APARINDS",
+        "name": "Apar Inds."
+      },
+      {
+        "code": "ARIS",
+        "name": "Arisinfra Solu."
+      },
+      {
+        "code": "AVALON",
+        "name": "Avalon Tech"
+      },
+      {
+        "code": "EXIDEIND",
+        "name": "Exide Inds."
+      },
+      {
+        "code": "GANDHAR",
+        "name": "Gandhar Oil Ref."
+      },
+      {
+        "code": "HEROMOTOCO",
+        "name": "Hero Motocorp"
+      },
+      {
+        "code": "JAMNAAUTO",
+        "name": "Jamna Auto Inds."
+      },
+      {
+        "code": "KALYANKJIL",
+        "name": "Kalyan Jewellers"
+      },
+      {
+        "code": "MARKSANS",
+        "name": "Marksans Pharma"
+      },
+      {
+        "code": "NEPHROPLUS",
+        "name": "Nephrocare Health Services"
+      },
+      {
+        "code": "NYKAA",
+        "name": "FSN E-Commerce"
+      },
+      {
+        "code": "RUBICON",
+        "name": "Rubicon Research"
+      },
+      {
+        "code": "SBCL",
+        "name": "Shivalik Bimetal"
+      },
+      {
+        "code": "SHADOWFAX",
+        "name": "Shadowfax Technologies"
+      },
+      {
+        "code": "SHAILY",
+        "name": "Shaily Engineer."
+      },
+      {
+        "code": "SHETHJI",
+        "name": "Shreeji Global"
+      },
+      {
+        "code": "SYRMA",
+        "name": "Syrma SGS Tech."
+      },
+      {
+        "code": "VRLLOG",
+        "name": "VRL Logistics"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "aNUNAY NEW",
+    "screenBUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "commonCount": 19,
+    "commonStocks": [
+      {
+        "code": "523160",
+        "name": "Foseco Crucible (India)"
+      },
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "ASAL",
+        "name": "Automotive Stamp"
+      },
+      {
+        "code": "BIRLACORPN",
+        "name": "Birla Corpn."
+      },
+      {
+        "code": "EMAMIPAP",
+        "name": "Emami Paper"
+      },
+      {
+        "code": "GOODYEAR",
+        "name": "Goodyear India"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "MANIKA",
+        "name": "Manika Plastech"
+      },
+      {
+        "code": "MARALOVER",
+        "name": "Maral Overseas"
+      },
+      {
+        "code": "NAHARSPING",
+        "name": "Nahar Spinning"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "RHL",
+        "name": "Robust Hotels"
+      },
+      {
+        "code": "SAHYADRI",
+        "name": "Sahyadri Industr"
+      },
+      {
+        "code": "SAYAJIIND",
+        "name": "Sayaji Industr"
+      },
+      {
+        "code": "SPECIALITY",
+        "name": "Speciality Rest."
+      },
+      {
+        "code": "VISAKAIND",
+        "name": "Visaka Industrie"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 18,
+    "commonStocks": [
+      {
+        "code": "505693",
+        "name": "La Tim Metal & I"
+      },
+      {
+        "code": "513252",
+        "name": "Jay Ushin"
+      },
+      {
+        "code": "ADVENZYMES",
+        "name": "Advanced Enzyme"
+      },
+      {
+        "code": "ALLDIGI",
+        "name": "Alldigi Tech"
+      },
+      {
+        "code": "AMRUTANJAN",
+        "name": "Amrutanjan Healt"
+      },
+      {
+        "code": "BBTC",
+        "name": "The Bombay Burmah"
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "CARYSIL",
+        "name": "Carysil"
+      },
+      {
+        "code": "DOLLAR",
+        "name": "Dollar Industrie"
+      },
+      {
+        "code": "GREENPLY",
+        "name": "Greenply Industr"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "INFY",
+        "name": "Infosys"
+      },
+      {
+        "code": "MASTEK",
+        "name": "Mastek"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "PRITIKAUTO",
+        "name": "Pritika Auto"
+      },
+      {
+        "code": "SEKURITIND",
+        "name": "Saint-Gob. Sekur"
+      },
+      {
+        "code": "TANLA",
+        "name": "Tanla Platforms"
+      },
+      {
+        "code": "VOITHPAPR",
+        "name": "Voith Paper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 17,
+    "commonStocks": [
+      {
+        "code": "544224",
+        "name": "Afcom Holdings"
+      },
+      {
+        "code": "544695",
+        "name": "Msafe Equipments"
+      },
+      {
+        "code": "ALLDIGI",
+        "name": "Alldigi Tech"
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "CRIZAC",
+        "name": "Crizac"
+      },
+      {
+        "code": "ECLERX",
+        "name": "eClerx Services"
+      },
+      {
+        "code": "EMMVEE",
+        "name": "Emmvee Photovol."
+      },
+      {
+        "code": "FRONTSP",
+        "name": "Frontier Springs"
+      },
+      {
+        "code": "GILLETTE",
+        "name": "Gillette India"
+      },
+      {
+        "code": "HBLENGINE",
+        "name": "HBL Engineering"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "JSLL",
+        "name": "Jeena Sikho"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "KPL",
+        "name": "Kwality Pharma"
+      },
+      {
+        "code": "MANORAMA",
+        "name": "Manorama Indust."
+      },
+      {
+        "code": "TRAVELFOOD",
+        "name": "Travel Food"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 17,
+    "commonStocks": [
+      {
+        "code": "500360",
+        "name": "Rapicut Carbides"
+      },
+      {
+        "code": "505693",
+        "name": "La Tim Metal & I"
+      },
+      {
+        "code": "524218",
+        "name": "Resonance Speci."
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544675",
+        "name": "Gabion Technol."
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544843",
+        "name": "Advance Techno."
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "CORDSCABLE",
+        "name": "Cords Cable"
+      },
+      {
+        "code": "COSMOFIRST",
+        "name": "Cosmo First"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "RPTECH",
+        "name": "Rashi Peripheral"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 16,
+    "commonStocks": [
+      {
+        "code": "500319",
+        "name": "Indian Sucrose"
+      },
+      {
+        "code": "512441",
+        "name": "Enbee Trade"
+      },
+      {
+        "code": "530617",
+        "name": "Sampre Nutrition"
+      },
+      {
+        "code": "530695",
+        "name": "Prime Property"
+      },
+      {
+        "code": "531784",
+        "name": "KCL Infra"
+      },
+      {
+        "code": "538496",
+        "name": "Tarini Internat."
+      },
+      {
+        "code": "538770",
+        "name": "Crane Infra"
+      },
+      {
+        "code": "539692",
+        "name": "Interactive Fin"
+      },
+      {
+        "code": "540259",
+        "name": "Shangar Decor"
+      },
+      {
+        "code": "540730",
+        "name": "Mehai Technology"
+      },
+      {
+        "code": "542446",
+        "name": "Jonjua Overseas"
+      },
+      {
+        "code": "BFINVEST",
+        "name": "BF Investment"
+      },
+      {
+        "code": "GKB",
+        "name": "GKB Ophthalmics"
+      },
+      {
+        "code": "NBIFIN",
+        "name": "NBI Indl. Fin."
+      },
+      {
+        "code": "RAJPALAYAM",
+        "name": "Rajapalayam Mill"
+      },
+      {
+        "code": "SILINV",
+        "name": "SIL Investments"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 15,
+    "commonStocks": [
+      {
+        "code": "531287",
+        "name": "National Plastic"
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "538546",
+        "name": "Bansal Roofing"
+      },
+      {
+        "code": "541144",
+        "name": "Active Clothing"
+      },
+      {
+        "code": "BBTCL",
+        "name": "B&B Triplewall"
+      },
+      {
+        "code": "EFFWA",
+        "name": "Effwa Infra"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "HPTL",
+        "name": "HP Telecom"
+      },
+      {
+        "code": "INFINIUM",
+        "name": "Infinium Pharma"
+      },
+      {
+        "code": "LAGNAM",
+        "name": "Lagnam Spintex"
+      },
+      {
+        "code": "MANAKSTEEL",
+        "name": "Manaksia Steels"
+      },
+      {
+        "code": "MARKSANS",
+        "name": "Marksans Pharma"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "SAMBHV",
+        "name": "Sambhv Steel"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 14,
+    "commonStocks": [
+      {
+        "code": "538546",
+        "name": "Bansal Roofing"
+      },
+      {
+        "code": "544335",
+        "name": "B.R.Goyal Infra."
+      },
+      {
+        "code": "544897",
+        "name": "Paluck Technol."
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "HEROMOTOCO",
+        "name": "Hero Motocorp"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "JAYNECOIND",
+        "name": "Jayaswal Neco"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "MANIKA",
+        "name": "Manika Plastech"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "POSITRON",
+        "name": "Positron Energy"
+      },
+      {
+        "code": "RAJINDLTD",
+        "name": "Rajputana Indu."
+      },
+      {
+        "code": "SPUNWEB",
+        "name": "Spunweb Nonwoven"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 14,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544746",
+        "name": "Safety Controls"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "BBTC",
+        "name": "The Bombay Burmah"
+      },
+      {
+        "code": "BRAHMINFRA",
+        "name": "Brahmaputra Inf."
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "HECPROJECT",
+        "name": "HEC Infra Proj."
+      },
+      {
+        "code": "NATIONALUM",
+        "name": "Natl. Aluminium"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "TRANSRAILL",
+        "name": "Transrail Light"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 14,
+    "commonStocks": [
+      {
+        "code": "531173",
+        "name": "Syschem (India)"
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544335",
+        "name": "B.R.Goyal Infra."
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "HECPROJECT",
+        "name": "HEC Infra Proj."
+      },
+      {
+        "code": "INDOTECH",
+        "name": "Indo Tech.Trans."
+      },
+      {
+        "code": "KRISHNADEF",
+        "name": "Krishna Defence"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 14,
+    "commonStocks": [
+      {
+        "code": "543926",
+        "name": "Bizotic Commer."
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "ANLON",
+        "name": "Anlon Tech"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "FRONTSP",
+        "name": "Frontier Springs"
+      },
+      {
+        "code": "INDOTECH",
+        "name": "Indo Tech.Trans."
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "KRISHNADEF",
+        "name": "Krishna Defence"
+      },
+      {
+        "code": "MANORAMA",
+        "name": "Manorama Indust."
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "POLYCAB",
+        "name": "Polycab India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 13,
+    "commonStocks": [
+      {
+        "code": "513252",
+        "name": "Jay Ushin"
+      },
+      {
+        "code": "539196",
+        "name": "Amba Enterprises"
+      },
+      {
+        "code": "541353",
+        "name": "Innovators"
+      },
+      {
+        "code": "543943",
+        "name": "Asarfi Hospital"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "BBTC",
+        "name": "The Bombay Burmah"
+      },
+      {
+        "code": "CLAYCRAFT",
+        "name": "Clay Craft India"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "INDOTECH",
+        "name": "Indo Tech.Trans."
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "SHARDACROP",
+        "name": "Sharda Cropchem"
+      },
+      {
+        "code": "TRANSRAILL",
+        "name": "Transrail Light"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 12,
+    "commonStocks": [
+      {
+        "code": "513252",
+        "name": "Jay Ushin"
+      },
+      {
+        "code": "APLAPOLLO",
+        "name": "APL Apollo Tubes"
+      },
+      {
+        "code": "ATUL",
+        "name": "Atul"
+      },
+      {
+        "code": "BBTC",
+        "name": "The Bombay Burmah"
+      },
+      {
+        "code": "CCAVENUE",
+        "name": "AvenuesAI"
+      },
+      {
+        "code": "FCSSOFT",
+        "name": "FCS Software"
+      },
+      {
+        "code": "GUJENERGY",
+        "name": "Gujarat Energy"
+      },
+      {
+        "code": "INDBANK",
+        "name": "Indbank Merchant"
+      },
+      {
+        "code": "MAHLIFE",
+        "name": "Mahindra Life."
+      },
+      {
+        "code": "PAGEIND",
+        "name": "Page Industries"
+      },
+      {
+        "code": "SCHAND",
+        "name": "S Chand & Compan"
+      },
+      {
+        "code": "SUYOG",
+        "name": "Suyog Telematics"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 12,
+    "commonStocks": [
+      {
+        "code": "512399",
+        "name": "Sera Investments"
+      },
+      {
+        "code": "ADVENZYMES",
+        "name": "Advanced Enzyme"
+      },
+      {
+        "code": "AJMERA",
+        "name": "Ajmera Realty"
+      },
+      {
+        "code": "ALLDIGI",
+        "name": "Alldigi Tech"
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "BRAHMINFRA",
+        "name": "Brahmaputra Inf."
+      },
+      {
+        "code": "EMMVEE",
+        "name": "Emmvee Photovol."
+      },
+      {
+        "code": "GPPL",
+        "name": "Guj Pipavav Port"
+      },
+      {
+        "code": "KRSNAA",
+        "name": "Krsnaa Diagnost."
+      },
+      {
+        "code": "TRAVELFOOD",
+        "name": "Travel Food"
+      },
+      {
+        "code": "VOITHPAPR",
+        "name": "Voith Paper"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 11,
+    "commonStocks": [
+      {
+        "code": "544335",
+        "name": "B.R.Goyal Infra."
+      },
+      {
+        "code": "544687",
+        "name": "Hannah Joseph"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GPPL",
+        "name": "Guj Pipavav Port"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "HEROMOTOCO",
+        "name": "Hero Motocorp"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "NATIONALUM",
+        "name": "Natl. Aluminium"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "RAJINDLTD",
+        "name": "Rajputana Indu."
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 11,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544809",
+        "name": "Adon Agro"
+      },
+      {
+        "code": "544897",
+        "name": "Paluck Technol."
+      },
+      {
+        "code": "544904",
+        "name": "Fly-Hi Maritime"
+      },
+      {
+        "code": "DYNAMIC",
+        "name": "Dynamic Services"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "MARUSHIKA",
+        "name": "Marushika Tech."
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 11,
+    "commonStocks": [
+      {
+        "code": "530741",
+        "name": "Ovobel Foods"
+      },
+      {
+        "code": "531502",
+        "name": "Esaar (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "CHENNPETRO",
+        "name": "C P C L"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "GGBL",
+        "name": "Ganesh Green"
+      },
+      {
+        "code": "NATIONALUM",
+        "name": "Natl. Aluminium"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "SYSTANGO",
+        "name": "Systango Tech"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 11,
+    "commonStocks": [
+      {
+        "code": "505893",
+        "name": "Hindustan Hardy"
+      },
+      {
+        "code": "517246",
+        "name": "B C C Fuba India"
+      },
+      {
+        "code": "541144",
+        "name": "Active Clothing"
+      },
+      {
+        "code": "543373",
+        "name": "Shri Venkatesh"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "ABCIND",
+        "name": "ABC Industries India"
+      },
+      {
+        "code": "BHAGYANGR",
+        "name": "Bhagyanagar Ind"
+      },
+      {
+        "code": "DYNAMIC",
+        "name": "Dynamic Services"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "SPECTRUM",
+        "name": "Spectrum Electr."
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "3)Unique factors",
+    "screenBUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "521178",
+        "name": "Sri Ramakr. Mill"
+      },
+      {
+        "code": "538546",
+        "name": "Bansal Roofing"
+      },
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "FIEMIND",
+        "name": "Fiem Industries"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "TPLPLASTEH",
+        "name": "TPL Plastech"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "517514",
+        "name": "D & H India"
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "543943",
+        "name": "Asarfi Hospital"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GREENPLY",
+        "name": "Greenply Industr"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "ONDOOR",
+        "name": "On Door Concepts"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Magic Formula",
+    "screenBUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "512257",
+        "name": "Swasti Vin. Art"
+      },
+      {
+        "code": "521178",
+        "name": "Sri Ramakr. Mill"
+      },
+      {
+        "code": "526739",
+        "name": "Narmada Gelatine"
+      },
+      {
+        "code": "542682",
+        "name": "Harish Textile"
+      },
+      {
+        "code": "544897",
+        "name": "Paluck Technol."
+      },
+      {
+        "code": "544910",
+        "name": "Apana Logistics"
+      },
+      {
+        "code": "CHENNPETRO",
+        "name": "C P C L"
+      },
+      {
+        "code": "IOC",
+        "name": "I O C L"
+      },
+      {
+        "code": "MHLXMIRU",
+        "name": "Mahalaxmi Rubtec"
+      },
+      {
+        "code": "NATIONALUM",
+        "name": "Natl. Aluminium"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "APCOTEXIND",
+        "name": "Apcotex Industri"
+      },
+      {
+        "code": "BBTCL",
+        "name": "B&B Triplewall"
+      },
+      {
+        "code": "DYNPRO",
+        "name": "Dynemic Products"
+      },
+      {
+        "code": "GVT&D",
+        "name": "GE Vernova T&D"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "KAJARIACER",
+        "name": "Kajaria Ceramics"
+      },
+      {
+        "code": "MANIKA",
+        "name": "Manika Plastech"
+      },
+      {
+        "code": "MILKYMIST",
+        "name": "Milky Mist Dairy"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "505685",
+        "name": "Taparia Tools"
+      },
+      {
+        "code": "508905",
+        "name": "Nexome Cap. Mkt."
+      },
+      {
+        "code": "526727",
+        "name": "Garnet Construct"
+      },
+      {
+        "code": "530695",
+        "name": "Prime Property"
+      },
+      {
+        "code": "538897",
+        "name": "SHRI NIWAS L& F."
+      },
+      {
+        "code": "BFINVEST",
+        "name": "BF Investment"
+      },
+      {
+        "code": "CORALFINAC",
+        "name": "Coral India Fin."
+      },
+      {
+        "code": "HRYNSHP",
+        "name": "Hariyana Ship"
+      },
+      {
+        "code": "PALASHSECU",
+        "name": "Palash Securi."
+      },
+      {
+        "code": "SILINV",
+        "name": "SIL Investments"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "512257",
+        "name": "Swasti Vin. Art"
+      },
+      {
+        "code": "521228",
+        "name": "Tatia Global"
+      },
+      {
+        "code": "530695",
+        "name": "Prime Property"
+      },
+      {
+        "code": "531268",
+        "name": "B2B Soft.Tech."
+      },
+      {
+        "code": "542046",
+        "name": "Vivid Mercantile"
+      },
+      {
+        "code": "542682",
+        "name": "Harish Textile"
+      },
+      {
+        "code": "BBTC",
+        "name": "The Bombay Burmah"
+      },
+      {
+        "code": "BFINVEST",
+        "name": "BF Investment"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "SILINV",
+        "name": "SIL Investments"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 10,
+    "commonStocks": [
+      {
+        "code": "APTUS",
+        "name": "Aptus Value Hou."
+      },
+      {
+        "code": "ASMS",
+        "name": "Avio Smart Market"
+      },
+      {
+        "code": "CRISIL",
+        "name": "CRISIL"
+      },
+      {
+        "code": "GREENPLY",
+        "name": "Greenply Industr"
+      },
+      {
+        "code": "HOMEFIRST",
+        "name": "Home First Finan"
+      },
+      {
+        "code": "KKCL",
+        "name": "Kewal Kir.Cloth."
+      },
+      {
+        "code": "MEDICO",
+        "name": "Medico Remedies"
+      },
+      {
+        "code": "PUNJABCHEM",
+        "name": "Punjab Chemicals"
+      },
+      {
+        "code": "SIGIND",
+        "name": "Signet Industrie"
+      },
+      {
+        "code": "VSTTILLERS",
+        "name": "VST Till. Tract."
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 9,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "ADISOFT",
+        "name": "Adisoft Technol."
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "BUILDPRO",
+        "name": "Shankara Buildpro"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "POSITRON",
+        "name": "Positron Energy"
+      },
+      {
+        "code": "SANDUMA",
+        "name": "Sandur Manganese"
+      },
+      {
+        "code": "UNIVASTU",
+        "name": "Univastu India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 9,
+    "commonStocks": [
+      {
+        "code": "543363",
+        "name": "Prevest Denpro"
+      },
+      {
+        "code": "ADVENZYMES",
+        "name": "Advanced Enzyme"
+      },
+      {
+        "code": "AFFLE",
+        "name": "Affle 3i"
+      },
+      {
+        "code": "ALLDIGI",
+        "name": "Alldigi Tech"
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "GILLETTE",
+        "name": "Gillette India"
+      },
+      {
+        "code": "HCLTECH",
+        "name": "HCL Technologies"
+      },
+      {
+        "code": "PGHL",
+        "name": "P & G Health Ltd"
+      },
+      {
+        "code": "VOITHPAPR",
+        "name": "Voith Paper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 9,
+    "commonStocks": [
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "GODFRYPHLP",
+        "name": "Godfrey Phillips"
+      },
+      {
+        "code": "INDOTECH",
+        "name": "Indo Tech.Trans."
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "PAGEIND",
+        "name": "Page Industries"
+      },
+      {
+        "code": "SHANTIGOLD",
+        "name": "Shanti Gold"
+      },
+      {
+        "code": "SHARDACROP",
+        "name": "Sharda Cropchem"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "514030",
+        "name": "Deepak Spinners"
+      },
+      {
+        "code": "531814",
+        "name": "Tirupati Sarjan"
+      },
+      {
+        "code": "532304",
+        "name": "KJMC Corporate"
+      },
+      {
+        "code": "538787",
+        "name": "Goenka Business"
+      },
+      {
+        "code": "ANMOL",
+        "name": "Anmol India"
+      },
+      {
+        "code": "RHL",
+        "name": "Robust Hotels"
+      },
+      {
+        "code": "SICAGEN",
+        "name": "Sicagen India"
+      },
+      {
+        "code": "VERANDA",
+        "name": "Veranda Learning"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544809",
+        "name": "Adon Agro"
+      },
+      {
+        "code": "DYNAMIC",
+        "name": "Dynamic Services"
+      },
+      {
+        "code": "MARUSHIKA",
+        "name": "Marushika Tech."
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "AMRUTANJAN",
+        "name": "Amrutanjan Healt"
+      },
+      {
+        "code": "ATUL",
+        "name": "Atul"
+      },
+      {
+        "code": "CASTROLIND",
+        "name": "Castrol India"
+      },
+      {
+        "code": "EPL",
+        "name": "EPL Ltd"
+      },
+      {
+        "code": "GUJENERGY",
+        "name": "Gujarat Energy"
+      },
+      {
+        "code": "JAMNAAUTO",
+        "name": "Jamna Auto Inds."
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      },
+      {
+        "code": "VGUARD",
+        "name": "V-Guard Industri"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "514470",
+        "name": "Winsome Textile"
+      },
+      {
+        "code": "523116",
+        "name": "Sanco Trans"
+      },
+      {
+        "code": "DABUR",
+        "name": "Dabur India"
+      },
+      {
+        "code": "LTM",
+        "name": "LTM"
+      },
+      {
+        "code": "RAJPALAYAM",
+        "name": "Rajapalayam Mill"
+      },
+      {
+        "code": "SIGIND",
+        "name": "Signet Industrie"
+      },
+      {
+        "code": "TCI",
+        "name": "Transport Corp."
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "ALLDIGI",
+        "name": "Alldigi Tech"
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "CASTROLIND",
+        "name": "Castrol India"
+      },
+      {
+        "code": "GILLETTE",
+        "name": "Gillette India"
+      },
+      {
+        "code": "INFOBEAN",
+        "name": "InfoBeans Tech."
+      },
+      {
+        "code": "IRCTC",
+        "name": "I R C T C"
+      },
+      {
+        "code": "LTM",
+        "name": "LTM"
+      },
+      {
+        "code": "PAGEIND",
+        "name": "Page Industries"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "ARVINDFASN",
+        "name": "Arvind Fashions."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "JITFINFRA",
+        "name": "JITF Infra Logis"
+      },
+      {
+        "code": "MINDTECK",
+        "name": "Mindteck (India)"
+      },
+      {
+        "code": "NEWGEN",
+        "name": "Newgen Software"
+      },
+      {
+        "code": "SONATSOFTW",
+        "name": "Sonata Software"
+      },
+      {
+        "code": "SOUTHWEST",
+        "name": "South West Pinn."
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "544224",
+        "name": "Afcom Holdings"
+      },
+      {
+        "code": "544695",
+        "name": "Msafe Equipments"
+      },
+      {
+        "code": "EMMVEE",
+        "name": "Emmvee Photovol."
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "KPL",
+        "name": "Kwality Pharma"
+      },
+      {
+        "code": "MANORAMA",
+        "name": "Manorama Indust."
+      },
+      {
+        "code": "RPEL",
+        "name": "Raghav Product."
+      },
+      {
+        "code": "TEAMTECH",
+        "name": "Teamtech Formwork"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "ASTERDM",
+        "name": "Aster DM Quality"
+      },
+      {
+        "code": "COMSYN",
+        "name": "Commerl. Synbags"
+      },
+      {
+        "code": "FILATEX",
+        "name": "Filatex India"
+      },
+      {
+        "code": "FISCHER",
+        "name": "Fischer Medical"
+      },
+      {
+        "code": "GANDHAR",
+        "name": "Gandhar Oil Ref."
+      },
+      {
+        "code": "GRETEX",
+        "name": "Gretex Industrie"
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      },
+      {
+        "code": "VRLLOG",
+        "name": "VRL Logistics"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "519471",
+        "name": "Ambar Protein"
+      },
+      {
+        "code": "531173",
+        "name": "Syschem (India)"
+      },
+      {
+        "code": "543943",
+        "name": "Asarfi Hospital"
+      },
+      {
+        "code": "JYOTIRES",
+        "name": "Jyoti Resins"
+      },
+      {
+        "code": "MALLCOM",
+        "name": "Mallcom (India)"
+      },
+      {
+        "code": "MAYURUNIQ",
+        "name": "Mayur Uniquoters"
+      },
+      {
+        "code": "UYFINCORP",
+        "name": "U. Y. Fincorp"
+      },
+      {
+        "code": "VRLLOG",
+        "name": "VRL Logistics"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 8,
+    "commonStocks": [
+      {
+        "code": "523309",
+        "name": "Shri Gang Indus"
+      },
+      {
+        "code": "543943",
+        "name": "Asarfi Hospital"
+      },
+      {
+        "code": "ALANKIT",
+        "name": "Alankit"
+      },
+      {
+        "code": "CHAMBLFERT",
+        "name": "Chambal Fert."
+      },
+      {
+        "code": "ELECTCAST",
+        "name": "Electrost.Cast."
+      },
+      {
+        "code": "MAHSEAMLES",
+        "name": "Mah. Seamless"
+      },
+      {
+        "code": "MKEXIM",
+        "name": "M K Exim India"
+      },
+      {
+        "code": "REPRO",
+        "name": "Repro India"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "ECLERX",
+        "name": "eClerx Services"
+      },
+      {
+        "code": "EFFWA",
+        "name": "Effwa Infra"
+      },
+      {
+        "code": "FIEMIND",
+        "name": "Fiem Industries"
+      },
+      {
+        "code": "INFOBEAN",
+        "name": "InfoBeans Tech."
+      },
+      {
+        "code": "JSLL",
+        "name": "Jeena Sikho"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "539196",
+        "name": "Amba Enterprises"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "TRANSRAILL",
+        "name": "Transrail Light"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "ADISOFT",
+        "name": "Adisoft Technol."
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "POSITRON",
+        "name": "Positron Energy"
+      },
+      {
+        "code": "UNIVASTU",
+        "name": "Univastu India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "CHENNPETRO",
+        "name": "C P C L"
+      },
+      {
+        "code": "FIEMIND",
+        "name": "Fiem Industries"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "NATIONALUM",
+        "name": "Natl. Aluminium"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "ASAL",
+        "name": "Automotive Stamp"
+      },
+      {
+        "code": "BBTCL",
+        "name": "B&B Triplewall"
+      },
+      {
+        "code": "DOLLAR",
+        "name": "Dollar Industrie"
+      },
+      {
+        "code": "ENKEIWHEL",
+        "name": "Enkei Wheels"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "KAJARIACER",
+        "name": "Kajaria Ceramics"
+      },
+      {
+        "code": "PUNJABCHEM",
+        "name": "Punjab Chemicals"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "519477",
+        "name": "CIAN Agro"
+      },
+      {
+        "code": "BIRLACORPN",
+        "name": "Birla Corpn."
+      },
+      {
+        "code": "DYNPRO",
+        "name": "Dynemic Products"
+      },
+      {
+        "code": "JAGRAN",
+        "name": "Jagran Prakashan"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "SAHYADRI",
+        "name": "Sahyadri Industr"
+      },
+      {
+        "code": "UFO",
+        "name": "UFO Moviez"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "544774",
+        "name": "SMR Jewels"
+      },
+      {
+        "code": "CORALFINAC",
+        "name": "Coral India Fin."
+      },
+      {
+        "code": "CUDML",
+        "name": "Cash UR Drive"
+      },
+      {
+        "code": "DRCSYSTEMS",
+        "name": "DRC Systems"
+      },
+      {
+        "code": "GKENERGY",
+        "name": "GK Energy"
+      },
+      {
+        "code": "SYSTANGO",
+        "name": "Systango Tech"
+      },
+      {
+        "code": "WAAREEINDO",
+        "name": "Indosolar"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "500360",
+        "name": "Rapicut Carbides"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "RAJINDLTD",
+        "name": "Rajputana Indu."
+      },
+      {
+        "code": "RNBDENIMS",
+        "name": "R&B Denims"
+      },
+      {
+        "code": "SERVICE",
+        "name": "Service Care Ltd"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "BCG",
+        "name": "Brightcom Group"
+      },
+      {
+        "code": "GENUSPAPER",
+        "name": "Genus Paper & Bo"
+      },
+      {
+        "code": "GSFC",
+        "name": "G S F C"
+      },
+      {
+        "code": "MURUDCERA",
+        "name": "Murudesh.Ceramic"
+      },
+      {
+        "code": "PFS",
+        "name": "PTC India Fin"
+      },
+      {
+        "code": "RAYMONDLSL",
+        "name": "Raymond Lifestyl"
+      },
+      {
+        "code": "ZUARI",
+        "name": "Zuari Agro Chem."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "505693",
+        "name": "La Tim Metal & I"
+      },
+      {
+        "code": "BBTCL",
+        "name": "B&B Triplewall"
+      },
+      {
+        "code": "CENTEXT",
+        "name": "Century Extrus."
+      },
+      {
+        "code": "DONEAR",
+        "name": "Donear Inds."
+      },
+      {
+        "code": "JAMNAAUTO",
+        "name": "Jamna Auto Inds."
+      },
+      {
+        "code": "JETFREIGHT",
+        "name": "Jet Freight"
+      },
+      {
+        "code": "KAJARIACER",
+        "name": "Kajaria Ceramics"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "507968",
+        "name": "Sahaj Digital"
+      },
+      {
+        "code": "519031",
+        "name": "Shah Foods"
+      },
+      {
+        "code": "538786",
+        "name": "Citizen Solar"
+      },
+      {
+        "code": "ASTERDM",
+        "name": "Aster DM Quality"
+      },
+      {
+        "code": "BLISSGVS",
+        "name": "Bliss GVS Pharma"
+      },
+      {
+        "code": "ELPROINTL",
+        "name": "Elpro Internatio"
+      },
+      {
+        "code": "RBA",
+        "name": "Restaurant Brand"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "526137",
+        "name": "Shetron"
+      },
+      {
+        "code": "542013",
+        "name": "Dolfin Rubbers"
+      },
+      {
+        "code": "AARON",
+        "name": "Aaron Industries"
+      },
+      {
+        "code": "AIROLAM",
+        "name": "Airo Lam"
+      },
+      {
+        "code": "GANDHAR",
+        "name": "Gandhar Oil Ref."
+      },
+      {
+        "code": "SHREEPUSHK",
+        "name": "Sh.Pushkar Chem."
+      },
+      {
+        "code": "VRLLOG",
+        "name": "VRL Logistics"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 7,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "UNIVASTU",
+        "name": "Univastu India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "aNUNAY NEW",
+    "screenBUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "BBTCL",
+        "name": "B&B Triplewall"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "MRF",
+        "name": "MRF"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "UNIVASTU",
+        "name": "Univastu India"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "544897",
+        "name": "Paluck Technol."
+      },
+      {
+        "code": "ANMOL",
+        "name": "Anmol India"
+      },
+      {
+        "code": "BIRLACORPN",
+        "name": "Birla Corpn."
+      },
+      {
+        "code": "JAYNECOIND",
+        "name": "Jayaswal Neco"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "SAHYADRI",
+        "name": "Sahyadri Industr"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "DOLLAR",
+        "name": "Dollar Industrie"
+      },
+      {
+        "code": "DYNPRO",
+        "name": "Dynemic Products"
+      },
+      {
+        "code": "GRINDWELL",
+        "name": "Grindwell Norton"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "KOKUYOCMLN",
+        "name": "Kokuyo Camlin"
+      },
+      {
+        "code": "MANALIPETC",
+        "name": "Manali Petrochem"
+      },
+      {
+        "code": "ORIENTCER",
+        "name": "Orient Ceratech"
+      },
+      {
+        "code": "PUNJABCHEM",
+        "name": "Punjab Chemicals"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "HECPROJECT",
+        "name": "HEC Infra Proj."
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "SPARC",
+        "name": "SPARC"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "500319",
+        "name": "Indian Sucrose"
+      },
+      {
+        "code": "509053",
+        "name": "Banas Finance"
+      },
+      {
+        "code": "544495",
+        "name": "NIS Management"
+      },
+      {
+        "code": "ANMOL",
+        "name": "Anmol India"
+      },
+      {
+        "code": "NAGREEKEXP",
+        "name": "Nagreeka Exports"
+      },
+      {
+        "code": "SWARNSAR",
+        "name": "SwarnsaritaJewel"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "500028",
+        "name": "ATV Projects"
+      },
+      {
+        "code": "500298",
+        "name": "Naperol Invest."
+      },
+      {
+        "code": "CORALFINAC",
+        "name": "Coral India Fin."
+      },
+      {
+        "code": "ENIL",
+        "name": "Ent.Network"
+      },
+      {
+        "code": "GSPLTRANS",
+        "name": "GSPL Transmission"
+      },
+      {
+        "code": "OSWALGREEN",
+        "name": "Oswal Green Tech"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "526775",
+        "name": "Valiant Commun."
+      },
+      {
+        "code": "ANTHEM",
+        "name": "Anthem Bioscienc"
+      },
+      {
+        "code": "GLAND",
+        "name": "Gland Pharma"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "SJS",
+        "name": "SJS Enterprises"
+      },
+      {
+        "code": "THYROCARE",
+        "name": "Thyrocare Tech."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "526775",
+        "name": "Valiant Commun."
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "FRONTSP",
+        "name": "Frontier Springs"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      },
+      {
+        "code": "MANORAMA",
+        "name": "Manorama Indust."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "513059",
+        "name": "G S Auto Intl."
+      },
+      {
+        "code": "524136",
+        "name": "Pee Cee Cosma"
+      },
+      {
+        "code": "544897",
+        "name": "Paluck Technol."
+      },
+      {
+        "code": "DYNPRO",
+        "name": "Dynemic Products"
+      },
+      {
+        "code": "JAYNECOIND",
+        "name": "Jayaswal Neco"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "511147",
+        "name": "WSFX Global"
+      },
+      {
+        "code": "524136",
+        "name": "Pee Cee Cosma"
+      },
+      {
+        "code": "DYNPRO",
+        "name": "Dynemic Products"
+      },
+      {
+        "code": "MASTEK",
+        "name": "Mastek"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "543746",
+        "name": "Logica Infoway"
+      },
+      {
+        "code": "544848",
+        "name": "H. R. Hygiene"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "SANDUMA",
+        "name": "Sandur Manganese"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 6,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544769",
+        "name": "Harikanta Overseas"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "LAGNAM",
+        "name": "Lagnam Spintex"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Magic Formula",
+    "screenBUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "TRANSRAILL",
+        "name": "Transrail Light"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "544335",
+        "name": "B.R.Goyal Infra."
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "CHENNPETRO",
+        "name": "C P C L"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "VERANDA",
+        "name": "Veranda Learning"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "524336",
+        "name": "Sh. Hari Chem."
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "544637",
+        "name": "Methodhub Software"
+      },
+      {
+        "code": "CHENNPETRO",
+        "name": "C P C L"
+      },
+      {
+        "code": "DYNAMIC",
+        "name": "Dynamic Services"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "526961",
+        "name": "Last Mile Enter."
+      },
+      {
+        "code": "532425",
+        "name": "Genus Prime"
+      },
+      {
+        "code": "GENCON",
+        "name": "Generic Engineer"
+      },
+      {
+        "code": "PNCINFRA",
+        "name": "PNC Infratech"
+      },
+      {
+        "code": "SARTELE",
+        "name": "Sar Televenture"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "500319",
+        "name": "Indian Sucrose"
+      },
+      {
+        "code": "EMPIND",
+        "name": "Empire Inds."
+      },
+      {
+        "code": "MASTEK",
+        "name": "Mastek"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "531173",
+        "name": "Syschem (India)"
+      },
+      {
+        "code": "ASHAPURMIN",
+        "name": "Ashapura Minech."
+      },
+      {
+        "code": "MALLCOM",
+        "name": "Mallcom (India)"
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      },
+      {
+        "code": "URBAN",
+        "name": "Urban Enviro"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "543373",
+        "name": "Shri Venkatesh"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "SPECTRUM",
+        "name": "Spectrum Electr."
+      },
+      {
+        "code": "THANGAMAYL",
+        "name": "Thangamayil Jew."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "531173",
+        "name": "Syschem (India)"
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "ECOSMOBLTY",
+        "name": "Ecos (India)"
+      },
+      {
+        "code": "MALLCOM",
+        "name": "Mallcom (India)"
+      },
+      {
+        "code": "SRIT",
+        "name": "SRIT India"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 5,
+    "commonStocks": [
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "CEINSYS",
+        "name": "Ceinsys Tech"
+      },
+      {
+        "code": "CRIZAC",
+        "name": "Crizac"
+      },
+      {
+        "code": "ECOSMOBLTY",
+        "name": "Ecos (India)"
+      },
+      {
+        "code": "SYSTANGO",
+        "name": "Systango Tech"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "BBTCL",
+        "name": "B&B Triplewall"
+      },
+      {
+        "code": "GREENPLY",
+        "name": "Greenply Industr"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "INFOBEAN",
+        "name": "InfoBeans Tech."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "541144",
+        "name": "Active Clothing"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GREENPLY",
+        "name": "Greenply Industr"
+      },
+      {
+        "code": "VMARCIND",
+        "name": "V-Marc India"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "APEXECO",
+        "name": "Apex Ecotech"
+      },
+      {
+        "code": "PARTYCRUS",
+        "name": "Party Cruisers"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "539196",
+        "name": "Amba Enterprises"
+      },
+      {
+        "code": "SANDUMA",
+        "name": "Sandur Manganese"
+      },
+      {
+        "code": "TRANSRAILL",
+        "name": "Transrail Light"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "512257",
+        "name": "Swasti Vin. Art"
+      },
+      {
+        "code": "542682",
+        "name": "Harish Textile"
+      },
+      {
+        "code": "ASAL",
+        "name": "Automotive Stamp"
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      },
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "531502",
+        "name": "Esaar (India)"
+      },
+      {
+        "code": "544897",
+        "name": "Paluck Technol."
+      },
+      {
+        "code": "BLBLIMITED",
+        "name": "BLB"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "544924",
+        "name": "Raksan Transformers"
+      },
+      {
+        "code": "GGBL",
+        "name": "Ganesh Green"
+      },
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "QUALIANCE",
+        "name": "Qualiance International"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "BBTC",
+        "name": "The Bombay Burmah"
+      },
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "TRANSRAILL",
+        "name": "Transrail Light"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "AMRUTANJAN",
+        "name": "Amrutanjan Healt"
+      },
+      {
+        "code": "GLOBALPET",
+        "name": "Global Pet Indus"
+      },
+      {
+        "code": "HEROMOTOCO",
+        "name": "Hero Motocorp"
+      },
+      {
+        "code": "VRLLOG",
+        "name": "VRL Logistics"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "JYOTIRES",
+        "name": "Jyoti Resins"
+      },
+      {
+        "code": "LTM",
+        "name": "LTM"
+      },
+      {
+        "code": "SILVERTUC",
+        "name": "Silver Touch"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "523309",
+        "name": "Shri Gang Indus"
+      },
+      {
+        "code": "IRIS",
+        "name": "IRIS Regtech Solutions"
+      },
+      {
+        "code": "PTC",
+        "name": "PTC India"
+      },
+      {
+        "code": "ROUTE",
+        "name": "Route Mobile"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "GREENPLY",
+        "name": "Greenply Industr"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 4,
+    "commonStocks": [
+      {
+        "code": "505893",
+        "name": "Hindustan Hardy"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "CHENNPETRO",
+        "name": "C P C L"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Magic Formula",
+    "screenBUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "521178",
+        "name": "Sri Ramakr. Mill"
+      },
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "540782",
+        "name": "Sanghvi Brands"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "532015",
+        "name": "Gravity (India)"
+      },
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "543709",
+        "name": "PNGS Gargi FJ"
+      },
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "GPPL",
+        "name": "Guj Pipavav Port"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "KMCSHIL",
+        "name": "KMC Speciality"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "HEROMOTOCO",
+        "name": "Hero Motocorp"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "SEDEMAC",
+        "name": "Sedemac Mechatro"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "HARIOMPIPE",
+        "name": "Hariom Pipe"
+      },
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      },
+      {
+        "code": "POSITRON",
+        "name": "Positron Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "HINDZINC",
+        "name": "Hindustan Zinc"
+      }
+    ]
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "KSE",
+        "name": "KSE"
+      },
+      {
+        "code": "MANALIPETC",
+        "name": "Manali Petrochem"
+      },
+      {
+        "code": "VSTIND",
+        "name": "VST Industries"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "512399",
+        "name": "Sera Investments"
+      },
+      {
+        "code": "BLS",
+        "name": "BLS Internat."
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "GARUDA",
+        "name": "Garuda Cons"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "500360",
+        "name": "Rapicut Carbides"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "PNCINFRA",
+        "name": "PNC Infratech"
+      },
+      {
+        "code": "PONNIERODE",
+        "name": "Ponni Sug.Erode"
+      },
+      {
+        "code": "RAJPALAYAM",
+        "name": "Rajapalayam Mill"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "SAMPANN",
+        "name": "Sampann Utpadan"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "542012",
+        "name": "A-1"
+      },
+      {
+        "code": "ATALREAL",
+        "name": "Atal Realtech"
+      },
+      {
+        "code": "LATENTVIEW",
+        "name": "Latent View"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "SIDDHICOTS",
+        "name": "Siddhi Cotspin"
+      },
+      {
+        "code": "SIS",
+        "name": "SIS"
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "526775",
+        "name": "Valiant Commun."
+      },
+      {
+        "code": "KALYANKJIL",
+        "name": "Kalyan Jewellers"
+      },
+      {
+        "code": "SKIPPER",
+        "name": "Skipper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "ATUL",
+        "name": "Atul"
+      },
+      {
+        "code": "GLOBUSSPR",
+        "name": "Globus Spirits"
+      },
+      {
+        "code": "GUJENERGY",
+        "name": "Gujarat Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "523309",
+        "name": "Shri Gang Indus"
+      },
+      {
+        "code": "BEDMUTHA",
+        "name": "Bedmutha Indus."
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "FISCHER",
+        "name": "Fischer Medical"
+      },
+      {
+        "code": "IITL",
+        "name": "Indl. Inv. Trust"
+      },
+      {
+        "code": "PNCINFRA",
+        "name": "PNC Infratech"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "519477",
+        "name": "CIAN Agro"
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      },
+      {
+        "code": "VAIBHAVGBL",
+        "name": "Vaibhav Global"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "531173",
+        "name": "Syschem (India)"
+      },
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "V2RETAIL",
+        "name": "V2 Retail"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "543926",
+        "name": "Bizotic Commer."
+      },
+      {
+        "code": "GGBL",
+        "name": "Ganesh Green"
+      },
+      {
+        "code": "JSLL",
+        "name": "Jeena Sikho"
+      }
+    ]
+  },
+  {
+    "screenA": "RSI_L3",
+    "screenAUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "544330",
+        "name": "Parmeshwar Metal"
+      },
+      {
+        "code": "DYNAMIC",
+        "name": "Dynamic Services"
+      },
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      }
+    ]
+  },
+  {
+    "screenA": "Moving_average_L3",
+    "screenAUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 3,
+    "commonStocks": [
+      {
+        "code": "544848",
+        "name": "H. R. Hygiene"
+      },
+      {
+        "code": "544975",
+        "name": "Dove Soft"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ECLERX",
+        "name": "eClerx Services"
+      },
+      {
+        "code": "JSLL",
+        "name": "Jeena Sikho"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "543943",
+        "name": "Asarfi Hospital"
+      },
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "543943",
+        "name": "Asarfi Hospital"
+      },
+      {
+        "code": "MODINATUR",
+        "name": "Modi Naturals"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "3)Unique factors",
+    "screenBUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      },
+      {
+        "code": "POSITRON",
+        "name": "Positron Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      },
+      {
+        "code": "RAJINDLTD",
+        "name": "Rajputana Indu."
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "VISAKAIND",
+        "name": "Visaka Industrie"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "RHL",
+        "name": "Robust Hotels"
+      },
+      {
+        "code": "TNPL",
+        "name": "T N Newsprint"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      },
+      {
+        "code": "TENNIND",
+        "name": "Tenneco Clean"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ACGL",
+        "name": "Auto.Corp.of Goa"
+      },
+      {
+        "code": "VISAKAIND",
+        "name": "Visaka Industrie"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "519477",
+        "name": "CIAN Agro"
+      },
+      {
+        "code": "ADROITIND",
+        "name": "Adroit Industries"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "GVPIL",
+        "name": "GE Power"
+      },
+      {
+        "code": "HEIDELBERG",
+        "name": "Heidelberg Cem."
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "544805",
+        "name": "Jivial Industrie"
+      },
+      {
+        "code": "NMDC",
+        "name": "NMDC"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "NAHARPOLY",
+        "name": "Nahar Poly"
+      },
+      {
+        "code": "SHERA",
+        "name": "Shera Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ACCELYA",
+        "name": "Accelya Solution"
+      },
+      {
+        "code": "COALINDIA",
+        "name": "Coal India"
+      }
+    ]
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "CHAMBLFERT",
+        "name": "Chambal Fert."
+      },
+      {
+        "code": "ROUTE",
+        "name": "Route Mobile"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "HEXATRADEX",
+        "name": "Hexa Tradex"
+      },
+      {
+        "code": "ZUARIIND",
+        "name": "Zuari Industries"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "GREENPOWER",
+        "name": "Orient Green"
+      },
+      {
+        "code": "ONESOURCE",
+        "name": "OneSource Speci."
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "RNBDENIMS",
+        "name": "R&B Denims"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "UFLEX",
+        "name": "Uflex"
+      },
+      {
+        "code": "VERANDA",
+        "name": "Veranda Learning"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ESDS",
+        "name": "ESDS Software"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      },
+      {
+        "code": "CRIZAC",
+        "name": "Crizac"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "CASTROLIND",
+        "name": "Castrol India"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "AVL",
+        "name": "Aditya Vision"
+      },
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "501261",
+        "name": "Lords Mark Industries"
+      },
+      {
+        "code": "FISCHER",
+        "name": "Fischer Medical"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "RRKABEL",
+        "name": "R R Kabel"
+      },
+      {
+        "code": "TEAMLEASE",
+        "name": "Team Lease Serv."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "526137",
+        "name": "Shetron"
+      },
+      {
+        "code": "GANDHAR",
+        "name": "Gandhar Oil Ref."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "INDOTECH",
+        "name": "Indo Tech.Trans."
+      },
+      {
+        "code": "WEBELSOLAR",
+        "name": "Websol Energy"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "543926",
+        "name": "Bizotic Commer."
+      },
+      {
+        "code": "RNBDENIMS",
+        "name": "R&B Denims"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "BAJAJCON",
+        "name": "Bajaj Consumer"
+      },
+      {
+        "code": "BUILDPRO",
+        "name": "Shankara Buildpro"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 2,
+    "commonStocks": [
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      },
+      {
+        "code": "RNBDENIMS",
+        "name": "R&B Denims"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "1)Undervalued stocks",
+    "screenBUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "GOKULAGRO",
+        "name": "Gokul Agro"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "MARKSANS",
+        "name": "Marksans Pharma"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "JSLL",
+        "name": "Jeena Sikho"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "ORIANA",
+        "name": "Oriana Power Ltd"
+      }
+    ]
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "BUILDPRO",
+        "name": "Shankara Buildpro"
+      }
+    ]
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "FCF yield",
+    "screenBUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "VERANDA",
+        "name": "Veranda Learning"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Low on 10 year average earnings",
+    "screenBUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "MANALIPETC",
+        "name": "Manali Petrochem"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "HINDCOPPER",
+        "name": "Hindustan Copper"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "GULPOLY",
+        "name": "Gulshan Polyols"
+      }
+    ]
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "Low on 10 year average earnings",
+    "screenBUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "505685",
+        "name": "Taparia Tools"
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "BRAHMINFRA",
+        "name": "Brahmaputra Inf."
+      }
+    ]
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "531502",
+        "name": "Esaar (India)"
+      }
+    ]
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "VERANDA",
+        "name": "Veranda Learning"
+      }
+    ]
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "SURYODAY",
+        "name": "Suryoday Small"
+      }
+    ]
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "VERANDA",
+        "name": "Veranda Learning"
+      }
+    ]
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "505685",
+        "name": "Taparia Tools"
+      }
+    ]
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "CHAMBLFERT",
+        "name": "Chambal Fert."
+      }
+    ]
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "ROUTE",
+        "name": "Route Mobile"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "540254",
+        "name": "Marg Techno-Proj"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "526137",
+        "name": "Shetron"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "526137",
+        "name": "Shetron"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "542727",
+        "name": "City Pulse Multi"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "506134",
+        "name": "Gourmet Gateway"
+      }
+    ]
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "526137",
+        "name": "Shetron"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "GLOBALPET",
+        "name": "Global Pet Indus"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "NILAINFRA",
+        "name": "Nila Infrastruct"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "FONEBOX",
+        "name": "Fonebox Retail"
+      }
+    ]
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "BORORENEW",
+        "name": "Borosil Renew."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "RAJESHEXPO",
+        "name": "Rajesh Exports"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "505693",
+        "name": "La Tim Metal & I"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "KOVAI",
+        "name": "Kovai Medical"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "JSLL",
+        "name": "Jeena Sikho"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "DIVGIITTS",
+        "name": "Divgi Torq"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "ASTERDM",
+        "name": "Aster DM Quality"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "GANDHAR",
+        "name": "Gandhar Oil Ref."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "531173",
+        "name": "Syschem (India)"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "SIGIND",
+        "name": "Signet Industrie"
+      }
+    ]
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "531502",
+        "name": "Esaar (India)"
+      }
+    ]
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "531502",
+        "name": "Esaar (India)"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "531502",
+        "name": "Esaar (India)"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "ARSSBL",
+        "name": "Anand Rathi Shar"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "OMAXAUTO",
+        "name": "Omax Autos"
+      }
+    ]
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 1,
+    "commonStocks": [
+      {
+        "code": "543926",
+        "name": "Bizotic Commer."
+      }
+    ]
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "FCF yield",
+    "screenBUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Low on 10 year average earnings",
+    "screenBUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_good going_f",
+    "screenAUrl": "https://www.screener.in/screens/468181/good-going/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "aNUNAY NEW",
+    "screenBUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "FCF yield",
+    "screenBUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Low on 10 year average earnings",
+    "screenBUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "1)Undervalued stocks",
+    "screenAUrl": "https://www.screener.in/screens/484988/1undervalued-stocks/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Low on 10 year average earnings",
+    "screenBUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "3)Unique factors",
+    "screenAUrl": "https://www.screener.in/screens/485001/3unique-factors/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Magic Formula",
+    "screenBUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "FCF yield",
+    "screenBUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "aNUNAY NEW",
+    "screenAUrl": "https://www.screener.in/screens/2464255/anunay-new/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "FCF yield",
+    "screenBUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Magic Formula",
+    "screenAUrl": "https://www.screener.in/screens/59/magic-formula/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "Low on 10 year average earnings",
+    "screenBUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "FCF yield",
+    "screenAUrl": "https://www.screener.in/screens/5772/fcf-yield/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "Quaterly_pic_prem",
+    "screenBUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_Underated_f",
+    "screenBUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Low on 10 year average earnings",
+    "screenAUrl": "https://www.screener.in/screens/6994/low-on-10-year-average-earnings/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "cheaper_than_usual_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Quaterly_pic_prem",
+    "screenAUrl": "https://www.screener.in/screens/3936911/s1_quaterly_pic/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_book_value_f",
+    "screenBUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "s1_Promoter Conviction_f",
+    "screenBUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "cheaper_than_usual_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080104/cheaper_than_usual_prem/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_High Margin Moat Businesses_F",
+    "screenBUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_fii_intrest_p",
+    "screenBUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "s1_Quality Compounders_roe_p",
+    "screenBUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_book_value_f",
+    "screenAUrl": "https://www.screener.in/screens/3936758/s1_book_value_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Underated_f",
+    "screenAUrl": "https://www.screener.in/screens/3936741/s1_underated_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "promoter_holding_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "s1_Free Cash Flow Machines_f",
+    "screenBUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_High Margin Moat Businesses_F",
+    "screenAUrl": "https://www.screener.in/screens/3936438/s1_high-margin-moat-businesses_f/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_fii_intrest_p",
+    "screenAUrl": "https://www.screener.in/screens/3936433/s1_fii_intrest_p/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Promoter Conviction_f",
+    "screenAUrl": "https://www.screener.in/screens/3936429/s1_promoter-conviction_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "s1_Quarterly Turnaround_P",
+    "screenBUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "s1_cheaper than usual and going ok_f",
+    "screenBUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "promoter_holding_prem",
+    "screenAUrl": "https://www.screener.in/screens/4080132/promoter_holding_prem/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "s1_GARP - Growh_trajectory_f",
+    "screenBUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Free Cash Flow Machines_f",
+    "screenAUrl": "https://www.screener.in/screens/3936427/s1_free-cash-flow-machines_f/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_GARP - Growh_trajectory_f",
+    "screenAUrl": "https://www.screener.in/screens/3936423/s1_garp-growh_trajectory_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Quarterly Turnaround_P",
+    "screenAUrl": "https://www.screener.in/screens/3934654/s1_quarterly-turnaround_p/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_cheaper than usual and going ok_f",
+    "screenAUrl": "https://www.screener.in/screens/3934648/s1_cheaper-than-usual-and-going-ok_f/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "high book value",
+    "screenBUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "s1_Quality Compounders_roe_p",
+    "screenAUrl": "https://www.screener.in/screens/3934646/s1_quality-compounders_roe_p/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "high book value",
+    "screenAUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenB": "RSI_L1",
+    "screenBUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "high book value",
+    "screenAUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "high book value",
+    "screenAUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "high book value",
+    "screenAUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "high book value",
+    "screenAUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "high book value",
+    "screenAUrl": "https://www.screener.in/screens/460290/high-book-value/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L1",
+    "screenAUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "screenB": "RSI_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L1",
+    "screenAUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L1",
+    "screenAUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L1",
+    "screenAUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L1",
+    "screenAUrl": "https://www.screener.in/screens/4076388/rsi_l1/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L3",
+    "screenAUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "screenB": "Moving_average_L1",
+    "screenBUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L3",
+    "screenAUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "RSI_L3",
+    "screenAUrl": "https://www.screener.in/screens/4076382/rsi_l3/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Moving_average_L1",
+    "screenAUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "screenB": "Moving_average_L2",
+    "screenBUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Moving_average_L1",
+    "screenAUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Moving_average_L1",
+    "screenAUrl": "https://www.screener.in/screens/3936932/moving_average_l1/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Moving_average_L2",
+    "screenAUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "screenB": "Moving_average_L3",
+    "screenBUrl": "https://www.screener.in/screens/4076376/moving_average_l3/",
+    "commonCount": 0,
+    "commonStocks": []
+  },
+  {
+    "screenA": "Moving_average_L2",
+    "screenAUrl": "https://www.screener.in/screens/4076372/moving_average_l2/",
+    "screenB": "Quaterly_results_prem",
+    "screenBUrl": "https://www.screener.in/screens/4080148/quaterly_results_prem/",
+    "commonCount": 0,
+    "commonStocks": []
+  }
+]
